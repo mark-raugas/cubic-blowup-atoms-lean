@@ -1,0 +1,22 @@
+chi(O) = 1 ; int td = 1 ; chi(O(H)) = 5 ; chi(O(x)) = 3
+Ku classes: k1 = {(0, 0): 1, (-1, 0): -5, (-2, 0): 1} , k2 = {(0, 0): 5, (-1, 0): -15, (-3, 0): 1} ; Gram on Ku: [[-9, -45], [-36, -189]]
+Orlov <pi*Ku, O, O(H), Phi_0(O), Phi_0(O(1))> : block upper unitriangular: True ; rank of the Gram matrix: 6
+    ['k1', 'k2', 'O', 'O(H)', 'Phi0(0)', 'Phi0(1)'] [[-9, -45, -9, -36, -6, -9], [-36, -189, -36, -135, -21, -30], [0, 0, 1, 5, 1, 2], [0, 0, 0, 1, 0, 1], [0, 0, 0, 0, 1, 2], [0, 0, 0, 0, 0, 1]]
+D^I <Phi_-1(O(-1)), Phi_-1(O), O(-H), pi*Ku, O> : block upper unitriangular: True ; rank of the Gram matrix: 6
+    ['Phi-1(-1)', 'Phi-1(0)', 'O(-H)', 'k1', 'k2', 'O'] [[1, 2, -1, 3, 6, -2], [0, 1, 0, 0, -3, -1], [0, 0, 1, 0, 9, 5], [0, 0, 0, -9, -45, -9], [0, 0, 0, -36, -189, -36], [0, 0, 0, 0, 0, 1]]
+D^II <Phi_-1(O(-1)), O(-H), Phi_-1(O), pi*Ku, O> : block upper unitriangular: True ; rank of the Gram matrix: 6
+    ['Phi-1(-1)', 'O(-H)', 'Phi-1(0)', 'k1', 'k2', 'O'] [[1, -1, 2, 3, 6, -2], [0, 1, 0, 0, 9, 5], [0, 0, 1, 0, -3, -1], [0, 0, 0, -9, -45, -9], [0, 0, 0, -36, -189, -36], [0, 0, 0, 0, 0, 1]]
+D^III_pi/4 <O(E-H), Phi_-1(O(-1)), Phi_-1(O), pi*Ku, O> : block upper unitriangular: True ; rank of the Gram matrix: 6
+    ['O(E-H)', 'Phi-1(-1)', 'Phi-1(0)', 'k1', 'k2', 'O'] [[1, 1, 2, 3, 15, 3], [0, 1, 2, 3, 6, -2], [0, 0, 1, 0, -3, -1], [0, 0, 0, -9, -45, -9], [0, 0, 0, -36, -189, -36], [0, 0, 0, 0, 0, 1]]
+D^III <O(E-H), Phi_-1(O), pi*Ku, O, O(H-E)> : block upper unitriangular: True ; rank of the Gram matrix: 6
+    ['O(E-H)', 'Phi-1(0)', 'k1', 'k2', 'O', 'O(H-E)'] [[1, 2, 3, 15, 3, 6], [0, 1, 0, -3, -1, -4], [0, 0, -9, -45, -9, -27], [0, 0, -36, -189, -36, -105], [0, 0, 0, 0, 1, 3], [0, 0, 0, 0, 0, 1]]
+pairings used:
+   chi(Phi_-1(O(-1)), O(-H)) = -1 ; chi(O(-H), Phi_-1(O(-1))) = 0
+   chi(Phi_-1(O(0)), O(-H)) = 0 ; chi(O(-H), Phi_-1(O(0))) = 0
+   chi(Phi_-1(O(1)), O(-H)) = 1 ; chi(O(-H), Phi_-1(O(1))) = 0
+   chi(Phi_-1(O), Phi_-1(O(-1))) = 0 ; chi(Phi_-1(O(-1)), Phi_-1(O)) = 2
+   chi(Phi_-1(G), Phi_-1(G')) = chi_l(G, G') on l = P^1 (Phi_-1 fully faithful): e.g. chi(Phi_-1(O(1)), Phi_-1(O)) = 0 (chi(O(1), O) = 0), chi(Phi_-1(O), Phi_-1(O(2))) = 3
+   K-theory: [O(E-H)] - [O(-H)] - [Phi_-1(O(-1))] = {}
+   chi(O(E-H), O(-H)) = 0 ; chi(Phi_-1(O(-1)), O(E-H)) = 0
+   chi(Phi_0(O(1)), Phi_-1(O(-1))) = -1 (so <Phi_-1(O(-1)), ..., Phi_0(O(1))> is not semiorthogonal)
+   duals: [O(E-H)]^v = [O(H-E)]; [Phi_-1(O(b))]^v = -[Phi_0(O(-b))]: check chi against all line bundles: True

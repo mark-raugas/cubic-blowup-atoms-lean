@@ -1,0 +1,30 @@
+1. P1, P2 annihilate the I-series up to total degree 14: True
+   n1 maps the I-series into Ann(L) up to total degree 14: True
+2. M = D/(P1,P2) on the 10 standard monomials: connection integrable: True
+3. N = span(n1, th_X n1) has rank 2 and is stable under th_X, th_s: True
+   symbol of n1 at X = s = 0: x**3*(-2*E + x)
+   Ann(symbol) has dimension 8 and equals L.H*(Bl_p P^5): True
+   th_X^a th_s^b (a<=3, b<=1) span a complement of N: det = 2*(4*s - 1)*(4*s + 3)
+4. det(1, th_X 1, ..., th_X^7 1) in M8 = X**3*(-5184*X*s**3 - 1296*X*s**2 - 108*X*s - 3*X + 4096*s**4 + 512*s**3 - 192*s**2 - 40*s - 2)/((4*s - 1)**3*(4*s + 3))
+   L8 = sum_k p_k(X,s) th_X^k, with
+     p_0 = -6*X**2*s*(-5184*X*s**3 - 1296*X*s**2 - 108*X*s - 3*X + 10240*s**4 + 1024*s**3 - 480*s**2 - 88*s - 4)
+     p_1 = -3*X**2*s*(-46656*X*s**3 - 11664*X*s**2 - 972*X*s - 27*X + 73728*s**4 + 8448*s**3 - 3488*s**2 - 680*s - 32)
+     p_2 = -3*X**2*s*(-46656*X*s**3 - 11664*X*s**2 - 972*X*s - 27*X + 36864*s**4 + 5760*s**3 - 1728*s**2 - 416*s - 22)
+     p_3 = 12*X*s*(1728*X*s**3 + 144*X*s**2 - 12*X*s - X + 2048*s**4 + 256*s**3 - 96*s**2 - 20*s - 1)
+     p_4 = X*(4*s - 1)*(8*s + 1)**3*(60*s + 1)
+     p_5 = -186624*X**2*s**4 - 41472*X**2*s**3 - 2592*X**2*s**2 + 3*X**2 + 405504*X*s**5 - 44800*X*s**4 - 19904*X*s**3 + 144*X*s**2 + 268*X*s + 14*X - 65536*s**6 + 24576*s**5 + 3072*s**4 - 1408*s**3 - 96*s**2 + 24*s + 2
+     p_6 = 6*(4*s - 1)**2*(-4896*X*s**3 - 1248*X*s**2 - 106*X*s - 3*X + 2048*s**4 + 256*s**3 - 96*s**2 - 20*s - 1)
+     p_7 = -6*(4*s - 1)**2*(-3456*X*s**3 - 864*X*s**2 - 72*X*s - 2*X + 2048*s**4 + 256*s**3 - 96*s**2 - 20*s - 1)
+     p_8 = (4*s - 1)**2*(-5184*X*s**3 - 1296*X*s**2 - 108*X*s - 3*X + 4096*s**4 + 512*s**3 - 192*s**2 - 40*s - 2)
+   L8 maps the I-series into Ann(L) up to total degree 14: True
+5. Newton points (k, deg_X p_k): [(0, 3), (1, 3), (2, 3), (3, 2), (4, 1), (5, 2), (6, 1), (7, 1), (8, 1)]
+   slope-0 edge: k in [0, 1, 2] ; slope-1/3 edge: k in [8, 2, 5] ; all points on or below the two edges: True
+   leading coefficients on the edges: {0: 18*s*(12*s + 1)**3, 1: 81*s*(12*s + 1)**3, 2: 81*s*(12*s + 1)**3, 5: -3*(12*s + 1)**3*(36*s - 1), 8: -3*(4*s - 1)**2*(12*s + 1)**3}
+   slope-0 edge, f = X^(-a):  chi(a) = 9*s*(3*a - 2)*(3*a - 1)*(12*s + 1)**3
+   slope-1/3 edge, f = exp(3w X^(1/3)): -3*w**2*(12*s + 1)**3*(16*s**2*w**6 - 8*s*w**6 + 36*s*w**3 - 27*s + w**6 - w**3)
+   with w = -u/3, U = u^3: edge polynomial / P_s(U) = -(12*s + 1)**3/243
+   f = exp(c t) t^nu, t = X^(1/3): order t^11 gives the sextic 16*c**6*s**2 - 8*c**6*s + c**6 + 972*c**3*s - 27*c**3 - 19683*s
+   order t^10, modulo the sextic: c*(nu + 2)*(12*s + 1)**3*(36*c**3*s - c**3 - 1458*s)/27
+   Res_c(sextic, 36*c**3*s - c**3 - 1458*s) = 7625597484987*s**3*(12*s + 1)**9
+   disc_c(sextic) = 109418989131512359209*s**2*(4*s - 1)**4*(12*s + 1)**9
+   => nu = -2 at every root c; in z (q = 1, t = 1/z): e^(c/z) z^2 (1 + O(z)), c = -u.

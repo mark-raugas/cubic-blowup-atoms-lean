@@ -1,0 +1,32 @@
+rank of chi on line bundles O(lH+kE), |l|<=3, |k|<=4: 8 (expected 8)
+[F0] = [a] - 3[b] + [p-1] (lem:blp-objects(3)): True
+chi(a,b) = 3  chi(F1, p-1) = -1
+  class identity L_b p-1 = m        sign +
+  class identity L_c n = p1         sign +
+  class identity L_p-1 F0 = F1      sign +
+  class identity L_b F1 = a         sign +
+  class identity L_m G = a          sign +
+  class identity L_O c = O(-E)      sign -
+  class identity L_b F0 = G         sign +
+  class identity L_O(-E) n' = Lam   sign +
+dim pi^* N(A_X) = 2
+beta(22140583/5000000000) = 0.52359878, expected 0.52359878
+beta(1/36) = 1.04719755, expected 1.04719755
+beta(959599851/10000000000) = 1.57079633, expected 1.57079633
+s = 1/2000     beta = 0.23036 beta<pi/6       ties ['0.2304', '0.5236', '0.8168'] | consecutive True slopes True gram+A_X True = table True
+s = 1/400      beta = 0.42071 beta<pi/6       ties ['0.4207', '0.5236', '0.6265'] | consecutive True slopes True gram+A_X True = table True
+s = 1/250      beta = 0.50356 beta<pi/6       ties ['0.5036', '0.5236', '0.5436'] | consecutive True slopes True gram+A_X True = table True
+s = 1/200      beta = 0.54861 pi/6<beta<pi/3  ties ['0.4986', '0.5236', '0.5486'] | consecutive True slopes True gram+A_X True = table True
+s = 1/100      beta = 0.71576 pi/6<beta<pi/3  ties ['0.3314', '0.5236', '0.7158'] | consecutive True slopes True gram+A_X True = table True
+s = 1/40       beta = 1.00821 pi/6<beta<pi/3  ties ['0.0390', '0.5236', '1.0082'] | consecutive True slopes True gram+A_X True = table True
+s = 1/37       beta = 1.03696 pi/6<beta<pi/3  ties ['0.0102', '0.5236', '1.0370'] | consecutive True slopes True gram+A_X True = table True
+s = 1/35       beta = 1.05780 pi/3<beta<pi/2  ties ['0.0106', '0.5236', '1.0366'] | consecutive True slopes True gram+A_X True = table True
+s = 1/25       beta = 1.18989 pi/3<beta<pi/2  ties ['0.1427', '0.5236', '0.9045'] | consecutive True slopes True gram+A_X True = table True
+s = 1/15       beta = 1.40697 pi/3<beta<pi/2  ties ['0.3598', '0.5236', '0.6874'] | consecutive True slopes True gram+A_X True = table True
+s = 9/100      beta = 1.54151 pi/3<beta<pi/2  ties ['0.4943', '0.5236', '0.5529'] | consecutive True slopes True gram+A_X True = table True
+s = 1/10       beta = 1.58973 beta>pi/2       ties ['0.5047', '0.5236', '0.5425'] | consecutive True slopes True gram+A_X True = table True
+s = 3/20       beta = 1.78071 beta>pi/2       ties ['0.3137', '0.5236', '0.7335'] | consecutive True slopes True gram+A_X True = table True
+s = 1/5        beta = 1.92766 beta>pi/2       ties ['0.1667', '0.5236', '0.8805'] | consecutive True slopes True gram+A_X True = table True
+s = 6/25       beta = 2.04435 beta>pi/2       ties ['0.0500', '0.5236', '0.9972'] | consecutive True slopes True gram+A_X True = table True
+
+ALL CHECKS PASS

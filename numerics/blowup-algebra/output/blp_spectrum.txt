@@ -1,0 +1,15 @@
+dim R = 10  dim L.R = 8
+charpoly of c1 on L.R : lam**2*(16*lam**6*s**2 - 8*lam**6*s + lam**6 - 972*lam**3*s + 27*lam**3 - 19683*s)/(4*s - 1)**2
+equals lam^2 P(lam^3)/(1-4s)^2 : True
+rank c1, rank c1^2 on L.R : 7 6  (zero block = one Jordan block of size 2)
+Res_w(quad, U-27w(3+2w)) = 16*U**2*s**2 - 8*U**2*s + U**2 - 972*U*s + 27*U - 19683*s
+disc_U P = 729*(12*s + 1)**3
+Res_U(P(U),P(-U)) [rho=1] = -57395628*s*(4*s - 1)**2*(36*s - 1)**2
+Res_U(P(U),P(-8U)) [rho=1/2 or 2] = 1162261467*s*(4*s - 1)**2*(21168*s**3 - 20952*s**2 + 1899*s - 8)
+real roots of the cubic in (0,1/4): [0.00442811658099614, 0.0959599851191895]
+tan t1 + tan t3 = sqrt3 (1 - tan t1 tan t3) : True
+tan t2 + tan t4 = sqrt3 (1 - tan t2 tan t4) : True
+s=1/1000: u_+=0.9027 r_S=2.9990 rho=0.3010 theta1=42.94 theta2=None theta3=17.06 theta4=90.00
+s=1/200: u_+=1.5624 r_S=2.9951 rho=0.5217 theta1=28.57 theta2=None theta3=31.43 theta4=88.57
+s=1/50: u_+=2.5991 r_S=2.9810 rho=0.8719 theta1=6.76 theta2=None theta3=53.24 theta4=66.76
+s=1/20: u_+=3.9054 r_S=2.9555 rho=1.3214 theta1=None theta2=13.49 theta3=73.49 theta4=46.51

@@ -1,0 +1,21 @@
+1. P1 = t1**3 - y1*(t1 - t2)*(t1 + 2*t2 + 1) ; P2 = t2**3*(-t1 + t2) - y2*(t1 + 2*t2 + 1)*(t1 + 2*t2 + 2)
+   n = 3*t2*y1*(t1 - t2) - t2*(3*t1**2 - 6*t1*t2 + 4*t2**2) + 8*y2*(t1 + 2*t2 + 1)
+   P1, P2 annihilate the I-series, n maps it into Ann(L), up to total degree 7: True True
+2. M = D/(P1,P2) on the 12 standard monomials th1^a th2^b (a<=2, b<=3): connection integrable: True  [0 s]
+3. N = D.n has rank 3 ; stable under th1, th2: True
+   symbol of n at y = 0 (th1 -> -f, th2 -> -H): H*(4*H**2 - 6*H*f + 3*f**2)
+   Ann(symbol) has dimension 9 and equals L.H*(Y): True
+   complement of N: th1^a th2^b for [(0, 1), (1, 1), (2, 1), (0, 2), (1, 2), (2, 2), (0, 3), (1, 3), (2, 3)] ; det = -512*y2**3
+   steps 4-5 at sigma = 1/100
+4. det(1, th_w 1, ..., th_w^8 1) in M9 = -729*(52043222873302686*w**10 + 250859251745206065*w**9 + 420156059637913820*w**8 + 30454241516436440*w**7 + 321566641329716000*w**6 - 344838592057152000*w**5 + 255210026424000000*w**4 - 44701010280000000*w**3 + 9064106400000000*w**2 + 141520000000000*w - 64000000000000)/(78125*w)  [17 s]
+   fixed-sigma solve: degree bound 43 ; interpolation checks: True
+   L9 = sum_k p_k(w,sigma) th_w^k; p_9 = 62500*(52043222873302686*w**10 + 250859251745206065*w**9 + 420156059637913820*w**8 + 30454241516436440*w**7 + 321566641329716000*w**6 - 344838592057152000*w**5 + 255210026424000000*w**4 - 44701010280000000*w**3 + 9064106400000000*w**2 + 141520000000000*w - 64000000000000) ; all p_k written to h0_plane_ops.txt
+   L9 maps the I-series into Ann(L) up to total degree 7: not checked at a fixed sigma
+5. Newton points (k, deg_w p_k): [(0, 16), (1, 16), (2, 16), (3, 16), (4, 15), (5, 14), (6, 13), (7, 12), (8, 11), (9, 10)]
+   slope-0 edge: k in [0, 1, 2, 3] ; slope-1 edge: k in [9, 3, 4, 5, 6, 7, 8] ; all points on or below: True
+   slope-0 edge, f = w^(-a) (= z^a):  chi(a) = 22601382872640763778766*(a - 3)*(a - 2)*(a - 1)
+   slope-1 edge, f = exp(c w): 52043222873302686*c**3*(62500*c**6 - 187500*c**5 + 157500*c**4 + 537500*c**3 - 1510200*c**2 + 1499100*c - 434281)
+   edge polynomial / P6(-c) = 3252701429581417875000*c**3
+   order w^18, modulo P6(-c): -156129668619908058*(nu + 2)*(11187500*c**5 - 31705000*c**4 + 42445000*c**3 - 34073150*c**2 + 38613275*c - 14331273)/25
+   Res_c(P6(-c), 11187500*c**5 - 31705000*c**4 + 42445000*c**3 - 34073150*c**2 + 38613275*c - 14331273) = 8314041572601655053658425868718014864176725625/4
+   disc_c P6(-c) = 118398776677510092497851586409/381469726562500000000  [29 s]

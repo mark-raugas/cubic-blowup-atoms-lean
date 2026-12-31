@@ -1,0 +1,19 @@
+=== (L) Lemma loops at r0 = 1e-4, N = 200000 intervals per loop
+ ccw: max disc radius 1.56e-04; end map {'X0': 'Xp', 'Spi': 'Spo', 'Spo': 'Spi', 'Smi': 'Smo', 'Smo': 'Smi', 'Xp': 'Xm', 'Xm': 'X0'}
+ ccw: X0-track row: certified min distance of its directions from pi/4 >= 37.213 deg
+ ccw: Spi-track row: certified min distance of its directions from pi/4 >= 89.516 deg
+ cw: max disc radius 1.56e-04; end map {'X0': 'Xm', 'Spi': 'Spo', 'Spo': 'Spi', 'Smi': 'Smo', 'Smo': 'Smi', 'Xp': 'X0', 'Xm': 'Xp'}
+ cw: Xp-track: sign of Im(u e^{-i psi}) at start 1; first non-certain/changed interval k = 175096 (t ~ 0.8755); sign changes/uncertain transitions 2; final sign -1
+ cw: after entry, |arg(u e^{-i psi})| <= 15.003 deg, i.e. Re(u e^{-i psi}) >= 0.9659 |u|
+ cw: after entry, directions of the Xp-track row stay >= 86.516 deg from psi
+ cw: other tracks, certified min angular distance from the ray e^{i psi} R_>0: {'X0': 14.997, 'Spi': 74.595, 'Spo': 74.422, 'Smi': 90.0, 'Smo': 90.0, 'Xm': 90.0}
+ t = 27.9 s
+=== (Sr0) Stokes geometry at s = r0
+  row of Xp: [('Xm', -90.0, '6.1e-13'), ('Smo', -85.3428, '4.0e-12'), ('Smi', -84.6018, '4.1e-12'), ('0', -60.1072, '7.3e-13'), ('X0', -30.0002, '6.7e-13'), ('Spi', 82.2218, '6.2e-12'), ('Spo', 83.3191, '5.9e-12')]
+  row of Spi: [('Xp', -97.7782, '6.2e-12'), ('Xm', -95.3982, '4.1e-12'), ('Smo', -90.4052, '4.4e-12'), ('0', -90.4002, '4.4e-12'), ('Smi', -90.0, '4.4e-12'), ('X0', -78.4794, '5.2e-12'), ('Spo', 135.0145, '6.2e-10')]
+  row of Spo: [('Xp', -96.6809, '5.9e-12'), ('Xm', -94.6572, '4.0e-12'), ('Smo', -90.0, '4.3e-12'), ('Smi', -89.5948, '4.4e-12'), ('0', -89.5898, '4.3e-12'), ('X0', -77.8655, '5.1e-12'), ('Spi', -44.9855, '6.2e-10')]
+  row of X0: [('Xm', -149.9998, '6.7e-13'), ('Smo', -102.1345, '5.1e-12'), ('Smi', -101.5206, '5.2e-12'), ('0', 0.0, '1.8e+02'), ('Spi', 101.5206, '5.2e-12'), ('Spo', 102.1345, '5.1e-12'), ('Xp', 149.9998, '6.7e-13')]
+  Im parts: Xp 0.361778  Spi 1.985861  Spo 2.014138 (regime A iff Im Xp < Im Spi)
+  slope ties arg(u - u') mod 180 (deg), (0,X0) excluded (tie at 0/180 exactly): [(30.0002, '7e-13'), (44.9855, '6e-10'), (60.1072, '7e-13'), (77.8655, '5e-12'), (78.4794, '5e-12'), (82.2218, '6e-12'), (83.3191, '6e-12'), (84.6018, '4e-12'), (85.3428, '4e-12'), (89.5898, '4e-12'), (89.5948, '4e-12'), (89.5998, '4e-12'), (90.0, '6e-13'), (90.0, '4e-12'), (90.0, '4e-12'), (90.4002, '4e-12'), (90.4052, '4e-12'), (90.4102, '4e-12'), (94.6572, '4e-12'), (95.3982, '4e-12'), (96.6809, '6e-12'), (97.7782, '6e-12'), (101.5206, '5e-12'), (102.1345, '5e-12'), (119.8928, '7e-13'), (135.0145, '6e-10'), (149.9998, '7e-13')]
+  Re-coincidence angles (tie + 90 mod 180): [0.0, 0.0, 0.0, 0.4002, 0.4052, 0.4102, 4.6572, 5.3982, 6.6809, 7.7782, 11.5206, 12.1345, 29.8928, 45.0145, 59.9998, 120.0002, 134.9855, 150.1072, 167.8655, 168.4794, 172.2218, 173.3191, 174.6018, 175.3428, 179.5898, 179.5948, 179.5998]
+ t = 27.9 s

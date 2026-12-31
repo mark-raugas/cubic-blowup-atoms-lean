@@ -1,0 +1,15 @@
+labels at r0: X0=0.418641, Xp=(-0.20797053583857694+0.3617777384237885j), Spi=(0.01387071291773605+1.9858613243100305j), Spo=(-0.01442071267473666+2.014138431002819j)
+intervals: 322499 (pieces: 47106, 44289, 231104)
+max radius 2.058e-03; any disc containing 0: False
+(1) min distance from psi of non-mutual row directions: piece1 34.996, piece2 35.061, piece3 60.786 deg {1: (5, 4), 2: (5, 4), 3: (5, 4)}
+(2) pieces 1-2: signs of Im((S-X)e^{-i psi}): +91395, -0, uncertain 0; min dist of arg(X-S) from psi 94.572 deg
+(3) loop end map identity: True
+    sign runs of Im((S-X)e^{-i psi}) (sign, k0, k1, set of signs of Re((S-X)e^{-i psi})):
+      1 0 38741 [-1, 0, 1]
+      0 38742 39238 [-1]
+      -1 39239 196635 [-1, 0, 1]
+      0 196636 197112 [1]
+      1 197113 231103 [1]
+    min |S - X| on loop (certified lower bound): 0.1226; winding number of S - X: 1.0000
+(b) at r0 (first interval) no row direction of X, S in [5,45] deg: True
+time 20.7 s

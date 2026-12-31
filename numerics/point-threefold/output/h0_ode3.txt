@@ -1,0 +1,34 @@
+1. P1, P2 annihilate the I-series up to total degree 12: True
+3. operators sum c X^i s^j th_X^a th_s^b (i<=1, j<=2, a<=3, b<=1) mapping the series into Ann(L): dim 3
+    (-3*X*tS + 3*X*tX + 8*s*tS*tX**2 + 4*s*tX**3 + 4*s*tX**2 - 2*tS*tX**2 + 3*tX**3)/3
+    s*(-3*X*tS + 3*X*tX + 8*s*tS*tX**2 + 4*s*tX**3 + 4*s*tX**2 - 2*tS*tX**2 + 3*tX**3)/3
+    (72*X*s**2*tS*tX + 48*X*s**2*tS + 36*X*s**2*tX**2 + 60*X*s**2*tX + 24*X*s**2 + 78*X*s*tS*tX + 81*X*s*tS + 3*X*s*tX**2 + 18*X*s - 48*s**2*tS*tX**3 - 56*s**2*tS*tX**2 - 52*s**2*tX**3 - 28*s**2*tX**2 + 24*s*tS*tX**3 + 14*s*tS*tX**2 - 15*s*tX**3 - 3*tS*tX**3)/36
+   take n1 = (3+4s) th_X^3 + 4s th_X^2 - 2(1-4s) th_X^2 th_s + 3X(th_X - th_s) (the first, times 3): True
+   n1 maps the I-series into Ann(L) up to total degree 12: True
+2. M = D/(P1,P2) on the 8 standard monomials: connection integrable: True
+3. N = span(n1, th_X n1) has rank 2 and is stable under th_X, th_s: True
+   symbol of n1 at X = s = 0: -x**2*(-2*E + x)
+   Ann(symbol) has dimension 6 and equals L.H*(Bl_p P^4): True
+   th_X^a th_s^b (a<=2, b<=1) span a complement of N: det = -2*(4*s - 1)*(4*s + 3)
+4. det(1, th_X 1, ..., th_X^5 1) in M6 = -X**2*(-432*X*s**2 - 72*X*s - 3*X + 512*s**3 - 24*s - 2)/((4*s - 1)**2*(4*s + 3))
+   L6 = sum_k p_k(X,s) th_X^k, with
+     p_0 = -6*X**2*s*(-432*X*s**2 - 72*X*s - 3*X + 1280*s**3 - 32*s**2 - 56*s - 4)
+     p_1 = -3*X**2*s*(-3888*X*s**2 - 648*X*s - 27*X + 9216*s**3 - 96*s**2 - 424*s - 32)
+     p_2 = -3*X*s*(-3888*X**2*s**2 - 648*X**2*s - 27*X**2 + 4608*X*s**3 + 576*X*s**2 - 216*X*s - 22*X + 1024*s**3 - 48*s - 4)
+     p_3 = -X*(4*s - 1)*(8*s + 1)**2*(60*s + 1)
+     p_4 = 15552*X**2*s**3 + 2160*X**2*s**2 + 36*X**2*s - 3*X**2 - 36864*X*s**4 + 6464*X*s**3 + 1200*X*s**2 - 84*X*s - 11*X + 8192*s**5 - 4096*s**4 + 128*s**3 + 160*s**2 - 8*s - 2
+     p_5 = -(4*s - 1)**2*(-1296*X*s**2 - 216*X*s - 9*X + 1024*s**3 - 48*s - 4)
+     p_6 = (4*s - 1)**2*(-432*X*s**2 - 72*X*s - 3*X + 512*s**3 - 24*s - 2)
+   L6 maps the I-series into Ann(L) up to total degree 12: True
+5. Newton points (k, deg_X p_k): [(0, 3), (1, 3), (2, 3), (3, 1), (4, 2), (5, 1), (6, 1)]
+   slope-0 edge over k in [0, 1, 2] ; edge of slope -1/2 through k in [2, 4, 6]; all points on or below: True
+   leading coefficients on the edges: {0: 18*s*(12*s + 1)**2, 1: 81*s*(12*s + 1)**2, 2: 81*s*(12*s + 1)**2, 4: 3*(12*s + 1)**2*(36*s - 1), 6: -3*(4*s - 1)**2*(12*s + 1)**2}
+   slope-0 edge, f = X^(-a):  chi(a) = 9*s*(3*a - 2)*(3*a - 1)*(12*s + 1)**2   roots: [1/3, 2/3]
+   slope-1/2 edge, f = exp(2w X^(1/2)) (th_X -> w X^(1/2)): -3*w**2*(12*s + 1)**2*(16*s**2*w**4 - 8*s*w**4 - 36*s*w**2 - 27*s + w**4 + w**2)
+   with c = 2w = -u, V = u^2 = 4w^2: edge polynomial / Q_s(V) = -3*(12*s + 1)**2/16
+   f = exp(c t) t^nu, t = X^(1/2): order t^8 gives the quartic 16*c**4*s**2 - 8*c**4*s + c**4 - 144*c**2*s + 4*c**2 - 432*s
+   order t^7, modulo the quartic: -3*c*(2*nu + 3)*(12*s + 1)**2*(36*c**2*s - c**2 + 216*s)/16
+   Res_c(quartic, 36*c**2*s - c**2 + 216*s) = 186624*s**2*(12*s + 1)**6
+   disc_c(quartic) = -1769472*s*(4*s - 1)**2*(12*s + 1)**6 ; quartic at c = 0: -432*s
+   => nu as given by the linear factor in nu at every root c; in z (q = 1, t = 1/z): e^(c/z) z^(-nu) (1 + O(z)), c = -u.
+   t-degrees k + 2 max_{j>=k} deg p_j, k = 0..6: [6, 7, 8, 7, 8, 7, 8]  (top coefficient: degree 8 , leading -3*(4*s - 1)**2*(12*s + 1)**2/64 )

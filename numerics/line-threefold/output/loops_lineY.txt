@@ -1,0 +1,20 @@
+roots at s = r0 = ['-1.02030511', '-0.98029511', '-0.10301774', '0.10481796'] (eta_-, eta_+, xi_1, xi_0)
+A. ccw circle |s| = 1e-4: 2048 pieces; track from xi_0 ends at xi_1: True; track from eta_+ ends at eta_-: True
+   least distance of the rows of these two tracks from 90 deg: 40.1446 deg
+B. cw circle |s| = 1e-4, psi_w = 15 deg: 2048 pieces; sign runs of Im(u e^{-i psi_w}) on the track from xi_1 (sign, a_start, a_end): [(1, 0.0, 0.915527), (0, 0.915527, 0.918945), (-1, 0.918945, 1.0)]
+   other tracks stay >= 14.6695 deg from the ray; from a = 0.85 on Re(u e^{-i psi_w}) > 0 and the row of the track stays >= 164.0832 deg from psi_w; it ends at xi_0: True
+roots at s = 1/128 - 0.002 = ['-1.17261084', '-0.86305018', '-0.73721352', '0.84262454'] (eta_-, eta_+, xi_1, xi_0)
+C. ccw circle |s - 1/128| = 0.002: 5772 pieces; every track returns: True
+   least distance from 90 deg of the other row directions of xi, eta and of all directions of the rows of eta_-, xi_0: 62.1540 deg
+   runs of Delta = (eta - xi) e^{-i 90}:  [('Im+', 0.0, 0.138428), ('Re-', 0.138428, 0.317017), ('Im-', 0.317017, 0.682983), ('Re+', 0.682983, 0.861572), ('Im+', 0.861572, 1.0)]
+   (pieces labelled Re- or Re+ are those where Im Delta is not decided; on them Re Delta has the stated sign)
+roots at s = s_c - 0.005 = ['-1.45283344', '-1.43010488', '-0.73458545', '1.94515336'] (eta_-, xi_1, eta_+, xi_0)
+D. upper half circle: 131255 pieces; rows of T (from eta_-) and of the eta_+ track stay >= 3.0002 deg from 45; ends: T -> (-1.5841020936923957-0.010100357198283245j), P -> (-1.5841022688789799+0.010099577484144315j), eta_+ -> (-0.6997563316130133+9.365468382029283e-08j)
+   (certified lower bounds; the true least distances are about 39 and 42 deg (upper), 45 deg (lower), numerically)
+   lower half circle: 131255 pieces; row of P (from xi_1) stays >= 3.0002 deg from 135; ends: T -> (-1.5841020936923957+0.010100357198283245j), P -> (-1.5841022688789799-0.010099577484144315j)
+   certified end labels (sign of Im): upper T -, P +; lower T +, P -; zeta_+ has Im > 0
+   0-row (directions arg u) along the crossing circle and both cusp half circles: at least 7.0495 deg from 15 deg
+E. s = s_c + 0.005: zeta_+ = (-1.5841021812867575+0.010099967341516638j), zeta_- = (-1.5841021812867575-0.010099967341516638j), eta_+ = (-0.6997563316127615+0j)
+   directions of the row of zeta_- (deg): ['[0.148392 +/- 2.68e-7]', '[90.0000 +/- 1e-8]', '[0.654337 +/- 1.51e-7]', '[0.365303 +/- 2.41e-7]'] ; those meeting [45, 135]: ['[90.0000 +/- 1e-8]']
+   directions of the row of zeta_+ (deg): ['[-0.148392 +/- 2.68e-7]', '[-90.0000 +/- 1e-8]', '[-0.654337 +/- 1.51e-7]', '[-0.365303 +/- 2.41e-7]'] (all in (-180, 0))
+   directions of the row of eta_+ (deg): ['[+/- 2.02e-13]', '[179.346 +/- 3.38e-4]', '[180.654 +/- 3.38e-4]', '[+/- 7.64e-13]'] (none in (0, 45])

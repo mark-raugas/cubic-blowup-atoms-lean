@@ -1,0 +1,15 @@
+1. Res_lam(P6(lam), P6(2c - lam)): diagonal factor P6(c) found: True ; non-diagonal factors of degrees [3, 12] in c
+   factor of degree 1 in sigma (multiplicity 3): 0 positive real zero(s) (exact count)
+   factor of degree 6 in sigma (multiplicity 1): 0 positive real zero(s) (exact count)
+   factor of degree 1 in sigma (multiplicity 6): 0 positive real zero(s) (exact count)
+   factor of degree 3 in sigma (multiplicity 2): 0 positive real zero(s) (exact count)
+   factor of degree 9 in sigma (multiplicity 1): 2 positive real zero(s) (exact count)
+   factor of degree 12 in sigma (multiplicity 1): 0 positive real zero(s) (exact count)
+2. degree-9 factor: positive zeros isolated in rational intervals of width < 1e-30: 0.00250190899041, 1.18975541464
+3. sigma = 0.0025019090 (< sigma_c): xi_0 in [1.2728911 +/- 1.04e-8];
+   real parts of the other five roots: [-0.6438261 +/- 6.18e-8], [-1.170706 +/- 5.25e-7], [-1.170706 +/- 5.25e-7], [-0.6438261 +/- 5.02e-8], [-0.6438261 +/- 5.02e-8]
+   every other root has real part <= -0.643826 < 0 < xi_0: True
+3. sigma = 1.1897554146 (> sigma_c): xi_0 in [11.852641 +/- 4.75e-7];
+   real parts of the other five roots: [-0.13712984 +/- 6.48e-9], [-0.137130 +/- 2.09e-7], [-0.137130 +/- 2.09e-7], [-7.220626 +/- 5.51e-7], [-7.220626 +/- 5.51e-7]
+   every other root has real part <= -0.137130 < 0 < xi_0: True
+Result: at both zeros xi_0 is the unique root of maximal real part: True

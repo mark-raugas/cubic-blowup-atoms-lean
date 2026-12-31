@@ -1,0 +1,430 @@
+[
+ {
+  "theta": 10,
+  "log": {
+   "t1": "4.4859860",
+   "lower_bounds_at_t1": [
+    "2.2776",
+    "2.5546",
+    "6.1737"
+   ],
+   "eps_m1_at_t1": "0.99611",
+   "cover": {
+    "t_lo": "0.95000000",
+    "t1": "4.4859860",
+    "intervals": 17680,
+    "min_ga": "0.20730",
+    "min_gb": "0.97601",
+    "min_gc": "2.5418",
+    "min_cos_arg_increment": "0.98267",
+    "continued_lift_within_1_of_leading_term": true
+   }
+  },
+  "wall_b": {
+   "t_lo": "0.970748432571",
+   "t_hi": "0.970748432571",
+   "ga": "[0.2556 +/- 4.07e-5]",
+   "gb": "[1.0000000 +/- 1.29e-10]",
+   "gc": "[2.6000 +/- 2.90e-5]",
+   "a_minus_beta_minus_2": "[-0.4000 +/- 2.90e-5]",
+   "margin_mid": -0.4000035175375788,
+   "ga_in_01": true,
+   "gc_gt_2": true,
+   "gb_lo_lt1": true,
+   "gb_hi_gt1": true,
+   "ok": true
+  },
+  "geometric": {
+   "ok": false,
+   "why": "no time with kappa = b + 3 above t_lo; t_lo is above t_kappa (at 10 and 15 degrees (H) fails at t_kappa, numerically)"
+  }
+ },
+ {
+  "theta": 15,
+  "log": {
+   "t1": "1.9524258",
+   "lower_bounds_at_t1": [
+    "1.3816",
+    "1.6154",
+    "4.3451"
+   ],
+   "eps_m1_at_t1": "0.99791",
+   "cover": {
+    "t_lo": "0.68000000",
+    "t1": "1.9524258",
+    "intervals": 6363,
+    "min_ga": "0.24749",
+    "min_gb": "0.96888",
+    "min_gc": "2.5823",
+    "min_cos_arg_increment": "0.99043",
+    "continued_lift_within_1_of_leading_term": true
+   }
+  },
+  "wall_b": {
+   "t_lo": "0.697831650533",
+   "t_hi": "0.697831650534",
+   "ga": "[0.310816 +/- 5.78e-7]",
+   "gb": "[1.0000000 +/- 1.65e-11]",
+   "gc": "[2.659178 +/- 4.53e-7]",
+   "a_minus_beta_minus_2": "[-0.340822 +/- 4.53e-7]",
+   "margin_mid": -0.3408216827078312,
+   "ga_in_01": true,
+   "gc_gt_2": true,
+   "gb_lo_lt1": true,
+   "gb_hi_gt1": true,
+   "ok": true
+  },
+  "geometric": {
+   "ok": false,
+   "why": "no time with kappa = b + 3 above t_lo; t_lo is above t_kappa (at 10 and 15 degrees (H) fails at t_kappa, numerically)"
+  }
+ },
+ {
+  "theta": 20,
+  "log": {
+   "t1": "1.1003801",
+   "lower_bounds_at_t1": [
+    "0.95955",
+    "1.1686",
+    "3.4840"
+   ],
+   "eps_m1_at_t1": "0.99628",
+   "cover": {
+    "t_lo": "0.41500000",
+    "t1": "1.1003801",
+    "intervals": 3427,
+    "min_ga": "0.11365",
+    "min_gb": "0.77759",
+    "min_gc": "2.2728",
+    "min_cos_arg_increment": "0.99203",
+    "continued_lift_within_1_of_leading_term": true
+   }
+  },
+  "wall_b": {
+   "t_lo": "0.566033828026",
+   "t_hi": "0.566033828027",
+   "ga": "[0.3689034 +/- 2.50e-8]",
+   "gb": "[1.0000000 +/- 9e-12]",
+   "gc": "[2.7208930 +/- 2.23e-8]",
+   "a_minus_beta_minus_2": "[-0.2791070 +/- 2.23e-8]",
+   "margin_mid": -0.27910701125551024,
+   "ga_in_01": true,
+   "gc_gt_2": true,
+   "gb_lo_lt1": true,
+   "gb_hi_gt1": true,
+   "ok": true
+  },
+  "geometric": {
+   "bracket": [
+    "0.426152112387",
+    "0.426152112387"
+   ],
+   "t_g": "0.4261521000",
+   "H": true,
+   "S": true,
+   "marginS": "[3.61870e-5 +/- 1.53e-11]",
+   "windowH": "[0.0501982 +/- 3.24e-8]",
+   "glued_on_t_g_oo": true,
+   "phases": {
+    "a": "[0.629778643 +/- 3.17e-10]",
+    "b_plus_3": "[1.25567983 +/- 3.42e-9]",
+    "alpha": "[0.426255922 +/- 3.83e-10]",
+    "beta_plus_2": "[1.06999140 +/- 1.60e-9]",
+    "kappa": "[1.25567981 +/- 4.03e-10]",
+    "iota": "[0.579580411 +/- 2.00e-11]",
+    "omega": "[1.25564362 +/- 2.62e-9]"
+   },
+   "ok": true
+  }
+ },
+ {
+  "theta": 25,
+  "log": {
+   "t1": "0.71287458",
+   "lower_bounds_at_t1": [
+    "0.71136",
+    "0.89214",
+    "2.9682"
+   ],
+   "eps_m1_at_t1": "0.99641",
+   "cover": {
+    "t_lo": "0.36600000",
+    "t1": "0.71287458",
+    "intervals": 1735,
+    "min_ga": "0.16337",
+    "min_gb": "0.77413",
+    "min_gc": "2.3244",
+    "min_cos_arg_increment": "0.98928",
+    "continued_lift_within_1_of_leading_term": true
+   }
+  },
+  "wall_b": {
+   "t_lo": "0.488021129162",
+   "t_hi": "0.488021129162",
+   "ga": "[0.42580141 +/- 4.23e-9]",
+   "gb": "[1.0000000 +/- 6e-12]",
+   "gc": "[2.7811369 +/- 2.29e-8]",
+   "a_minus_beta_minus_2": "[-0.21886312 +/- 2.90e-9]",
+   "margin_mid": -0.21886312067581135,
+   "ga_in_01": true,
+   "gc_gt_2": true,
+   "gb_lo_lt1": true,
+   "gb_hi_gt1": true,
+   "ok": true
+  },
+  "geometric": {
+   "bracket": [
+    "0.374888523548",
+    "0.374888523548"
+   ],
+   "t_g": "0.3748885000",
+   "H": true,
+   "S": true,
+   "marginS": "[0.000119210 +/- 1.66e-10]",
+   "windowH": "[0.106432 +/- 7.33e-8]",
+   "glued_on_t_g_oo": true,
+   "phases": {
+    "a": "[0.706554318 +/- 3.91e-10]",
+    "b_plus_3": "[1.27488250 +/- 2.22e-9]",
+    "alpha": "[0.447084175 +/- 4.62e-11]",
+    "beta_plus_2": "[1.08710165 +/- 8.85e-10]",
+    "kappa": "[1.27488246 +/- 2.25e-9]",
+    "iota": "[0.600122392 +/- 3.89e-10]",
+    "omega": "[1.27476325 +/- 2.09e-9]"
+   },
+   "ok": true
+  }
+ },
+ {
+  "theta": 30,
+  "log": {
+   "t1": "0.50423825",
+   "lower_bounds_at_t1": [
+    "0.54471",
+    "0.68483",
+    "2.6041"
+   ],
+   "eps_m1_at_t1": "0.99948",
+   "cover": {
+    "t_lo": "0.33200000",
+    "t1": "0.50423825",
+    "intervals": 862,
+    "min_ga": "0.21026",
+    "min_gb": "0.77049",
+    "min_gc": "2.3720",
+    "min_cos_arg_increment": "0.98564",
+    "continued_lift_within_1_of_leading_term": true
+   }
+  },
+  "wall_b": {
+   "t_lo": "0.436224074012",
+   "t_hi": "0.436224074013",
+   "ga": "[0.48011976 +/- 3.21e-9]",
+   "gb": "[1.0000000 +/- 6e-12]",
+   "gc": "[2.8385228 +/- 1.94e-9]",
+   "a_minus_beta_minus_2": "[-0.16147720 +/- 1.94e-9]",
+   "margin_mid": -0.1614771987455733,
+   "ga_in_01": true,
+   "gc_gt_2": true,
+   "gb_lo_lt1": true,
+   "gb_hi_gt1": true,
+   "ok": true
+  },
+  "geometric": {
+   "bracket": [
+    "0.339872207681",
+    "0.339872207681"
+   ],
+   "t_g": "0.3398722000",
+   "H": true,
+   "S": true,
+   "marginS": "[0.000278176 +/- 8.73e-11]",
+   "windowH": "[0.158519 +/- 1.83e-7]",
+   "glued_on_t_g_oo": true,
+   "phases": {
+    "a": "[0.779121835 +/- 2.35e-10]",
+    "b_plus_3": "[1.29359894 +/- 3.94e-9]",
+    "alpha": "[0.467482989 +/- 3.02e-10]",
+    "beta_plus_2": "[1.10415600 +/- 1.79e-9]",
+    "kappa": "[1.29359893 +/- 1.43e-9]",
+    "iota": "[0.620602653 +/- 5.40e-12]",
+    "omega": "[1.29332075 +/- 2.49e-9]"
+   },
+   "ok": true
+  }
+ },
+ {
+  "theta": 35,
+  "log": {
+   "t1": "0.38204150",
+   "lower_bounds_at_t1": [
+    "0.42843",
+    "0.55948",
+    "2.3728"
+   ],
+   "eps_m1_at_t1": "0.99752",
+   "cover": {
+    "t_lo": "0.31000000",
+    "t1": "0.38204150",
+    "intervals": 361,
+    "min_ga": "0.26186",
+    "min_gb": "0.77396",
+    "min_gc": "2.4305",
+    "min_cos_arg_increment": "0.98080",
+    "continued_lift_within_1_of_leading_term": true
+   }
+  },
+  "wall_b": {
+   "t_lo": "0.399439949844",
+   "t_hi": "0.399439949844",
+   "ga": "[0.53168429 +/- 9.63e-10]",
+   "gb": "[1.0000000 +/- 4.3e-12]",
+   "gc": "[2.8928691 +/- 3.97e-8]",
+   "a_minus_beta_minus_2": "[-0.10713094 +/- 9.20e-10]",
+   "margin_mid": -0.10713093936748974,
+   "ga_in_01": true,
+   "gc_gt_2": true,
+   "gb_lo_lt1": true,
+   "gb_hi_gt1": true,
+   "ok": true
+  },
+  "geometric": {
+   "bracket": [
+    "0.314539048490",
+    "0.314539048490"
+   ],
+   "t_g": "0.3145390000",
+   "H": true,
+   "S": true,
+   "marginS": "[0.000527658 +/- 1.49e-10]",
+   "windowH": "[0.207148 +/- 2.77e-7]",
+   "glued_on_t_g_oo": true,
+   "phases": {
+    "a": "[0.848103404 +/- 2.24e-10]",
+    "b_plus_3": "[1.31190950 +/- 1.97e-10]",
+    "alpha": "[0.487482934 +/- 3.18e-10]",
+    "beta_plus_2": "[1.12117587 +/- 9.74e-10]",
+    "kappa": "[1.31190939 +/- 8.38e-11]",
+    "iota": "[0.640955127 +/- 1.52e-10]",
+    "omega": "[1.31138173 +/- 1.77e-9]"
+   },
+   "ok": true
+  }
+ },
+ {
+  "theta": 40,
+  "log": {
+   "t1": "0.30269089",
+   "lower_bounds_at_t1": [
+    "0.33654",
+    "0.43958",
+    "2.1720"
+   ],
+   "eps_m1_at_t1": "0.99924",
+   "cover": {
+    "t_lo": "0.28800000",
+    "t1": "0.30269089",
+    "intervals": 74,
+    "min_ga": "0.29680",
+    "min_gb": "0.76320",
+    "min_gc": "2.4588",
+    "min_cos_arg_increment": "0.97808",
+    "continued_lift_within_1_of_leading_term": true
+   }
+  },
+  "wall_b": {
+   "t_lo": "0.372259634117",
+   "t_hi": "0.372259634117",
+   "ga": "[0.58072708 +/- 8.38e-10]",
+   "gb": "[1.0000000 +/- 5e-12]",
+   "gc": "[2.9444015 +/- 7.96e-9]",
+   "a_minus_beta_minus_2": "[-0.055598508 +/- 3.84e-10]",
+   "margin_mid": -0.05559850778387068,
+   "ga_in_01": true,
+   "gc_gt_2": true,
+   "gb_lo_lt1": true,
+   "gb_hi_gt1": true,
+   "ok": true
+  },
+  "geometric": {
+   "bracket": [
+    "0.295623763974",
+    "0.295623763974"
+   ],
+   "t_g": "0.2956238000",
+   "H": true,
+   "S": true,
+   "marginS": "[0.000871689 +/- 2.71e-10]",
+   "windowH": "[0.252981 +/- 3.32e-7]",
+   "glued_on_t_g_oo": true,
+   "phases": {
+    "a": "[0.914125509 +/- 4.45e-10]",
+    "b_plus_3": "[1.32987563 +/- 3.51e-9]",
+    "alpha": "[0.507111565 +/- 1.31e-11]",
+    "beta_plus_2": "[1.13818067 +/- 2.50e-9]",
+    "kappa": "[1.32987572 +/- 2.63e-9]",
+    "iota": "[0.661144177 +/- 5.51e-11]",
+    "omega": "[1.32900394 +/- 2.24e-9]"
+   },
+   "ok": true
+  }
+ },
+ {
+  "theta": 45,
+  "log": {
+   "t1": "0.27600000",
+   "lower_bounds_at_t1": [
+    "0.34545",
+    "0.54871",
+    "2.2951"
+   ],
+   "eps_m1_at_t1": "0.89769",
+   "cover": {
+    "t_lo": "0.27600000",
+    "t1": "0.27600000",
+    "intervals": 0,
+    "min_ga": "none (no interval needed)",
+    "min_gb": "none (no interval needed)",
+    "min_gc": "none (no interval needed)",
+    "min_cos_arg_increment": "none (no interval needed)",
+    "continued_lift_within_1_of_leading_term": true
+   }
+  },
+  "wall_b": {
+   "t_lo": "0.351738891671",
+   "t_hi": "0.351738891671",
+   "ga": "[0.62758889 +/- 3.00e-10]",
+   "gb": "[1.0000000 +/- 5e-12]",
+   "gc": "[2.9934583 +/- 4.43e-8]",
+   "a_minus_beta_minus_2": "[-0.006541744 +/- 2.14e-10]",
+   "margin_mid": -0.006541744122682504,
+   "ga_in_01": true,
+   "gc_gt_2": true,
+   "gb_lo_lt1": true,
+   "gb_hi_gt1": true,
+   "ok": true
+  },
+  "geometric": {
+   "bracket": [
+    "0.281297377886",
+    "0.281297377886"
+   ],
+   "t_g": "0.2812974000",
+   "H": true,
+   "S": true,
+   "marginS": "[0.00130244 +/- 7.76e-10]",
+   "windowH": "[0.296579 +/- 7.42e-8]",
+   "glued_on_t_g_oo": true,
+   "phases": {
+    "a": "[0.977732384 +/- 1.48e-10]",
+    "b_plus_3": "[1.34755009 +/- 7.08e-10]",
+    "alpha": "[0.526396512 +/- 4.46e-10]",
+    "beta_plus_2": "[1.15518857 +/- 3.60e-9]",
+    "kappa": "[1.34755015 +/- 2.22e-11]",
+    "iota": "[0.681153310 +/- 3.08e-10]",
+    "omega": "[1.34624765 +/- 6.81e-11]"
+   },
+   "ok": true
+  }
+ }
+]

@@ -1,0 +1,53 @@
+=== A. cohomology of B = Bl_p P^4 ===
+int_B x^3E = 1  int_B H^4 = 1  int_B E^4 = -1  x^4 = 0
+c1(B) = 5H - 3E = 2*E + 5*x ;  c1(B) - L = 2*x = 2x = c1(Y~)
+int_{Y~} x^3 = int_B L x^3 = 2 (degree of the projection f: Y~ -> P^3)
+L.e = 1, L.lt = 2 (H.e = 0, H.lt = 1, E.e = -1, E.lt = 1); c1(Y~).e = 2, c1(Y~).lt = 0: weak Fano, c1.beta in 2Z
+
+=== B. spectrum (q = 1) ===
+dim R_s = 8   dim L.R_s = 6
+charpoly of c1 = 2x on L.R_s: lam**2*(16*lam**4*s**2 - 8*lam**4*s + lam**4 - 144*lam**2*s + 4*lam**2 - 432*s)/(4*s - 1)**2
+equals lam^2 Q_s(lam^2)/(1-4s)^2: True
+rank c1, rank c1^2 on L.R_s: 5 4 (one Jordan block of size 2 at 0)
+E = w x on the points with x != 0: (x+E)E = sL^2 gives -4*s*w**2 - 12*s*w - 9*s + w**2 + w = 0
+x^4 = EL gives x^2 = w(3+2w), V = (2x)^2: Res_w(quad, V - 4w(3+2w)) = 16*V**2*s**2 - 8*V**2*s + V**2 - 144*V*s + 4*V - 432*s
+disc_V Q_s = 16*(12*s + 1)**3 ;  Q_s(0) = -432*s ;  product of roots = -432*s/(4*s - 1)**2
+fourfold relation: Q_s(4U/27)*(27/4)^2 = P_s(U): True
+Res_V(Q_s(V), Q_s(-V)) = -27648*s*(4*s - 1)**2*(36*s - 1)**2  => rho = u_+/r_S = 1 iff s = 1/36
+rho_threefold^2 = rho_fourfold^3 (same s)
+  s=0.001    u_+=0.330118 r_S=1.999003 rho=0.16514 beta=arg(u_+ + i r_S)=80.623 deg  (pi/2 - beta = 9.377 deg)
+  s=0.005    u_+=0.751698 r_S=1.995067 rho=0.37678 beta=arg(u_+ + i r_S)=69.355 deg  (pi/2 - beta = 20.645 deg)
+  s=0.02     u_+=1.612807 r_S=1.981010 rho=0.81413 beta=arg(u_+ + i r_S)=50.850 deg  (pi/2 - beta = 39.150 deg)
+  s=0.027778 u_+=1.974111 r_S=1.974111 rho=1.00000 beta=arg(u_+ + i r_S)=45.000 deg  (pi/2 - beta = 45.000 deg)
+  s=0.05     u_+=2.970615 r_S=1.955647 rho=1.51899 beta=arg(u_+ + i r_S)=33.358 deg  (pi/2 - beta = 56.642 deg)
+  s=0.125    u_+=7.721579 r_S=1.903359 rho=4.05682 beta=arg(u_+ + i r_S)=13.847 deg  (pi/2 - beta = 76.153 deg)
+  s=0.2      u_+=24.969271 r_S=1.861320 rho=13.41482 beta=arg(u_+ + i r_S)=4.263 deg  (pi/2 - beta = 85.737 deg)
+  s=0.24     u_+=138.215021 r_S=1.841757 rho=75.04521 beta=arg(u_+ + i r_S)=0.763 deg  (pi/2 - beta = 89.237 deg)
+small s: V_+ = 108*sv + O(sv**2)  (108 s = T_Y^2 Q_Y, Q_Y = s)
+
+=== C. Euler pairings on ambient classes ===
+chi(O(k x)) = (k + 1)*(k**2 + 2*k + 3)/3  = chi(P3,O(k)) + chi(P3,O(k-2)): True
+chi(pi*O(k)), k=-2..3: [-1, 0, 1, 5, 15, 34] (cubic threefold: -1,0,1,5,15,34)
+chi(jOE(m), jOE(m)) = 1  chi(jOE(m-1), jOE(m)) = 2  chi(jOE(m), jOE(m-1)) = 0
+Kuznetsov classes k1 = 10[O]-5[O(1)]+[O(2)], k2 = 41[O]-15[O(1)]+[O(3)] (pulled back):
+  chi(O,k), chi(O(1),k), chi(jOE,k), chi(k,jOE(-1)), chi(k, pi*O(-1)) for k1, k2: [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+  chi-Gram on (k1, k2): [[-9, -36], [-45, -189]]  det = 81  symmetrised: [[-18, -81], [-81, -378]]
+  Psi k1 = [-5, 1], Psi k2 = [-21, 4]  (in the basis k1, k2; paper: -5k1+k2, -21k1+4k2)
+  [pi*G (x) O(H-E)] = [pi*(G(1))] - rk(G)[jOE]: True (rk k1 = 6 , rk k2 = 27 )
+mutations:  [O(E-H)] = [pi*O(-1)] + [jOE(-1)]: True ;  [O(-E)] = [O] - [jOE]: True
+  chi(jOE(-1), pi*O(-1)) = -1 (= dim of RHom up to sign: C[-1])  chi(O, jOE) = 1  chi(jOE, O) = 0  chi(pi*O(-1), jOE(-1)) = 0
+decomposition A: chi(later, earlier) = 0 off Ku: True; chi(E_j,E_j) = [1, 1, 1, 1]
+   Gram matrix [[1, -1, -6, -27, -1, 2], [0, 1, 9, 45, 5, 1], [0, 0, -9, -36, 9, 6], [0, 0, -45, -189, 36, 27], [0, 0, 0, 0, 1, 1], [0, 0, 0, 0, 0, 1]]  det 81
+decomposition B: chi(later, earlier) = 0 off Ku: True; chi(E_j,E_j) = [1, 1, 1, 1]
+   Gram matrix [[1, 1, 3, 18, 1, 4], [0, 1, -6, -27, -3, -1], [0, 0, -9, -36, 3, 9], [0, 0, -45, -189, 9, 36], [0, 0, 0, 0, 1, 1], [0, 0, 0, 0, 0, 1]]  det 81
+Stokes orthogonality, regime A, line of xi_1 in span(O(E-H), jOE(-1)) with chi(., jOE(-1)) = 0:
+  b = [-a]  class pi*O(-1)
+Stokes orthogonality, regime B, line of eta_0 in span(jOE, O) with chi(O, .) = 0:
+  b = [-a]  class = -[O(-E)]: True
+Basis check: Gram det of {pi*O(-1), pi*O, pi*O(1), pi*O(2), jOE(-1), jOE} = 81
+
+=== D. Stokes directions and free intervals ===
+on 3300 values of s in (0,1/4): G_s = (-(pi-beta), pi-beta), F_s = (-pi-beta, beta); the xi1-line is constant on (0,beta),
+  the eta0-line on (beta, pi/2), the eta1-line on (-beta, pi+beta), A_0 on (0, pi/2): True
+  eta0 = -i r_S is the unique maximiser of -Im u along arg z = -pi/2, relative margin min (gap/r_S) = 1.0
+  xi0 = u_+ is the unique maximiser of Re u for every s (the others have real part -u_+, 0, 0, 0)

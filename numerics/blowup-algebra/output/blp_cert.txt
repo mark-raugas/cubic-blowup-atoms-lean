@@ -1,0 +1,7 @@
+1. normal forms of th_y, th_s on the 10 standard monomials th_y^a th_s^b (a <= 4, b <= 1): all 20 certificates d th th^m = R + A1 o P1 + A2 o P2 verified through symbols: True
+   denominators d: ['(-1, [(4*v - 1, 1)])', '(-1, [(4*v - 1, 3)])', '(1, [(4*v - 1, 2)])', '(1, [])']
+2. th_y^2 n1 = (B0 n1 + B1 th_y n1 + A1 P1 + A2 P2)/d with d = (-1, []) ; verified through symbols: True ; sizes (terms) B0, B1, A1, A2: [0, 0, 5, 3]
+2. th_s n1 = (B0 n1 + B1 th_y n1 + A1 P1 + A2 P2)/d with d = (2, [(4*v - 1, 1)]) ; verified through symbols: True ; sizes (terms) B0, B1, A1, A2: [0, 2, 2, 2]
+2. th_s th_y n1 = (B0 n1 + B1 th_y n1 + A1 P1 + A2 P2)/d with d = (-1, []) ; verified through symbols: True ; sizes (terms) B0, B1, A1, A2: [0, 0, 4, 4]
+3. d L_s = B0 o n1 + B1 o th_y n1 + A1 o P1 + A2 o P2 with d = (2, [(4*v - 1, 1)]) ; verified through symbols: True
+   sizes (terms): B0, B1, A1, A2 = [10, 13, 66, 35] ; orders of A1, A2: [3, 3]

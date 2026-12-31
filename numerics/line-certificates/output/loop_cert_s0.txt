@@ -1,0 +1,29 @@
+=== (S0) on [0.0001, s_+)
+   ... s = 0.000219464, intervals 20000, h = 9.23e-09, mins {'Spi': 89.19, 'Spo': 89.15, 'Xp': 51.67}
+   ... s = 0.000478221, intervals 40000, h = 2.72e-08, mins {'Spi': 89.19, 'Spo': 89.11, 'Xp': 51.67}
+   ... s = 0.001032098, intervals 60000, h = 4.02e-08, mins {'Spi': 89.19, 'Spo': 89.03, 'Xp': 51.67}
+   ... s = 0.002205709, intervals 80000, h = 1.19e-07, mins {'Spi': 89.19, 'Spo': 88.86, 'Xp': 51.67}
+   ... s = 0.004728558, intervals 100000, h = 1.75e-07, mins {'Spi': 89.19, 'Spo': 88.49, 'Xp': 51.67}
+   ... s = 0.010793928, intervals 120000, h = 5.17e-07, mins {'Spi': 88.36, 'Spo': 87.6, 'Xp': 51.67}
+   ... s = 0.031152304, intervals 140000, h = 3.06e-06, mins {'Spi': 76.13, 'Spo': 77.72, 'Xp': 51.67}
+   ... s = 0.242625065, intervals 160000, h = 7.22e-05, mins {'Spi': 56.27, 'Spo': 39.96, 'Xp': 51.67}
+   ... s = 2.728100228, intervals 180000, h = 6.66e-06, mins {'Spi': 16.68, 'Spo': 12.98, 'Xp': 51.67}
+   ... s = 2.764637534, intervals 200000, h = 6.14e-07, mins {'Spi': 16.44, 'Spo': 12.88, 'Xp': 51.67}
+   ... s = 2.773473853, intervals 220000, h = 4.53e-07, mins {'Spi': 16.38, 'Spo': 12.85, 'Xp': 51.67}
+   ... s = 2.777926499, intervals 240000, h = 1.67e-07, mins {'Spi': 16.35, 'Spo': 12.83, 'Xp': 51.67}
+   ... s = 2.780724434, intervals 260000, h = 1.24e-07, mins {'Spi': 16.33, 'Spo': 12.82, 'Xp': 51.67}
+   ... s = 2.782690047, intervals 280000, h = 9.12e-08, mins {'Spi': 16.32, 'Spo': 12.82, 'Xp': 51.67}
+   ... s = 2.784167593, intervals 300000, h = 6.73e-08, mins {'Spi': 16.31, 'Spo': 12.81, 'Xp': 51.67}
+   ... s = 2.785330341, intervals 320000, h = 4.97e-08, mins {'Spi': 16.3, 'Spo': 12.81, 'Xp': 51.67}
+   ... s = 2.786276160, intervals 340000, h = 7.33e-08, mins {'Spi': 16.29, 'Spo': 12.81, 'Xp': 51.67}
+   ... s = 2.787065138, intervals 360000, h = 5.41e-08, mins {'Spi': 16.29, 'Spo': 12.8, 'Xp': 51.67}
+   ... s = 2.787736267, intervals 380000, h = 3.99e-08, mins {'Spi': 16.28, 'Spo': 12.8, 'Xp': 51.67}
+   ... s = 2.788316244, intervals 400000, h = 2.95e-08, mins {'Spi': 16.28, 'Spo': 12.8, 'Xp': 51.67}
+   ... s = 2.788823917, intervals 420000, h = 2.18e-08, mins {'Spi': 16.27, 'Spo': 12.8, 'Xp': 51.67}
+   ... s = 2.789273240, intervals 440000, h = 3.21e-08, mins {'Spi': 16.27, 'Spo': 12.79, 'Xp': 51.67}
+   ... s = 2.789674543, intervals 460000, h = 2.37e-08, mins {'Spi': 16.27, 'Spo': 12.79, 'Xp': 51.67}
+  covered [0.0001, 2.790000000] with 477926 intervals; certified min distances (deg): {'Spi': 16.265, 'Spo': 12.792, 'Xp': 51.667}
+  end piece: the merging pair is ['Spo', 'Smo']
+  end piece [2.7900, 2.8006] (530 intervals, delta = 0.001): certified min distances (deg): {'Spi': 16.147, 'Spo': 10.26, 'Xp': 90.0}
+  overall (S0) on [0.0001, s_+): {'Spi': 16.147, 'Spo': 10.26, 'Xp': 51.667}
+ t = 44.1 s

@@ -1,0 +1,9 @@
+norm-2 vectors searched: 17292
+E6 in A2(-1) + Z^6: YES; images of the simple roots (A2 coordinates, then Z^6):
+[[-2 -2 -2 -2 -1 -1  0  0]
+ [-2 -2 -2 -2  0  0 -1 -1]
+ [-2  0 -2  1 -1  0 -2  0]
+ [-1  1 -1  2 -1 -1  0 -1]
+ [-2  1 -2  2  0 -2 -2  0]
+ [-1  1 -2  2  0  0  0  0]]
+Gram matrix equals the E6 Cartan matrix: True

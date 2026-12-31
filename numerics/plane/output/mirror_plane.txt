@@ -1,0 +1,16 @@
+1. critical point: t1 = a, t3 = 1-2a, t4 = t5 = (3a-1)/(1-2a)^2, t2 = a t4/(1-2a), sigma = a^3(3a-1)^3/(1-2a)^6
+   Lagrange equations satisfied: True ; W1 = 1: True
+   critical value T(a) = -(3*a - 1)/(2*a - 1)**3
+   d sigma^(1/3)/da =  -(4*a - 1)/(2*a - 1)**3 > 0 on (1/3,1/2): unique critical point for each sigma > 0
+   Res_a(T - T(a), sigma - sigma(a)) = -T**6 - 3*T**5 + 48*T**4*sigma - 3*T**4 + 960*T**3*sigma - T**3 - 768*T**2*sigma**2 + 2424*T**2*sigma + 13056*T*sigma**2 + 2268*T*sigma + 4096*sigma**3 - 3456*sigma**2 + 729*sigma
+   P6(T) divides it: True
+   (derivation: t1 = sigma/P from d/dt1; t4 = t5 from d/dt4 - d/dt5; t3 = 1 - 2a from W1 = 1; then x = (3a-1)/(1-2a)^2 and
+    positivity forces 1/3 < a < 1/2)
+2. P6(0) = -sigma*(64*sigma - 27)**2 ; disc has no root in sigma > 0 (see plane_spectrum); at sigma = 1/20: 1 positive root(s), 2 real roots
+3. midpoint polynomial Res_lam(P6(lam), P6(2c - lam)) factors as (deg in c): [(3, 2), (6, 1), (12, 2)]
+   diagonal factor found: True ; other factors (deg in c): [3, 12]
+   Res_c(P6(c), midpoint factor) = const * (64*sigma + 1)^3 * (deg-6 poly)^1
+   Res_c(P6(c), midpoint factor) = const * (sigma)^6 * (16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)^2 * (deg-9 poly)^1 * (deg-12 poly)^1
+     positive roots of a factor of degree 9: [0.00250190899041, 1.18975541464]
+       at sigma = 0.00250190899: X0 = 1.27289110, max Re of the other roots = -0.64382609
+       at sigma = 1.189755415: X0 = 11.85264059, max Re of the other roots = -0.13712984

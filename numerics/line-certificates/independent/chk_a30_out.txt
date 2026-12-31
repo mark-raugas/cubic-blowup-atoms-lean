@@ -1,0 +1,5 @@
+winding of eta-xi around the circle: 0.9999999999999921
+monodromy: max |track_end - track_start| = 1.8534775003644218e-14
+arg lift range start 1.4835 end 7.7667
+zeros of s(s^2-16)q4q6 in the disc (argument principle): 1.0
+zeros of q6 in the disc: 1.0

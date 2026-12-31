@@ -1,0 +1,21 @@
+pi^*[P] = {a: -1, b: 2, c: -1} ; int (pi^*P)^2 = 3 (P^2 = 3); int pi^*P.H^2 = 1
+c_2(N_{P/X}) = 3, c_1 = 0, so ch(O_P) = [P] - pt/4 on X
+chi(O_P,O_P) = 3 ; chi(O,O_P) = 1 ; chi(O_P(1),O_P) = 3
+checks: chi(O,O) = 1 ; chi(O, O(H)) = 6 (= h^0(O_X(1)) = 6); chi(O,O(f)) = 3 (= 3); chi(O,O(E)) = 1
+Orlov <pi*A_X, O, O(H), O(2H), jO_E, jO_E(H), jO_E(2H)>: Gram chi(E_i,E_j) = [[1, 6, 21, 1, 3, 6], [0, 1, 6, 0, 1, 3], [0, 0, 1, 0, 0, 1], [0, 0, 0, 1, 3, 6], [0, 0, 0, 0, 1, 3], [0, 0, 0, 0, 0, 1]]
+rank of <O(k), O_P(k)> in H*_alg(X) (numerical classes) = 6
+dimension of the A_X-part of the span: 11
+projections (coefficients of O, O(1), O(2) subtracted): {'O(3)': {c0: 19, c1: -15, c2: 6}, 'O(4)': {c0: 105, c1: -71, c2: 21}, 'O_P(1)': {c0: -3, c1: 1, c2: 0}, 'O_P': {c0: 1, c1: 0, c2: 0}}
+chi on ['l1 = pr O(3)', 'l2 = pr O(4)', 'lP = pr O_P(1)', 'lP0 = pr O_P'] = [[-18, -99, 3, 0], [-99, -558, 18, -3], [3, 18, 2, 3], [0, -3, 3, 2]]
+Z-rank of the lattice spanned by O(k), O_P(k), O_l(k), O_pt (numerical classes): 6
+K_num(A_X) has rank 3 ; chi-Gram on an HNF basis = [[22, 25, 32], [25, 10, 16], [32, 16, 24]] ; det = 8
+classes in K_num(A_X) cap A_2(x)Q with chi(v,v) = -2 (coefficients <= 4 on the HNF basis): [(-1, -4, 4), (1, 4, -4)]
+A_2 sublattice: chi-Gram on its HNF basis = [[-14, 9], [9, -6]]
+basis lambda_1, lambda_2 (A_2), lambda_3 of K_num(A_X): HNF coefficients [-2, -11, 10] [1, 4, -4] (0, -1, 1) ; chi-Gram = [[-2, 1, 0], [1, -2, -1], [0, -1, 2]] ; det = 8
+  lambda1 = (-19/3)O(0) + (5)O(1) + (-2)O(2) + (1/3)O(3)
+  lambda2 = (3)O(0) + (-19/3)O(1) + (5)O(2) + (-2)O(3) + (1/3)O(4)
+  lambda3 = (-1)O(0) + (1)O_P
+Mukai form -chi: eigenvalues -2.249141, 1.146365, 3.102775 ; signature (2, 1)
+window decomposition: Gram chi(E_i,E_j) of ['O(-H)', 'O(-f)', 'jO_E(E)', 'O', 'O(f)', 'O(H)'] = [[1, 1, 0, 6, 15, 21], [0, 1, 3, 3, 6, 15], [0, 0, 1, -1, -3, -3], [0, 0, 0, 1, 3, 6], [0, 0, 0, 0, 1, 1], [0, 0, 0, 0, 0, 1]]
+  chi(pi^*lambda_i, E_j), j <= 3: [[0, 0, 0], [0, 0, 0], [0, 0, 0]] ; chi(E_j, pi^*lambda_i), j >= 4: [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+  lambda Gram on X~ (pi^* preserves chi): [[-2, 1, 0], [1, -2, -1], [0, -1, 2]]

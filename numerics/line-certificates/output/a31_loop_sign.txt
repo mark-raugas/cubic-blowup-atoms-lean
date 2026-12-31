@@ -1,0 +1,5 @@
+N = 200000 arcs; Xp-track sign of Im(u e^{-i psi_w}): + on arcs [0, 175096), undecided on [175096, 175107] (a in [0.8754800, 0.8755400]), - on (175107, 200000)
+f'(a) < 0 certified on arcs [175046, 175157] (the run plus 50 arcs each side); max upper bound of f' = -0.879328
+=> on the clockwise loop the sign of Im(u e^{-i psi_w}) on the Xp-track changes exactly once, from + to -,
+   at a unique a_* in [0.8754800, 0.8755400]
+ t = 10.3 s

@@ -1,0 +1,33 @@
+checks of named classes:
+  [F0] = R_{Pm} R_b a      : True
+  [L_b Pm] = [O(E-H)]      : True
+  [R_c P1] = [O(H-E)]      : True
+  [L_O c]  = -[O(-E)]      : True
+  [L_b F0] = [R_M a]       : True
+  [L_Pm F0] = [R_b a]      : True
+  [L_{O(-E)} L_O N] = -[Lam]: True
+
+(a) Gram matrices (chi(E_i, E_j), i > j must vanish) and spans
+  A   lower = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  diag = [1, 1, 1, 1, 1, 1]  spans True True  -> OK
+  C   lower = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  diag = [1, 1, 1, 1, 1, 1]  spans True True  -> OK
+  B   lower = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  diag = [1, 1, 1, 1, 1, 1]  spans True True  -> OK
+  A1  lower = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  diag = [1, 1, 1, 1, 1, 1]  spans True True  -> OK
+  A2  lower = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  diag = [1, 1, 1, 1, 1, 1]  spans True True  -> OK
+  C1  lower = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  diag = [1, 1, 1, 1, 1, 1]  spans True True  -> OK
+  D-  lower = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  diag = [1, 1, 1, 1, 1, 1]  spans True True  -> OK
+  B1  lower = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  diag = [1, 1, 1, 1, 1, 1]  spans True True  -> OK
+  B2  lower = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  diag = [1, 1, 1, 1, 1, 1]  spans True True  -> OK
+  D+  lower = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  diag = [1, 1, 1, 1, 1, 1]  spans True True  -> OK
+
+(b), (c), (d) at sample s
+  s = 1/1000  beta = 0.2977  ties T3=0.2977, T2=0.5236, T1=0.7495  keys ['A', 'A1', 'A2', 'D-']  dirs True  slopes True  mutations True
+  s = 1/300   beta = 0.4696  ties T3=0.4696, T2=0.5236, T1=0.5776  keys ['A', 'A1', 'A2', 'D-']  dirs True  slopes True  mutations True
+  s = 1/100   beta = 0.7158  ties T1=0.3314, T2=0.5236, T3=0.7158  keys ['A', 'C', 'C1', 'D-']  dirs True  slopes True  mutations True
+  s = 1/50    beta = 0.9292  ties T1=0.1180, T2=0.5236, T3=0.9292  keys ['A', 'C', 'C1', 'D-']  dirs True  slopes True  mutations True
+  s = 1/30    beta = 1.1171  ties T1'=0.0699, T2=0.5236, T3'=0.9773  keys ['B', 'C', 'C1', 'D+']  dirs True  slopes True  mutations True
+  s = 1/20    beta = 1.2826  ties T1'=0.2354, T2=0.5236, T3'=0.8118  keys ['B', 'C', 'C1', 'D+']  dirs True  slopes True  mutations True
+  s = 1/12    beta = 1.5066  ties T1'=0.4594, T2=0.5236, T3'=0.5878  keys ['B', 'C', 'C1', 'D+']  dirs True  slopes True  mutations True
+  s = 1/8     beta = 1.6936  ties T3'=0.4008, T2=0.5236, T1'=0.6464  keys ['B', 'B1', 'B2', 'D+']  dirs True  slopes True  mutations True
+  s = 1/5     beta = 1.9277  ties T3'=0.1667, T2=0.5236, T1'=0.8805  keys ['B', 'B1', 'B2', 'D+']  dirs True  slopes True  mutations True
+
+ALL CHECKS PASS

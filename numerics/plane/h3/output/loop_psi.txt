@@ -1,0 +1,4 @@
+1. 20000 arcs of |sigma| = 1e-4: roots simple, nonzero and linked
+2. psi(phi) = 30 deg + phi/3 is admissible for the 0-row along the loop; least angle to a direction arg u: 22.254 deg (arc 19999)
+3. at sigma = r0: arg X+ in [120.797196329018 +/- 5.34e-13] deg; PSI0 < arg X+: True ; end ray 150 deg < arg X+ + 90 deg: True ; Re(X+ e^{-i 150 deg}) = [0.36196117479381 +/- 6.41e-15] > 0: True
+   time 1.0 s

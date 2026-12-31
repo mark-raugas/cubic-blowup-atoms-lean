@@ -1,0 +1,40 @@
+Independent analytic check of Table rays:tab:X.
+chi(O,O(1)) = 6  chi(O,O(2)) = 21  chi(O(1),O) = 0
+A_2 basis (line-bundle combinations): [{-2: -1, -1: 6, 0: -6, 1: 1}, {-2: -6, -1: 35, 0: -21, 2: 1}]  Gram: [[Fraction(-18, 1), Fraction(-99, 1)], [Fraction(-99, 1), Fraction(-558, 1)]]
+
+interval (0, pi/6), ray 15.0 deg (spreads at t = [6, 10, 14])
+  O(-1)          carries 9z   R(central, t=14) = (-88.797396 + 149.33558j)  spread: 0.042 -> 0.025 -> 0.017
+  O              carries 9    R(central, t=14) = (170.99514 - 0.57237222j)  spread: 0.039 -> 0.024 -> 0.017
+  O(1)           carries 9z2  R(central, t=14) = (-88.835431 - 150.5417j)   spread: 0.042 -> 0.025 -> 0.017
+  atom v1                z^-1 Z (central, t=14) = (-18078.07 - 10457.712j)   spread: 0.0036 -> 0.0022 -> 0.0015
+  atom v2                z^-1 Z (central, t=14) = (-90383.902 - 73215.147j)  spread: 0.0036 -> 0.0022 -> 0.0015
+
+interval (pi/6, pi/3), ray 45.0 deg (spreads at t = [6, 10, 14])
+  O(-1)          carries 9z   R(central, t=14) = (-88.168602 + 148.3312j)   spread: 0.041 -> 0.024 -> 0.017
+  Omega(1)|X     carries 9z2  R(central, t=14) = (-88.243377 - 151.61231j)  spread: 0.041 -> 0.024 -> 0.017
+  O              carries 9    R(central, t=14) = (171.55271 - 1.578052j)    spread: 0.04 -> 0.024 -> 0.017
+  atom v1                z^-1 Z (central, t=14) = (-18078.068 - 10444.821j)  spread: 0.0036 -> 0.0022 -> 0.0015
+  atom v2                z^-1 Z (central, t=14) = (-90372.729 - 73144.242j)  spread: 0.0036 -> 0.0022 -> 0.0015
+  control O(1) [mutated at pi/6]     carries 9z2  spread: 2.9e+4 -> 8.5e+6 -> 2.5e+9
+
+interval (pi/3, pi/2), ray 75.0 deg (spreads at t = [6, 10, 14])
+  O(-1)          carries 9z   R(central, t=14) = (-87.14299 + 147.77998j)   spread: 0.04 -> 0.024 -> 0.017
+  T(-2)|X        carries 9z2  R(central, t=14) = (-87.178425 - 152.22716j)  spread: 0.041 -> 0.024 -> 0.017
+  O              carries 9    R(central, t=14) = (172.54289 - 2.190649j)    spread: 0.041 -> 0.024 -> 0.017
+  atom v1                z^-1 Z (central, t=14) = (-18084.514 - 10433.655j)  spread: 0.0036 -> 0.0022 -> 0.0015
+  atom v2                z^-1 Z (central, t=14) = (-90398.518 - 73077.252j)  spread: 0.0036 -> 0.0022 -> 0.0015
+  control Omega(1)|X [mutated at pi/3] carries 9z2  spread: 9.5e+4 -> 4.2e+6 -> 1.6e+8
+
+interval (pi/2, 2pi/3), ray 105.0 deg (spreads at t = [6, 10, 14])
+  O(-2)          carries 9z2  R(central, t=14) = (-85.955221 - 152.20459j)  spread: 0.042 -> 0.025 -> 0.017
+  O(-1)          carries 9z   R(central, t=14) = (-85.993258 + 147.79995j)  spread: 0.039 -> 0.024 -> 0.017
+  O              carries 9    R(central, t=14) = (173.72711 - 2.2330089j)   spread: 0.042 -> 0.025 -> 0.017
+  atom v1                z^-1 Z (central, t=14) = (-18095.679 - 10427.212j)  spread: 0.0036 -> 0.0022 -> 0.0015
+  atom v2                z^-1 Z (central, t=14) = (-90454.344 - 73032.145j)  spread: 0.0036 -> 0.0022 -> 0.0015
+  control T(-2)|X [mutated at pi/2]  carries 9z2  spread: 2.8e+4 -> 8.3e+6 -> 2.4e+9
+
+interval (2pi/3, 5pi/6), ray 135 deg: atom A_X(-1), classes v(-1)
+  v1(-1): z^-1 Z (central) = (-17.609567 + 20884.924j)  spread: 0.0036 -> 0.0022 -> 0.0015;   control v1 (unmutated): spread 1.7 -> 27.0 -> 5.0e+2
+     limit of v1(-1) / limit of v1 on (pi/2, 2pi/3) = (-0.49854 - 0.86687j)  (zeta^-1 = (-0.5 - 0.86603j)): with Phi = (x) O(-1) the form is varpi o Psi^-1 = zeta^-1 varpi, not varpi
+  v2(-1): z^-1 Z (central) = (-18214.226 + 114882.33j)  spread: 0.0036 -> 0.0022 -> 0.0015;   control v2 (unmutated): spread 1.2 -> 19.0 -> 3.6e+2
+     limit of v2(-1) / limit of v2 on (pi/2, 2pi/3) = (-0.49887 - 0.86728j)  (zeta^-1 = (-0.5 - 0.86603j)): with Phi = (x) O(-1) the form is varpi o Psi^-1 = zeta^-1 varpi, not varpi

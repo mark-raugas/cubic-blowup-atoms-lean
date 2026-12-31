@@ -1,0 +1,54 @@
+1. P1, P2 annihilate the I-series up to total degree 10 in (Q1,Q2): True
+   ansatz for n1 (27 unknowns): kernel dimension 1
+   n1 = 3*Q1*(T1 - T2) + 8*Q2*T1*(T1 + 2*T2 + 1) + 3*T1**3 - 6*T1**2*T2 + 4*T1*T2**2 ; L.(n1 I) = 0 up to total degree 10: True
+2. M on the 12 standard monomials: connection matrices polynomial in Q of degree <= 3 ; integrable: True
+3. det(T1^a T2^b (a,b <= 2), n1, T1 n1, T1^2 n1) = 72
+   inverse polynomial in Q: True
+   N = span(n1, T1 n1, T1^2 n1) stable under T1 and T2: True ; T2 n1 in N: True
+   symbols at Q = 0: [-x*(4*E**2 + 2*E*x + x**2), 2*E*x**2*(2*E + x), -4*E**2*x**3]
+   they span Ann(L) (dim 3): True
+   M9 connection polynomial in Q and integrable: True
+4. cyclic determinant det(1, th_w 1, ..., th_w^8 1) in M9: w-degree 18 , lowest w-degree 5 ; gcd of its w-coefficients: 1
+   coefficient of w^18: -59049*(s - 4)**2*(s + 4)**2*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)  of w^5: -7563200*s**3*(61*s**2 + 188)/3
+   L9 = sum_k p_k(w,s) theta_w^k, p_k in Z[s][w] (primitive); Newton points (k, deg_w p_k): [(0, 20), (1, 20), (2, 20), (3, 19), (4, 18), (5, 17), (6, 16), (7, 15), (8, 14), (9, 13)]
+   s = 1/10: L.(L9 I) = 0 up to w^60: True
+   s = 1/3: L.(L9 I) = 0 up to w^60: True
+   s = 2: L.(L9 I) = 0 up to w^60: True
+   comparison with the operator fitted at s = 1/10 (ratios p_k / p_k^fit): {-1/156250000000000000}
+5. leading coefficients (vertices k = 0, 2, 9; the others lie on the edges):
+   k = 0: -258280326*s*(s - 4)**3*(s + 4)**3*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   k = 1: -387420489*s*(s - 4)**3*(s + 4)**3*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   k = 2: -129140163*s*(s - 4)**3*(s + 4)**3*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   k = 3: -172186884*s**2*(s - 4)**2*(s + 4)**2*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   k = 4: -38263752*s*(s - 4)**2*(s + 4)**2*(2*s**2 - 29)*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   k = 5: 1417176*(s - 4)**2*(s + 4)**2*(32*s**4 - 587*s**2 + 2)*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   k = 6: 177147*s*(s - 4)**2*(s + 4)**2*(256*s**2 + 933)*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   k = 7: 1417176*(s - 4)**2*(s + 4)**2*(12*s**2 + 1)*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   k = 8: 2834352*s*(s - 4)**2*(s + 4)**2*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   k = 9: 177147*(s - 4)**2*(s + 4)**2*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   slope-1 edge k = 2..9 (k + deg = 22) and slope-0 edge k = 0..2 (deg = 20), others strictly below: True
+   slope-1 edge polynomial / (c^2 P_s(-c)) = -177147*(s - 4)**2*(s + 4)**2*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   slope-0 indicial polynomial (f = w^-a = z^a): -129140163*s*(a - 2)*(a - 1)*(s - 4)**3*(s + 4)**3*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+   resonance a = 1 -> a + 1 = 2: next-order obstruction chi1(1) = 0 (no log term)
+   f = e^(c w) w^nu: order w^22 is the edge polynomial; order w^21 modulo P_s(-c): 177147*(nu + 2)*(s - 4)**2*(s + 4)**2*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)*(64*c**6*s**2 - 16*c**6 + 768*c**5*s**3 - 2671*c**5*s + 3072*c**4*s**4 + 33712*c**4*s**2 - 64*c**4 + 4096*c**3*s**5 - 72976*c**3*s**3 - 31064*c**3*s - 6912*c**2*s**4 + 106056*c**2*s**2 - 10449*c*s**3 - 81648*c*s - 11664*s**4 + 186624*s**2)
+   Res_c(P_s(-c), sextic) = -7625597484987*s**6*(s - 4)**2*(s + 4)**2*(32768*s**4 - 256965*s**2 - 256)**3*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)**2
+   disc_lambda P_s = 14348907*s**4*(32768*s**4 - 256965*s**2 - 256)**3*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)**2 ;  P_s(0) = 729*s*(s - 4)*(s + 4)
+   exceptional set Sigma: s (s^2 - 16) q4(s) q6(s) = 0; its points:
+      -2.8005259
+      2.8005259
+      -0.031561339*I
+      0.031561339*I
+      -4.2496996 - 0.4569285*I
+      -4.2496996 + 0.4569285*I
+      -0.0096764631*I
+      0.0096764631*I
+      4.2496996 - 0.4569285*I
+      4.2496996 + 0.4569285*I
+   => for s outside Sigma: nu = -2 at each of the seven simple nonzero roots u of P_s; formal solutions e^{-u/z} z^2 (1 + O(z)) and z (1 + O(z)), z^2 (1 + O(z)) without logarithms.
+6. theta_s [1] = sum_k r_k(w,s) theta_w^k [1] in M9 on the Euler line (theta_s = s d/ds at fixed w):
+   w-degrees (num, den): [(12, 13), (13, 13), (12, 13), (12, 14), (11, 14), (11, 15), (10, 15), (9, 15), (8, 15)]
+   r_k(w = infinity) = [0, 1/3, 0, 0, 0, 0, 0, 0, 0]
+   on a zero-block expansion f ~ a1 w^-1 + a2 w^-2 + ...: s da1/ds = (sum_k r_k(oo) (-1)^k) a1 = -1/3 * a1;  the a2-coefficient of s da2/ds: -2/3
+   common denominator of the r_k (its zeros in s at w = infinity: those of the leading coefficient): 531441*(s - 4)**2*(s + 4)**2*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)
+7. Batyrev ring R_s = Q[s][x,E]/(x^4 - E L, H^2 E - s L^2) (basis x^a E^b, a <= 3, b <= 2); the Krylov vectors L, C L, ..., C^8 L (C = 3x + E) of the ambient quantum ring L R_s: gcd of the 9 x 9 minors = (s - 4)**2*(s + 4)**2*(32768*s**4 - 256965*s**2 - 256)*(131072*s**6 - 4679563*s**4 + 43744384*s**2 + 4096)/4294967296
+   => 1 is a cyclic vector of c1* on H_amb for every s outside Sigma (also at s = 0).

@@ -1,0 +1,75 @@
+1. E(s, y): degrees (s, y) = (30, 21)  irreducible: True
+   Q(s, y): degrees (s, y) = (8, 7)  leading y-coefficients: E [1]  Q [-1]
+   disc_y E = const * prod of irreducible factors of s-degree^mult: 90^2 76^4 6^10 4^15 1^66
+   disc_y Q = const * prod of irreducible factors of s-degree^mult: 6^2 14^2 4^3 1^10
+   R_E      = const * prod of irreducible factors of s-degree^mult: 182^1 186^1 1^8
+   R_Q      = const * prod of irreducible factors of s-degree^mult: 32^1 1^2
+   disc_y E: its factor of degree 90 is F90
+   disc_y E: its factor of degree 6 is q6
+   disc_y E: its factor of degree 4 is q4
+   disc_y E: its factor of degree 1 is s
+   disc_y Q: its factor of degree 6 is q6
+   disc_y Q: its factor of degree 4 is q4
+   disc_y Q: its factor of degree 1 is s
+   R_E: its factor of degree 1 is s
+   R_Q: its factor of degree 1 is s
+   s_+ = [2.80052594720781 +/- 3.50e-15] (root of q4)
+   time 1.9 s
+2. events in (0, s_+): 14
+   0.003535314938063537  (R_E, factor of degree 182)
+   0.006591952610460279  (R_E, factor of degree 182)
+   0.009224885791267985  (R_E, factor of degree 186)
+   0.009385953021031647  (R_E, factor of degree 186)
+   0.01305865832198792  (disc_y E, factor of degree 76)
+   0.02170557812476551  (disc_y E, factor of degree 76)
+   0.05216774813705470  (R_E, factor of degree 182)
+   0.05968884366138347  (R_E, factor of degree 182)
+   0.1967868340688043  (disc_y E, factor of degree 76)
+   0.5205147057373906  (disc_y Q, factor of degree 14)
+   0.6012739893180443  (R_Q, factor of degree 32)
+   0.6199470679677365  (disc_y E, factor of degree 76)
+   1.017231130294086  (R_E, factor of degree 182)
+   1.158050103194227  (disc_y E, factor of degree 76)
+3. intervals and events (Im-order of the upper roots, regime, conditions)
+   interval (0.0, 0.0035353149380635365): sample s = 1/10000, regime A, conditions OK
+      s = r0: arg(Spi - Xp), arg(Spo - Xp) certainly in (pi/4, 3pi/4): True
+      A: arg(Spi-Xp) = 82.2218, arg(Spo-Xp) = 83.3191, arg(Spo-Spi) = 135.0145 deg
+   event 0.00353531493806 [R_E]: on a ray: Spi-Xp:[1, 2, 3], Smi-Xm:[13, 14, 15]; no change of order; conditions OK
+   interval (0.0035353149380635365, 0.0065919526104602786): sample s = 1/250, regime A, conditions OK
+      A: arg(Spi-Xp) = 41.6361, arg(Spo-Xp) = 55.8545, arg(Spo-Spi) = 135.5795 deg
+   event 0.00659195261046 [R_E]: on a ray: Spo-Xp:[1, 2, 3], Smo-Xm:[13, 14, 15]; no change of order; conditions OK
+   interval (0.0065919526104602786, 0.009224885791267984): sample s = 7/1000, regime A, conditions OK
+      A: arg(Spi-Xp) = 23.4779, arg(Spo-Xp) = 43.4304, arg(Spo-Spi) = 136.0117 deg
+   event 0.00922488579127 [R_E]: on a ray: Spo-X0:[5, 6, 7], Smo-X0:[9, 10, 11]; no change of order; conditions OK
+   interval (0.009224885791267984, 0.009385953021031648): sample s = 93/10000, regime A, conditions OK
+      A: arg(Spi-Xp) = 12.8928, arg(Spo-Xp) = 35.0861, arg(Spo-Spi) = 136.3406 deg
+   event 0.00938595302103 [R_E]: on a ray: Spi-X0:[5, 6, 7], Smi-X0:[9, 10, 11]; no change of order; conditions OK
+   interval (0.009385953021031648, 0.013058658321987918): sample s = 1/100, regime A, conditions OK
+      A: arg(Spi-Xp) = 10.1270, arg(Spo-Xp) = 32.6929, arg(Spo-Spi) = 136.4401 deg
+   event 0.0130586583220 [disc_y E]: on a ray: Spi-Xp:[0, 1, 15], Smi-Xm:[0, 1, 15]; threshold A -> C; conditions OK
+   interval (0.013058658321987918, 0.021705578124765507): sample s = 1/50, regime C, conditions OK
+   event 0.0217055781248 [disc_y E]: on a ray: Spo-Xp:[0, 1, 15], Smo-Xm:[0, 1, 15]; threshold C -> B; conditions OK
+   interval (0.021705578124765507, 0.052167748137054694): sample s = 3/100, regime B, conditions OK
+   event 0.0521677481371 [R_E]: on a ray: Spo-Xp:[13, 14, 15], Smo-Xm:[1, 2, 3]; no change of order; conditions OK
+   interval (0.052167748137054694, 0.059688843661383474): sample s = 53/1000, regime B, conditions OK
+   event 0.0596888436614 [R_E]: on a ray: Spi-Xp:[13, 14, 15], Smi-Xm:[1, 2, 3]; no change of order; conditions OK
+   interval (0.059688843661383474, 0.19678683406880434): sample s = 1/10, regime B, conditions OK
+   event 0.196786834069 [disc_y E]: on a ray: Spo-Xp:[11, 12, 13], Smo-Xp:[11, 12, 13], Spo-Xm:[3, 4, 5], Smo-Xm:[3, 4, 5]; no change of order; conditions OK
+   interval (0.19678683406880434, 0.5205147057373906): sample s = 1/5, regime B, conditions OK
+   event 0.520514705737 [disc_y Q]: on a ray: Z-Xp:[11, 12, 13], Z-Xm:[3, 4, 5]; no change of order; conditions OK
+   interval (0.5205147057373906, 0.6012739893180443): sample s = 3/5, regime B, conditions OK
+   event 0.601273989318 [R_Q]: on a ray: Z-Spo:[13, 14, 15], Z-Smo:[1, 2, 3]; no change of order; conditions OK
+   interval (0.6012739893180443, 0.6199470679677365): sample s = 61/100, regime B, conditions OK
+   event 0.619947067968 [disc_y E]: on a ray: Spi-Xp:[11, 12, 13], Smi-Xp:[11, 12, 13], Spi-Xm:[3, 4, 5], Smi-Xm:[3, 4, 5]; no change of order; conditions OK
+   interval (0.6199470679677365, 1.0172311302940855): sample s = 7/10, regime B, conditions OK
+   event 1.01723113029 [R_E]: on a ray: Smo-Spi:[9, 10, 11], Smi-Spo:[13, 14, 15]; no change of order; conditions OK
+   interval (1.0172311302940855, 1.1580501031942265): sample s = 11/10, regime B, conditions OK
+   event 1.15805010319 [disc_y E]: on a ray: Spo-Spi:[7, 8, 9], Smo-Smi:[7, 8, 9]; threshold B -> B'; conditions OK
+   interval (1.1580501031942265, s_+): sample s = 6/5, regime B', conditions OK
+   width of the rational brackets around the events: < 1.24e-60
+4. thresholds (exact: roots of the degree-76 factor of disc_y E):
+   A -> C at s = [0.013058658321987917729 +/- 1.39e-22]
+   C -> B at s = [0.021705578124765506124 +/- 2.77e-22]
+   B -> B' at s = [1.1580501031942265884 +/- 3.47e-20]
+5. result: (S0) and (S)_s CERTIFIED on (0, s_+) minus the thresholds
+   total time 2.1 s

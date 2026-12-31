@@ -1,0 +1,532 @@
+
+=== Bl_p X, parameter 1/1000, theta0 = 0.148869
+    spectrum: x0=0.90271+0.00000i, x1=-0.45135+0.78177i, x2=-0.45135-0.78177i, e0=-2.99900+0.00000i, e1=1.49950-2.59721i, e2=1.49950+2.59721i, 0=0.00000+0.00000i
+    beta = 0.297737
+  ( 0.14887,  0.29774)  e2 x1 e0 0 x0 x2 e1   semiorth True  slopes True  atom interior True
+        b | p-1 | F0 | A | O | p1 | c
+        classes: jO_E(-1) | O(-1H+0E) | F0 | [atom] | O(0H+0E) | O(1H+0E) | jO_E(0)
+    tie at 0.297737: chains [['e0', 'x1']]
+  ( 0.29774,  0.52360)  e2 e0 x1 0 x0 x2 e1   semiorth True  slopes True  atom interior True
+        b | L[p-1](F0) | p-1 | A | O | p1 | c
+        classes: jO_E(-1) | ? | O(-1H+0E) | [atom] | O(0H+0E) | O(1H+0E) | jO_E(0)
+    tie at 0.523599: chains [['x2', 'x0'], ['e0', 'e2']]
+  ( 0.52360,  0.74946)  e0 e2 x1 0 x2 x0 e1   semiorth True  slopes True  atom interior True
+        L[b](L[p-1](F0)) | b | p-1 | A | L[O](p1) | O | c
+        classes: a | jO_E(-1) | O(-1H+0E) | [atom] | ? | O(0H+0E) | jO_E(0)
+    tie at 0.749460: chains [['x1', 'e2']]
+  ( 0.74946,  1.04720)  e0 x1 e2 0 x2 x0 e1   semiorth True  slopes True  atom interior True
+        L[b](L[p-1](F0)) | L[b](p-1) | b | A | L[O](p1) | O | c
+        classes: a | m | jO_E(-1) | [atom] | ? | O(0H+0E) | jO_E(0)
+    tie at 1.047198: chains [['x2', '0', 'e2']]
+  ( 1.04720,  1.34493)  e0 x1 x2 0 e2 x0 e1   semiorth True  slopes True  atom interior True
+        L[b](L[p-1](F0)) | L[b](p-1) | L[b,A](L[O](p1)) | L[b](A) | b | O | c
+        classes: a | m | ? | [atom] | jO_E(-1) | O(0H+0E) | jO_E(0)
+    tie at 1.344935: chains [['x0', 'e2']]
+  ( 1.34493,  1.57080)  e0 x1 x2 0 x0 e2 e1   semiorth True  slopes True  atom interior True
+        L[b](L[p-1](F0)) | L[b](p-1) | L[b,A](L[O](p1)) | L[b](A) | L[b](O) | b | c
+        classes: a | m | ? | [atom] | O(E) | jO_E(-1) | jO_E(0)
+    tie at 1.570796: chains [['e1', 'e2'], ['x2', 'x1']]
+  ( 1.57080,  1.79666)  e0 x2 x1 0 x0 e1 e2   semiorth True  slopes True  atom interior True
+        L[b](L[p-1](F0)) | L[L[b](p-1)](L[b,A](L[O](p1))) | L[b](p-1) | L[b](A) | L[b](O) | L[b](c) | b
+        classes: a | O(-2H+1E) | m | [atom] | O(E) | ? | jO_E(-1)
+    tie at 1.796658: chains [['e1', 'x0']]
+  ( 1.79666,  2.09440)  e0 x2 x1 0 e1 x0 e2   semiorth True  slopes True  atom interior True
+        L[b](L[p-1](F0)) | L[L[b](p-1)](L[b,A](L[O](p1))) | L[b](p-1) | L[b](A) | L[L[b](O)](L[b](c)) | L[b](O) | b
+        classes: a | O(-2H+1E) | m | [atom] | ? | O(E) | jO_E(-1)
+    tie at 2.094395: chains [['e1', '0', 'x1']]
+  ( 2.09440,  2.39213)  e0 x2 e1 0 x1 x0 e2   semiorth True  slopes True  atom interior True
+        L[b](L[p-1](F0)) | L[L[b](p-1)](L[b,A](L[O](p1))) | L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))) | L[L[b](p-1)](L[b](A)) | L[b](p-1) | L[b](O) | b
+        classes: a | O(-2H+1E) | ? | [atom] | m | O(E) | jO_E(-1)
+    tie at 2.392132: chains [['e1', 'x2']]
+  ( 2.39213,  2.61799)  e0 e1 x2 0 x1 x0 e2   semiorth True  slopes True  atom interior True
+        L[b](L[p-1](F0)) | L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))) | L[L[b](p-1)](L[b,A](L[O](p1))) | L[L[b](p-1)](L[b](A)) | L[b](p-1) | L[b](O) | b
+        classes: a | ? | O(-2H+1E) | [atom] | m | O(E) | jO_E(-1)
+    tie at 2.617994: chains [['x0', 'x1'], ['e1', 'e0']]
+  ( 2.61799,  2.84386)  e1 e0 x2 0 x0 x1 e2   semiorth True  slopes True  atom interior True
+        L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[b](L[p-1](F0)) | L[L[b](p-1)](L[b,A](L[O](p1))) | L[L[b](p-1)](L[b](A)) | L[L[b](p-1)](L[b](O)) | L[b](p-1) | b
+        classes: jO_E(-3) | a | O(-2H+1E) | [atom] | ? | m | jO_E(-1)
+    tie at 2.843855: chains [['x2', 'e0']]
+  ( 2.84386,  3.14159)  e1 x2 e0 0 x0 x1 e2   semiorth True  slopes True  atom interior True
+        L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[b](L[p-1](F0)) | L[L[b](p-1)](L[b](A)) | L[L[b](p-1)](L[b](O)) | L[b](p-1) | b
+        classes: jO_E(-3) | O(-2H+2E) | a | [atom] | ? | m | jO_E(-1)
+    tie at 3.141593: chains [['x0', '0', 'e0']]
+  ( 3.14159,  3.43933)  e1 x2 x0 0 e0 x1 e2   semiorth True  slopes True  atom interior True
+        L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))) | L[b](L[p-1](F0)) | L[b](p-1) | b
+        classes: jO_E(-3) | O(-2H+2E) | ? | [atom] | a | m | jO_E(-1)
+    tie at 3.439330: chains [['x1', 'e0']]
+  ( 3.43933,  3.66519)  e1 x2 x0 0 x1 e0 e2   semiorth True  slopes True  atom interior True
+        L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))) | L[L[b](L[p-1](F0))](L[b](p-1)) | L[b](L[p-1](F0)) | b
+        classes: jO_E(-3) | O(-2H+2E) | ? | [atom] | O(-1H+2E) | a | jO_E(-1)
+    tie at 3.665191: chains [['e2', 'e0'], ['x0', 'x2']]
+  ( 3.66519,  3.89105)  e1 x0 x2 0 x1 e2 e0   semiorth True  slopes True  atom interior True
+        L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))) | L[L[b](L[p-1](F0))](L[b](p-1)) | L[L[b](L[p-1](F0))](b) | L[b](L[p-1](F0))
+        classes: jO_E(-3) | O(-3H+2E) | O(-2H+2E) | [atom] | O(-1H+2E) | ? | a
+    tie at 3.891053: chains [['e2', 'x1']]
+  ( 3.89105,  4.18879)  e1 x0 x2 0 e2 x1 e0   semiorth True  slopes True  atom interior True
+        L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))) | L[L[L[b](L[p-1](F0))](L[b](p-1))](L[L[b](L[p-1](F0))](b)) | L[L[b](L[p-1](F0))](L[b](p-1)) | L[b](L[p-1](F0))
+        classes: jO_E(-3) | O(-3H+2E) | O(-2H+2E) | [atom] | ? | O(-1H+2E) | a
+    tie at 4.188790: chains [['e2', '0', 'x2']]
+  ( 4.18879,  4.48653)  e1 x0 e2 0 x2 x1 e0   semiorth True  slopes True  atom interior True
+        L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](L[p-1](F0))](L[b](p-1))](L[L[b](L[p-1](F0))](b))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[b](L[p-1](F0))](L[b](p-1)) | L[b](L[p-1](F0))
+        classes: jO_E(-3) | O(-3H+2E) | ? | [atom] | O(-2H+2E) | O(-1H+2E) | a
+    tie at 4.486527: chains [['e2', 'x0']]
+  ( 4.48653,  4.71239)  e1 e2 x0 0 x2 x1 e0   semiorth True  slopes True  atom interior True
+        L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](L[p-1](F0))](L[b](p-1))](L[L[b](L[p-1](F0))](b)))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[b](L[p-1](F0))](L[b](p-1)) | L[b](L[p-1](F0))
+        classes: jO_E(-3) | ? | O(-3H+2E) | [atom] | O(-2H+2E) | O(-1H+2E) | a
+    tie at 4.712389: chains [['x1', 'x2'], ['e2', 'e1']]
+  ( 4.71239,  4.93825)  e2 e1 x0 0 x1 x2 e0   semiorth True  slopes True  atom interior True
+        L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](L[p-1](F0))](L[b](p-1))](L[L[b](L[p-1](F0))](b))))) | L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[b](p-1))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[b](L[p-1](F0))
+        classes: jO_E(-4) | jO_E(-3) | O(-3H+2E) | [atom] | ? | O(-2H+2E) | a
+    tie at 4.938250: chains [['x0', 'e1']]
+  ( 4.93825,  5.23599)  e2 x0 e1 0 x1 x2 e0   semiorth True  slopes True  atom interior True
+        L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](L[p-1](F0))](L[b](p-1))](L[L[b](L[p-1](F0))](b))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))) | L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[b](p-1))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[b](L[p-1](F0))
+        classes: jO_E(-4) | O(-3H+3E) | jO_E(-3) | [atom] | ? | O(-2H+2E) | a
+    tie at 5.235988: chains [['x1', '0', 'e1']]
+  ( 5.23599,  5.53373)  e2 x0 x1 0 e1 x2 e0   semiorth True  slopes True  atom interior True
+        L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](L[p-1](F0))](L[b](p-1))](L[L[b](L[p-1](F0))](b))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))),L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[b](p-1)))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))))) | L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[b](L[p-1](F0))
+        classes: jO_E(-4) | O(-3H+3E) | ? | [atom] | jO_E(-3) | O(-2H+2E) | a
+    tie at 5.533725: chains [['x2', 'e1']]
+  ( 5.53373,  5.75959)  e2 x0 x1 0 x2 e1 e0   semiorth True  slopes True  atom interior True
+        L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](L[p-1](F0))](L[b](p-1))](L[L[b](L[p-1](F0))](b))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))),L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[b](p-1)))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))) | L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))) | L[b](L[p-1](F0))
+        classes: jO_E(-4) | O(-3H+3E) | ? | [atom] | O(-2H+3E) | jO_E(-3) | a
+    tie at 5.759587: chains [['e0', 'e1'], ['x1', 'x0']]
+  ( 5.75959,  5.98545)  e2 x1 x0 0 x2 e0 e1   semiorth True  slopes True  atom interior True
+        L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](L[p-1](F0))](L[b](p-1))](L[L[b](L[p-1](F0))](b))))) | L[L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))),L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[b](p-1))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[b](L[p-1](F0))) | L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))
+        classes: jO_E(-4) | ? | O(-3H+3E) | [atom] | O(-2H+3E) | ? | jO_E(-3)
+    tie at 5.985448: chains [['e0', 'x2']]
+  ( 5.98545,  6.28319)  e2 x1 x0 0 e0 x2 e1   semiorth True  slopes True  atom interior True
+        L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](L[p-1](F0))](L[b](p-1))](L[L[b](L[p-1](F0))](b))))) | L[L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))),L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[b](p-1))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))))) | L[L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))))](L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[b](L[p-1](F0)))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))) | L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))
+        classes: jO_E(-4) | ? | O(-3H+3E) | [atom] | ? | O(-2H+3E) | jO_E(-3)
+    tie at 6.283185: chains [['e0', '0', 'x0']]
+  ( 6.28319,  6.43205)  e2 x1 e0 0 x0 x2 e1   semiorth True  slopes True  atom interior True
+        L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](L[p-1](F0))](L[b](p-1))](L[L[b](L[p-1](F0))](b))))) | L[L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c))))),L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[b](p-1))))) | L[L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))),L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))))](L[L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))))](L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[b](L[p-1](F0))))) | L[L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b](A)))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](L[p-1](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))](L[L[b](L[p-1](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))) | L[L[b](L[p-1](F0))](L[L[L[b](p-1)](L[b,A](L[O](p1)))](L[L[b](p-1),L[b](A)](L[L[b](O)](L[b](c)))))
+        classes: jO_E(-4) | ? | ? | [atom] | O(-3H+3E) | O(-2H+3E) | jO_E(-3)
+  full turn = twist by the canonical bundle: True
+  turn by 2pi/3 = twist by O(-c_1/3): True
+  atom interior on all 25 intervals: True;  all semiorthogonality and slope checks: True
+
+=== Bl_p X, parameter 1/100, theta0 = 0.165718
+    spectrum: x0=1.99898+0.00000i, x1=-0.99949+1.73117i, x2=-0.99949-1.73117i, e0=-2.99026+0.00000i, e1=1.49513-2.58964i, e2=1.49513+2.58964i, 0=0.00000+0.00000i
+    beta = 0.715762
+  ( 0.16572,  0.33144)  e2 x1 e0 0 x0 x2 e1   semiorth True  slopes True  atom interior True
+        b | p-1 | F0 | A | O | p1 | c
+        classes: jO_E(-1) | O(-1H+0E) | F0 | [atom] | O(0H+0E) | O(1H+0E) | jO_E(0)
+    tie at 0.331435: chains [['x1', 'e2']]
+  ( 0.33144,  0.52360)  x1 e2 e0 0 x0 x2 e1   semiorth True  slopes True  atom interior True
+        L[b](p-1) | b | F0 | A | O | p1 | c
+        classes: m | jO_E(-1) | F0 | [atom] | O(0H+0E) | O(1H+0E) | jO_E(0)
+    tie at 0.523599: chains [['x2', 'x0'], ['e0', 'e2']]
+  ( 0.52360,  0.71576)  x1 e0 e2 0 x2 x0 e1   semiorth True  slopes True  atom interior True
+        L[b](p-1) | L[b](F0) | b | A | L[O](p1) | O | c
+        classes: m | O(-1H+2E) | jO_E(-1) | [atom] | ? | O(0H+0E) | jO_E(0)
+    tie at 0.715762: chains [['e0', 'x1']]
+  ( 0.71576,  1.04720)  e0 x1 e2 0 x2 x0 e1   semiorth True  slopes True  atom interior True
+        L[L[b](p-1)](L[b](F0)) | L[b](p-1) | b | A | L[O](p1) | O | c
+        classes: a | m | jO_E(-1) | [atom] | ? | O(0H+0E) | jO_E(0)
+    tie at 1.047198: chains [['x2', '0', 'e2']]
+  ( 1.04720,  1.37863)  e0 x1 x2 0 e2 x0 e1   semiorth True  slopes True  atom interior True
+        L[L[b](p-1)](L[b](F0)) | L[b](p-1) | L[b,A](L[O](p1)) | L[b](A) | b | O | c
+        classes: a | m | ? | [atom] | jO_E(-1) | O(0H+0E) | jO_E(0)
+    tie at 1.378633: chains [['e1', 'x0']]
+  ( 1.37863,  1.57080)  e0 x1 x2 0 e2 e1 x0   semiorth True  slopes True  atom interior True
+        L[L[b](p-1)](L[b](F0)) | L[b](p-1) | L[b,A](L[O](p1)) | L[b](A) | b | L[O](c) | O
+        classes: a | m | ? | [atom] | jO_E(-1) | O(-E) | O(0H+0E)
+    tie at 1.570796: chains [['e1', 'e2'], ['x2', 'x1']]
+  ( 1.57080,  1.76296)  e0 x2 x1 0 e1 e2 x0   semiorth True  slopes True  atom interior True
+        L[L[b](p-1)](L[b](F0)) | L[L[b](p-1)](L[b,A](L[O](p1))) | L[b](p-1) | L[b](A) | L[b](L[O](c)) | b | O
+        classes: a | O(-2H+1E) | m | [atom] | ? | jO_E(-1) | O(0H+0E)
+    tie at 1.762960: chains [['x0', 'e2']]
+  ( 1.76296,  2.09440)  e0 x2 x1 0 e1 x0 e2   semiorth True  slopes True  atom interior True
+        L[L[b](p-1)](L[b](F0)) | L[L[b](p-1)](L[b,A](L[O](p1))) | L[b](p-1) | L[b](A) | L[b](L[O](c)) | L[b](O) | b
+        classes: a | O(-2H+1E) | m | [atom] | ? | O(E) | jO_E(-1)
+    tie at 2.094395: chains [['e1', '0', 'x1']]
+  ( 2.09440,  2.42583)  e0 x2 e1 0 x1 x0 e2   semiorth True  slopes True  atom interior True
+        L[L[b](p-1)](L[b](F0)) | L[L[b](p-1)](L[b,A](L[O](p1))) | L[L[b](p-1),L[b](A)](L[b](L[O](c))) | L[L[b](p-1)](L[b](A)) | L[b](p-1) | L[b](O) | b
+        classes: a | O(-2H+1E) | ? | [atom] | m | O(E) | jO_E(-1)
+    tie at 2.425831: chains [['x2', 'e0']]
+  ( 2.42583,  2.61799)  x2 e0 e1 0 x1 x0 e2   semiorth True  slopes True  atom interior True
+        L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[b](p-1)](L[b](F0)) | L[L[b](p-1),L[b](A)](L[b](L[O](c))) | L[L[b](p-1)](L[b](A)) | L[b](p-1) | L[b](O) | b
+        classes: O(-2H+2E) | a | ? | [atom] | m | O(E) | jO_E(-1)
+    tie at 2.617994: chains [['x0', 'x1'], ['e1', 'e0']]
+  ( 2.61799,  2.81016)  x2 e1 e0 0 x0 x1 e2   semiorth True  slopes True  atom interior True
+        L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))) | L[L[b](p-1)](L[b](F0)) | L[L[b](p-1)](L[b](A)) | L[L[b](p-1)](L[b](O)) | L[b](p-1) | b
+        classes: O(-2H+2E) | O(-2H+3E) | a | [atom] | ? | m | jO_E(-1)
+    tie at 2.810157: chains [['e1', 'x2']]
+  ( 2.81016,  3.14159)  e1 x2 e0 0 x0 x1 e2   semiorth True  slopes True  atom interior True
+        L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[b](p-1)](L[b](F0)) | L[L[b](p-1)](L[b](A)) | L[L[b](p-1)](L[b](O)) | L[b](p-1) | b
+        classes: jO_E(-3) | O(-2H+2E) | a | [atom] | ? | m | jO_E(-1)
+    tie at 3.141593: chains [['x0', '0', 'e0']]
+  ( 3.14159,  3.47303)  e1 x2 x0 0 e0 x1 e2   semiorth True  slopes True  atom interior True
+        L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))) | L[L[b](p-1)](L[b](F0)) | L[b](p-1) | b
+        classes: jO_E(-3) | O(-2H+2E) | ? | [atom] | a | m | jO_E(-1)
+    tie at 3.473028: chains [['e2', 'x1']]
+  ( 3.47303,  3.66519)  e1 x2 x0 0 e0 e2 x1   semiorth True  slopes True  atom interior True
+        L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))) | L[L[b](p-1)](L[b](F0)) | L[L[b](p-1)](b) | L[b](p-1)
+        classes: jO_E(-3) | O(-2H+2E) | ? | [atom] | a | O(-1H+0E) | m
+    tie at 3.665191: chains [['e2', 'e0'], ['x0', 'x2']]
+  ( 3.66519,  3.85735)  e1 x0 x2 0 e2 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](b)) | L[L[b](p-1)](L[b](F0)) | L[b](p-1)
+        classes: jO_E(-3) | O(-3H+2E) | O(-2H+2E) | [atom] | ? | a | m
+    tie at 3.857355: chains [['x1', 'e0']]
+  ( 3.85735,  4.18879)  e1 x0 x2 0 e2 x1 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](b)) | L[L[L[b](p-1)](L[b](F0))](L[b](p-1)) | L[L[b](p-1)](L[b](F0))
+        classes: jO_E(-3) | O(-3H+2E) | O(-2H+2E) | [atom] | ? | O(-1H+2E) | a
+    tie at 4.188790: chains [['e2', '0', 'x2']]
+  ( 4.18879,  4.52023)  e1 x0 e2 0 x2 x1 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](b))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[L[b](p-1)](L[b](F0))](L[b](p-1)) | L[L[b](p-1)](L[b](F0))
+        classes: jO_E(-3) | O(-3H+2E) | ? | [atom] | O(-2H+2E) | O(-1H+2E) | a
+    tie at 4.520226: chains [['x0', 'e1']]
+  ( 4.52023,  4.71239)  x0 e1 e2 0 x2 x1 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](b))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[L[b](p-1)](L[b](F0))](L[b](p-1)) | L[L[b](p-1)](L[b](F0))
+        classes: O(-3H+3E) | jO_E(-3) | ? | [atom] | O(-2H+2E) | O(-1H+2E) | a
+    tie at 4.712389: chains [['x1', 'x2'], ['e2', 'e1']]
+  ( 4.71239,  4.90455)  x0 e2 e1 0 x1 x2 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](b)))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[b](p-1))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[b](p-1)](L[b](F0))
+        classes: O(-3H+3E) | ? | jO_E(-3) | [atom] | ? | O(-2H+2E) | a
+    tie at 4.904552: chains [['e2', 'x0']]
+  ( 4.90455,  5.23599)  e2 x0 e1 0 x1 x2 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](b))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[b](p-1))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[b](p-1)](L[b](F0))
+        classes: jO_E(-4) | O(-3H+3E) | jO_E(-3) | [atom] | ? | O(-2H+2E) | a
+    tie at 5.235988: chains [['x1', '0', 'e1']]
+  ( 5.23599,  5.56742)  e2 x0 x1 0 e1 x2 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](b))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))),L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[b](p-1)))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))) | L[L[b](p-1)](L[b](F0))
+        classes: jO_E(-4) | O(-3H+3E) | ? | [atom] | jO_E(-3) | O(-2H+2E) | a
+    tie at 5.567423: chains [['e0', 'x2']]
+  ( 5.56742,  5.75959)  e2 x0 x1 0 e1 e0 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](b))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))),L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[b](p-1)))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](p-1)](L[b](F0))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))
+        classes: jO_E(-4) | O(-3H+3E) | ? | [atom] | jO_E(-3) | O(-2H+1E) | O(-2H+2E)
+    tie at 5.759587: chains [['e0', 'e1'], ['x1', 'x0']]
+  ( 5.75959,  5.95175)  e2 x1 x0 0 e0 e1 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](b))))) | L[L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))),L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[b](p-1))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](p-1)](L[b](F0)))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))) | L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))
+        classes: jO_E(-4) | ? | O(-3H+3E) | [atom] | ? | jO_E(-3) | O(-2H+2E)
+    tie at 5.951750: chains [['x2', 'e1']]
+  ( 5.95175,  6.28319)  e2 x1 x0 0 e0 x2 e1   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](b))))) | L[L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))),L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[b](p-1))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](p-1)](L[b](F0)))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))
+        classes: jO_E(-4) | ? | O(-3H+3E) | [atom] | ? | O(-2H+3E) | jO_E(-3)
+    tie at 6.283185: chains [['e0', '0', 'x0']]
+  ( 6.28319,  6.44890)  e2 x1 e0 0 x0 x2 e1   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1)))),L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](b))))) | L[L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c))))),L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[b](p-1))))) | L[L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))),L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))))](L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[b](p-1)](L[b](F0))))) | L[L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O)))))](L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b](A)))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0)),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](L[b](O))))) | L[L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))) | L[L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1)](L[b,A](L[O](p1))))](L[L[L[b](p-1)](L[b](F0))](L[L[b](p-1),L[b](A)](L[b](L[O](c)))))
+        classes: jO_E(-4) | ? | ? | [atom] | O(-3H+3E) | O(-2H+3E) | jO_E(-3)
+  full turn = twist by the canonical bundle: True
+  turn by 2pi/3 = twist by O(-c_1/3): True
+  atom interior on all 25 intervals: True;  all semiorthogonality and slope checks: True
+
+=== Bl_p X, parameter 1/30, theta0 = 0.034948
+    spectrum: x0=3.21940+0.00000i, x1=-1.60970+2.78808i, x2=-1.60970-2.78808i, e0=-2.96925+0.00000i, e1=1.48463-2.57145i, e2=1.48463+2.57145i, 0=0.00000+0.00000i
+    beta = 1.117094
+  ( 0.03495,  0.06990)  x1 e2 e0 0 x0 e1 x2   semiorth True  slopes True  atom interior True
+        m | b | F0 | A | O | c | n
+        classes: m | jO_E(-1) | F0 | [atom] | O(0H+0E) | jO_E(0) | n
+    tie at 0.069897: chains [['x2', 'e1']]
+  ( 0.06990,  0.52360)  x1 e2 e0 0 x0 x2 e1   semiorth True  slopes True  atom interior True
+        m | b | F0 | A | O | L[c](n) | c
+        classes: m | jO_E(-1) | F0 | [atom] | O(0H+0E) | O(1H+0E) | jO_E(0)
+    tie at 0.523599: chains [['x2', 'x0'], ['e0', 'e2']]
+  ( 0.52360,  0.97730)  x1 e0 e2 0 x2 x0 e1   semiorth True  slopes True  atom interior True
+        m | L[b](F0) | b | A | L[O](L[c](n)) | O | c
+        classes: m | O(-1H+2E) | jO_E(-1) | [atom] | ? | O(0H+0E) | jO_E(0)
+    tie at 0.977301: chains [['e1', 'x0']]
+  ( 0.97730,  1.04720)  x1 e0 e2 0 x2 e1 x0   semiorth True  slopes True  atom interior True
+        m | L[b](F0) | b | A | L[O](L[c](n)) | L[O](c) | O
+        classes: m | O(-1H+2E) | jO_E(-1) | [atom] | ? | O(-E) | O(0H+0E)
+    tie at 1.047198: chains [['x2', '0', 'e2']]
+  ( 1.04720,  1.11709)  x1 e0 x2 0 e2 e1 x0   semiorth True  slopes True  atom interior True
+        m | L[b](F0) | L[b,A](L[O](L[c](n))) | L[b](A) | b | L[O](c) | O
+        classes: m | O(-1H+2E) | ? | [atom] | jO_E(-1) | O(-E) | O(0H+0E)
+    tie at 1.117094: chains [['e0', 'x1']]
+  ( 1.11709,  1.57080)  e0 x1 x2 0 e2 e1 x0   semiorth True  slopes True  atom interior True
+        L[m](L[b](F0)) | m | L[b,A](L[O](L[c](n))) | L[b](A) | b | L[O](c) | O
+        classes: a | m | ? | [atom] | jO_E(-1) | O(-E) | O(0H+0E)
+    tie at 1.570796: chains [['e1', 'e2'], ['x2', 'x1']]
+  ( 1.57080,  2.02450)  e0 x2 x1 0 e1 e2 x0   semiorth True  slopes True  atom interior True
+        L[m](L[b](F0)) | L[m](L[b,A](L[O](L[c](n)))) | m | L[b](A) | L[b](L[O](c)) | b | O
+        classes: a | O(-2H+1E) | m | [atom] | ? | jO_E(-1) | O(0H+0E)
+    tie at 2.024498: chains [['x2', 'e0']]
+  ( 2.02450,  2.09440)  x2 e0 x1 0 e1 e2 x0   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[m](L[b](F0)) | m | L[b](A) | L[b](L[O](c)) | b | O
+        classes: O(-2H+2E) | a | m | [atom] | ? | jO_E(-1) | O(0H+0E)
+    tie at 2.094395: chains [['e1', '0', 'x1']]
+  ( 2.09440,  2.16429)  x2 e0 e1 0 x1 e2 x0   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[m](L[b](F0)) | L[m,L[b](A)](L[b](L[O](c))) | L[m](L[b](A)) | m | b | O
+        classes: O(-2H+2E) | a | ? | [atom] | m | jO_E(-1) | O(0H+0E)
+    tie at 2.164292: chains [['x0', 'e2']]
+  ( 2.16429,  2.61799)  x2 e0 e1 0 x1 x0 e2   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[m](L[b](F0)) | L[m,L[b](A)](L[b](L[O](c))) | L[m](L[b](A)) | m | L[b](O) | b
+        classes: O(-2H+2E) | a | ? | [atom] | m | O(E) | jO_E(-1)
+    tie at 2.617994: chains [['x0', 'x1'], ['e1', 'e0']]
+  ( 2.61799,  3.07170)  x2 e1 e0 0 x0 x1 e2   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))) | L[m](L[b](F0)) | L[m](L[b](A)) | L[m](L[b](O)) | m | b
+        classes: O(-2H+2E) | O(-2H+3E) | a | [atom] | ? | m | jO_E(-1)
+    tie at 3.071696: chains [['e2', 'x1']]
+  ( 3.07170,  3.14159)  x2 e1 e0 0 x0 e2 x1   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))) | L[m](L[b](F0)) | L[m](L[b](A)) | L[m](L[b](O)) | L[m](b) | m
+        classes: O(-2H+2E) | O(-2H+3E) | a | [atom] | ? | O(-1H+0E) | m
+    tie at 3.141593: chains [['x0', '0', 'e0']]
+  ( 3.14159,  3.21149)  x2 e1 x0 0 e0 e2 x1   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))) | L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[m](L[b](F0)) | L[m](b) | m
+        classes: O(-2H+2E) | O(-2H+3E) | ? | [atom] | a | O(-1H+0E) | m
+    tie at 3.211489: chains [['e1', 'x2']]
+  ( 3.21149,  3.66519)  e1 x2 x0 0 e0 e2 x1   semiorth True  slopes True  atom interior True
+        L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[m](L[b](F0)) | L[m](b) | m
+        classes: jO_E(-3) | O(-2H+2E) | ? | [atom] | a | O(-1H+0E) | m
+    tie at 3.665191: chains [['e2', 'e0'], ['x0', 'x2']]
+  ( 3.66519,  4.11889)  e1 x0 x2 0 e2 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[L[m](L[b](F0))](L[m](b)) | L[m](L[b](F0)) | m
+        classes: jO_E(-3) | O(-3H+2E) | O(-2H+2E) | [atom] | ? | a | m
+    tie at 4.118894: chains [['x0', 'e1']]
+  ( 4.11889,  4.18879)  x0 e1 x2 0 e2 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[L[m](L[b](F0))](L[m](b)) | L[m](L[b](F0)) | m
+        classes: O(-3H+3E) | jO_E(-3) | O(-2H+2E) | [atom] | ? | a | m
+    tie at 4.188790: chains [['e2', '0', 'x2']]
+  ( 4.18879,  4.25869)  x0 e1 e2 0 x2 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[m](L[b](F0)) | m
+        classes: O(-3H+3E) | jO_E(-3) | ? | [atom] | O(-2H+2E) | a | m
+    tie at 4.258687: chains [['x1', 'e0']]
+  ( 4.25869,  4.71239)  x0 e1 e2 0 x2 x1 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](m) | L[m](L[b](F0))
+        classes: O(-3H+3E) | jO_E(-3) | ? | [atom] | O(-2H+2E) | O(-1H+2E) | a
+    tie at 4.712389: chains [['x1', 'x2'], ['e2', 'e1']]
+  ( 4.71239,  5.16609)  x0 e2 e1 0 x1 x2 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m)) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[m](L[b](F0))
+        classes: O(-3H+3E) | ? | jO_E(-3) | [atom] | ? | O(-2H+2E) | a
+    tie at 5.166091: chains [['e0', 'x2']]
+  ( 5.16609,  5.23599)  x0 e2 e1 0 x1 e0 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m)) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: O(-3H+3E) | ? | jO_E(-3) | [atom] | ? | O(-2H+1E) | O(-2H+2E)
+    tie at 5.235988: chains [['x1', '0', 'e1']]
+  ( 5.23599,  5.30588)  x0 e2 x1 0 e1 e0 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: O(-3H+3E) | ? | ? | [atom] | jO_E(-3) | O(-2H+1E) | O(-2H+2E)
+    tie at 5.305884: chains [['e2', 'x0']]
+  ( 5.30588,  5.75959)  e2 x0 x1 0 e1 e0 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: jO_E(-4) | O(-3H+3E) | ? | [atom] | jO_E(-3) | O(-2H+1E) | O(-2H+2E)
+    tie at 5.759587: chains [['e0', 'e1'], ['x1', 'x0']]
+  ( 5.75959,  6.21329)  e2 x1 x0 0 e0 e1 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))) | L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m)))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: jO_E(-4) | ? | O(-3H+3E) | [atom] | ? | jO_E(-3) | O(-2H+2E)
+    tie at 6.213289: chains [['x1', 'e2']]
+  ( 6.21329,  6.28319)  x1 e2 x0 0 e0 e1 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))))](L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m))))) | L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: ? | jO_E(-4) | O(-3H+3E) | [atom] | ? | jO_E(-3) | O(-2H+2E)
+    tie at 6.283185: chains [['e0', '0', 'x0']]
+  ( 6.28319,  6.31813)  x1 e2 e0 0 x0 e1 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))))](L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m))))) | L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))) | L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))),L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0))))) | L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: ? | jO_E(-4) | ? | [atom] | O(-3H+3E) | jO_E(-3) | O(-2H+2E)
+  full turn = twist by the canonical bundle: True
+  turn by 2pi/3 = twist by O(-c_1/3): True
+  atom interior on all 25 intervals: True;  all semiorthogonality and slope checks: True
+
+=== Bl_p X, parameter 1/20, theta0 = 0.117683
+    spectrum: x0=3.90540+0.00000i, x1=-1.95270+3.38218i, x2=-1.95270-3.38218i, e0=-2.95548+0.00000i, e1=1.47774-2.55952i, e2=1.47774+2.55952i, 0=0.00000+0.00000i
+    beta = 1.282563
+  ( 0.11768,  0.23537)  x1 e2 e0 0 x0 e1 x2   semiorth True  slopes True  atom interior True
+        m | b | F0 | A | O | c | n
+        classes: m | jO_E(-1) | F0 | [atom] | O(0H+0E) | jO_E(0) | n
+    tie at 0.235365: chains [['x2', 'e1']]
+  ( 0.23537,  0.52360)  x1 e2 e0 0 x0 x2 e1   semiorth True  slopes True  atom interior True
+        m | b | F0 | A | O | L[c](n) | c
+        classes: m | jO_E(-1) | F0 | [atom] | O(0H+0E) | O(1H+0E) | jO_E(0)
+    tie at 0.523599: chains [['x2', 'x0'], ['e0', 'e2']]
+  ( 0.52360,  0.81183)  x1 e0 e2 0 x2 x0 e1   semiorth True  slopes True  atom interior True
+        m | L[b](F0) | b | A | L[O](L[c](n)) | O | c
+        classes: m | O(-1H+2E) | jO_E(-1) | [atom] | ? | O(0H+0E) | jO_E(0)
+    tie at 0.811832: chains [['e1', 'x0']]
+  ( 0.81183,  1.04720)  x1 e0 e2 0 x2 e1 x0   semiorth True  slopes True  atom interior True
+        m | L[b](F0) | b | A | L[O](L[c](n)) | L[O](c) | O
+        classes: m | O(-1H+2E) | jO_E(-1) | [atom] | ? | O(-E) | O(0H+0E)
+    tie at 1.047198: chains [['x2', '0', 'e2']]
+  ( 1.04720,  1.28256)  x1 e0 x2 0 e2 e1 x0   semiorth True  slopes True  atom interior True
+        m | L[b](F0) | L[b,A](L[O](L[c](n))) | L[b](A) | b | L[O](c) | O
+        classes: m | O(-1H+2E) | ? | [atom] | jO_E(-1) | O(-E) | O(0H+0E)
+    tie at 1.282563: chains [['e0', 'x1']]
+  ( 1.28256,  1.57080)  e0 x1 x2 0 e2 e1 x0   semiorth True  slopes True  atom interior True
+        L[m](L[b](F0)) | m | L[b,A](L[O](L[c](n))) | L[b](A) | b | L[O](c) | O
+        classes: a | m | ? | [atom] | jO_E(-1) | O(-E) | O(0H+0E)
+    tie at 1.570796: chains [['e1', 'e2'], ['x2', 'x1']]
+  ( 1.57080,  1.85903)  e0 x2 x1 0 e1 e2 x0   semiorth True  slopes True  atom interior True
+        L[m](L[b](F0)) | L[m](L[b,A](L[O](L[c](n)))) | m | L[b](A) | L[b](L[O](c)) | b | O
+        classes: a | O(-2H+1E) | m | [atom] | ? | jO_E(-1) | O(0H+0E)
+    tie at 1.859030: chains [['x2', 'e0']]
+  ( 1.85903,  2.09440)  x2 e0 x1 0 e1 e2 x0   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[m](L[b](F0)) | m | L[b](A) | L[b](L[O](c)) | b | O
+        classes: O(-2H+2E) | a | m | [atom] | ? | jO_E(-1) | O(0H+0E)
+    tie at 2.094395: chains [['e1', '0', 'x1']]
+  ( 2.09440,  2.32976)  x2 e0 e1 0 x1 e2 x0   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[m](L[b](F0)) | L[m,L[b](A)](L[b](L[O](c))) | L[m](L[b](A)) | m | b | O
+        classes: O(-2H+2E) | a | ? | [atom] | m | jO_E(-1) | O(0H+0E)
+    tie at 2.329760: chains [['x0', 'e2']]
+  ( 2.32976,  2.61799)  x2 e0 e1 0 x1 x0 e2   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[m](L[b](F0)) | L[m,L[b](A)](L[b](L[O](c))) | L[m](L[b](A)) | m | L[b](O) | b
+        classes: O(-2H+2E) | a | ? | [atom] | m | O(E) | jO_E(-1)
+    tie at 2.617994: chains [['x0', 'x1'], ['e1', 'e0']]
+  ( 2.61799,  2.90623)  x2 e1 e0 0 x0 x1 e2   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))) | L[m](L[b](F0)) | L[m](L[b](A)) | L[m](L[b](O)) | m | b
+        classes: O(-2H+2E) | O(-2H+3E) | a | [atom] | ? | m | jO_E(-1)
+    tie at 2.906227: chains [['e2', 'x1']]
+  ( 2.90623,  3.14159)  x2 e1 e0 0 x0 e2 x1   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))) | L[m](L[b](F0)) | L[m](L[b](A)) | L[m](L[b](O)) | L[m](b) | m
+        classes: O(-2H+2E) | O(-2H+3E) | a | [atom] | ? | O(-1H+0E) | m
+    tie at 3.141593: chains [['x0', '0', 'e0']]
+  ( 3.14159,  3.37696)  x2 e1 x0 0 e0 e2 x1   semiorth True  slopes True  atom interior True
+        L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))) | L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[m](L[b](F0)) | L[m](b) | m
+        classes: O(-2H+2E) | O(-2H+3E) | ? | [atom] | a | O(-1H+0E) | m
+    tie at 3.376958: chains [['e1', 'x2']]
+  ( 3.37696,  3.66519)  e1 x2 x0 0 e0 e2 x1   semiorth True  slopes True  atom interior True
+        L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[m](L[b](F0)) | L[m](b) | m
+        classes: jO_E(-3) | O(-2H+2E) | ? | [atom] | a | O(-1H+0E) | m
+    tie at 3.665191: chains [['e2', 'e0'], ['x0', 'x2']]
+  ( 3.66519,  3.95342)  e1 x0 x2 0 e2 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[L[m](L[b](F0))](L[m](b)) | L[m](L[b](F0)) | m
+        classes: jO_E(-3) | O(-3H+2E) | O(-2H+2E) | [atom] | ? | a | m
+    tie at 3.953425: chains [['x0', 'e1']]
+  ( 3.95342,  4.18879)  x0 e1 x2 0 e2 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[L[m](L[b](F0))](L[m](b)) | L[m](L[b](F0)) | m
+        classes: O(-3H+3E) | jO_E(-3) | O(-2H+2E) | [atom] | ? | a | m
+    tie at 4.188790: chains [['e2', '0', 'x2']]
+  ( 4.18879,  4.42416)  x0 e1 e2 0 x2 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[m](L[b](F0)) | m
+        classes: O(-3H+3E) | jO_E(-3) | ? | [atom] | O(-2H+2E) | a | m
+    tie at 4.424155: chains [['x1', 'e0']]
+  ( 4.42416,  4.71239)  x0 e1 e2 0 x2 x1 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[L[m](L[b](F0))](m) | L[m](L[b](F0))
+        classes: O(-3H+3E) | jO_E(-3) | ? | [atom] | O(-2H+2E) | O(-1H+2E) | a
+    tie at 4.712389: chains [['x1', 'x2'], ['e2', 'e1']]
+  ( 4.71239,  5.00062)  x0 e2 e1 0 x1 x2 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m)) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))) | L[m](L[b](F0))
+        classes: O(-3H+3E) | ? | jO_E(-3) | [atom] | ? | O(-2H+2E) | a
+    tie at 5.000623: chains [['e0', 'x2']]
+  ( 5.00062,  5.23599)  x0 e2 e1 0 x1 e0 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m)) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: O(-3H+3E) | ? | jO_E(-3) | [atom] | ? | O(-2H+1E) | O(-2H+2E)
+    tie at 5.235988: chains [['x1', '0', 'e1']]
+  ( 5.23599,  5.47135)  x0 e2 x1 0 e1 e0 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: O(-3H+3E) | ? | ? | [atom] | jO_E(-3) | O(-2H+1E) | O(-2H+2E)
+    tie at 5.471353: chains [['e2', 'x0']]
+  ( 5.47135,  5.75959)  e2 x0 x1 0 e1 e0 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: jO_E(-4) | O(-3H+3E) | ? | [atom] | jO_E(-3) | O(-2H+1E) | O(-2H+2E)
+    tie at 5.759587: chains [['e0', 'e1'], ['x1', 'x0']]
+  ( 5.75959,  6.04782)  e2 x1 x0 0 e0 e1 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))) | L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m)))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: jO_E(-4) | ? | O(-3H+3E) | [atom] | ? | jO_E(-3) | O(-2H+2E)
+    tie at 6.047820: chains [['x1', 'e2']]
+  ( 6.04782,  6.28319)  x1 e2 x0 0 e0 e1 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))))](L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m))))) | L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0)))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: ? | jO_E(-4) | O(-3H+3E) | [atom] | ? | jO_E(-3) | O(-2H+2E)
+    tie at 6.283185: chains [['e0', '0', 'x0']]
+  ( 6.28319,  6.40087)  x1 e2 e0 0 x0 e1 x2   semiorth True  slopes True  atom interior True
+        L[L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))))](L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](m))))) | L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))) | L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))),L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[m](L[b](F0))))) | L[L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O)))))](L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))))) | L[L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[m](L[b](O))))) | L[L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[b](F0))](L[m](L[b,A](L[O](L[c](n)))))
+        classes: ? | jO_E(-4) | ? | [atom] | O(-3H+3E) | jO_E(-3) | O(-2H+2E)
+  full turn = twist by the canonical bundle: True
+  turn by 2pi/3 = twist by O(-c_1/3): True
+  atom interior on all 25 intervals: True;  all semiorthogonality and slope checks: True
+
+=== Bl_p X, parameter 1/8, theta0 = 0.200412
+    spectrum: x0=7.38310+0.00000i, x1=-3.69155+6.39395i, x2=-3.69155-6.39395i, e0=-2.90256+0.00000i, e1=1.45128-2.51369i, e2=1.45128+2.51369i, 0=0.00000+0.00000i
+    beta = 1.693571
+  ( 0.20041,  0.40082)  x1 e2 e0 0 x0 e1 x2   semiorth True  slopes True  atom interior True
+        m | b | F0 | A | O | c | n
+        classes: m | jO_E(-1) | F0 | [atom] | O(0H+0E) | jO_E(0) | n
+    tie at 0.400824: chains [['e1', 'x0']]
+  ( 0.40082,  0.52360)  x1 e2 e0 0 e1 x0 x2   semiorth True  slopes True  atom interior True
+        m | b | F0 | A | L[O](c) | O | n
+        classes: m | jO_E(-1) | F0 | [atom] | O(-E) | O(0H+0E) | n
+    tie at 0.523599: chains [['x2', 'x0'], ['e0', 'e2']]
+  ( 0.52360,  0.64637)  x1 e0 e2 0 e1 x2 x0   semiorth True  slopes True  atom interior True
+        m | L[b](F0) | b | A | L[O](c) | L[O](n) | O
+        classes: m | O(-1H+2E) | jO_E(-1) | [atom] | O(-E) | ? | O(0H+0E)
+    tie at 0.646374: chains [['x2', 'e1']]
+  ( 0.64637,  1.04720)  x1 e0 e2 0 x2 e1 x0   semiorth True  slopes True  atom interior True
+        m | L[b](F0) | b | A | L[L[O](c)](L[O](n)) | L[O](c) | O
+        classes: m | O(-1H+2E) | jO_E(-1) | [atom] | ? | O(-E) | O(0H+0E)
+    tie at 1.047198: chains [['x2', '0', 'e2']]
+  ( 1.04720,  1.44802)  x1 e0 x2 0 e2 e1 x0   semiorth True  slopes True  atom interior True
+        m | L[b](F0) | L[b,A](L[L[O](c)](L[O](n))) | L[b](A) | b | L[O](c) | O
+        classes: m | O(-1H+2E) | ? | [atom] | jO_E(-1) | O(-E) | O(0H+0E)
+    tie at 1.448021: chains [['x2', 'e0']]
+  ( 1.44802,  1.57080)  x1 x2 e0 0 e2 e1 x0   semiorth True  slopes True  atom interior True
+        m | L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))) | L[b](F0) | L[b](A) | b | L[O](c) | O
+        classes: m | ? | O(-1H+2E) | [atom] | jO_E(-1) | O(-E) | O(0H+0E)
+    tie at 1.570796: chains [['e1', 'e2'], ['x2', 'x1']]
+  ( 1.57080,  1.69357)  x2 x1 e0 0 e1 e2 x0   semiorth True  slopes True  atom interior True
+        L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | m | L[b](F0) | L[b](A) | L[b](L[O](c)) | b | O
+        classes: O(-2H+2E) | m | O(-1H+2E) | [atom] | ? | jO_E(-1) | O(0H+0E)
+    tie at 1.693571: chains [['e0', 'x1']]
+  ( 1.69357,  2.09440)  x2 e0 x1 0 e1 e2 x0   semiorth True  slopes True  atom interior True
+        L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | L[m](L[b](F0)) | m | L[b](A) | L[b](L[O](c)) | b | O
+        classes: O(-2H+2E) | a | m | [atom] | ? | jO_E(-1) | O(0H+0E)
+    tie at 2.094395: chains [['e1', '0', 'x1']]
+  ( 2.09440,  2.49522)  x2 e0 e1 0 x1 e2 x0   semiorth True  slopes True  atom interior True
+        L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | L[m](L[b](F0)) | L[m,L[b](A)](L[b](L[O](c))) | L[m](L[b](A)) | m | b | O
+        classes: O(-2H+2E) | a | ? | [atom] | m | jO_E(-1) | O(0H+0E)
+    tie at 2.495219: chains [['e2', 'x1']]
+  ( 2.49522,  2.61799)  x2 e0 e1 0 e2 x1 x0   semiorth True  slopes True  atom interior True
+        L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | L[m](L[b](F0)) | L[m,L[b](A)](L[b](L[O](c))) | L[m](L[b](A)) | L[m](b) | m | O
+        classes: O(-2H+2E) | a | ? | [atom] | O(-1H+0E) | m | O(0H+0E)
+    tie at 2.617994: chains [['x0', 'x1'], ['e1', 'e0']]
+  ( 2.61799,  2.74077)  x2 e1 e0 0 e2 x0 x1   semiorth True  slopes True  atom interior True
+        L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))) | L[m](L[b](F0)) | L[m](L[b](A)) | L[m](b) | L[m](O) | m
+        classes: O(-2H+2E) | O(-2H+3E) | a | [atom] | O(-1H+0E) | ? | m
+    tie at 2.740769: chains [['x0', 'e2']]
+  ( 2.74077,  3.14159)  x2 e1 e0 0 x0 e2 x1   semiorth True  slopes True  atom interior True
+        L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))) | L[m](L[b](F0)) | L[m](L[b](A)) | L[L[m](b)](L[m](O)) | L[m](b) | m
+        classes: O(-2H+2E) | O(-2H+3E) | a | [atom] | ? | O(-1H+0E) | m
+    tie at 3.141593: chains [['x0', '0', 'e0']]
+  ( 3.14159,  3.54242)  x2 e1 x0 0 e0 e2 x1   semiorth True  slopes True  atom interior True
+        L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))) | L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[m](L[b](F0)) | L[m](b) | m
+        classes: O(-2H+2E) | O(-2H+3E) | ? | [atom] | a | O(-1H+0E) | m
+    tie at 3.542416: chains [['x0', 'e1']]
+  ( 3.54242,  3.66519)  x2 x0 e1 0 e0 e2 x1   semiorth True  slopes True  atom interior True
+        L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O)))) | L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[m](L[b](F0)) | L[m](b) | m
+        classes: O(-2H+2E) | ? | O(-2H+3E) | [atom] | a | O(-1H+0E) | m
+    tie at 3.665191: chains [['e2', 'e0'], ['x0', 'x2']]
+  ( 3.66519,  3.78797)  x0 x2 e1 0 e2 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))) | L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[L[m](L[b](F0))](L[m](b)) | L[m](L[b](F0)) | m
+        classes: O(-3H+3E) | O(-2H+2E) | O(-2H+3E) | [atom] | ? | a | m
+    tie at 3.787966: chains [['e1', 'x2']]
+  ( 3.78797,  4.18879)  x0 e1 x2 0 e2 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | L[L[m](L[b](F0))](L[m](L[b](A))) | L[L[m](L[b](F0))](L[m](b)) | L[m](L[b](F0)) | m
+        classes: O(-3H+3E) | jO_E(-3) | O(-2H+2E) | [atom] | ? | a | m
+    tie at 4.188790: chains [['e2', '0', 'x2']]
+  ( 4.18879,  4.58961)  x0 e1 e2 0 x2 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | L[m](L[b](F0)) | m
+        classes: O(-3H+3E) | jO_E(-3) | ? | [atom] | O(-2H+2E) | a | m
+    tie at 4.589614: chains [['e0', 'x2']]
+  ( 4.58961,  4.71239)  x0 e1 e2 0 e0 x2 x1   semiorth True  slopes True  atom interior True
+        L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0))) | L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))) | m
+        classes: O(-3H+3E) | jO_E(-3) | ? | [atom] | O(-2H+1E) | O(-2H+2E) | m
+    tie at 4.712389: chains [['x1', 'x2'], ['e2', 'e1']]
+  ( 4.71239,  4.83516)  x0 e2 e1 0 e0 x1 x2   semiorth True  slopes True  atom interior True
+        L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](m) | L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))
+        classes: O(-3H+3E) | ? | jO_E(-3) | [atom] | O(-2H+1E) | ? | O(-2H+2E)
+    tie at 4.835164: chains [['x1', 'e0']]
+  ( 4.83516,  5.23599)  x0 e2 e1 0 x1 e0 x2   semiorth True  slopes True  atom interior True
+        L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0)))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](m)) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0))) | L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))
+        classes: O(-3H+3E) | ? | jO_E(-3) | [atom] | ? | O(-2H+1E) | O(-2H+2E)
+    tie at 5.235988: chains [['x1', '0', 'e1']]
+  ( 5.23599,  5.63681)  x0 e2 x1 0 e1 e0 x2   semiorth True  slopes True  atom interior True
+        L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0)))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](m))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0))) | L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))
+        classes: O(-3H+3E) | ? | ? | [atom] | jO_E(-3) | O(-2H+1E) | O(-2H+2E)
+    tie at 5.636812: chains [['x1', 'e2']]
+  ( 5.63681,  5.75959)  x0 x1 e2 0 e1 e0 x2   semiorth True  slopes True  atom interior True
+        L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))) | L[L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0)))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](m)))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0))) | L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))
+        classes: O(-3H+3E) | ? | ? | [atom] | jO_E(-3) | O(-2H+1E) | O(-2H+2E)
+    tie at 5.759587: chains [['e0', 'e1'], ['x1', 'x0']]
+  ( 5.75959,  5.88236)  x1 x0 e2 0 e0 e1 x2   semiorth True  slopes True  atom interior True
+        L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O)))))](L[L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0)))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](m))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b)))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0)))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))
+        classes: ? | O(-3H+3E) | ? | [atom] | ? | jO_E(-3) | O(-2H+2E)
+    tie at 5.882361: chains [['e2', 'x0']]
+  ( 5.88236,  6.28319)  x1 e2 x0 0 e0 e1 x2   semiorth True  slopes True  atom interior True
+        L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O)))))](L[L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0)))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](m))))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O)))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0)))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))
+        classes: ? | jO_E(-4) | O(-3H+3E) | [atom] | ? | jO_E(-3) | O(-2H+2E)
+    tie at 6.283185: chains [['e0', '0', 'x0']]
+  ( 6.28319,  6.48360)  x1 e2 e0 0 x0 e1 x2   semiorth True  slopes True  atom interior True
+        L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O)))))](L[L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))),L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0)))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](m))))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O)))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n))))),L[L[m](L[b](F0))](L[m](L[b](A)))](L[L[m](L[b](F0))](L[m](b))))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))),L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[m](L[b](F0))))) | L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O)))))](L[L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c)))))](L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m](L[b](A)))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))](L[L[m](L[b](F0)),L[m](L[b](A))](L[L[m](b)](L[m](O))))) | L[L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))](L[L[m](L[b](F0))](L[m,L[b](A)](L[b](L[O](c))))) | L[m](L[L[b](F0)](L[b,A](L[L[O](c)](L[O](n)))))
+        classes: ? | jO_E(-4) | ? | [atom] | O(-3H+3E) | jO_E(-3) | O(-2H+2E)
+  full turn = twist by the canonical bundle: True
+  turn by 2pi/3 = twist by O(-c_1/3): True
+  atom interior on all 25 intervals: True;  all semiorthogonality and slope checks: True
+
+Bl_p X: ALL CHECKS PASS

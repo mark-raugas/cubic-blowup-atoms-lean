@@ -1,0 +1,18 @@
+=== theta_1 at rational s (exact P_s, validated root isolation, 256 bits)
+  s = 10^-4                  theta_1 = [30.00023031 +/- 4.08e-9] deg  (pair u0,u2; next tie [44.9855 +/- 2.99e-6] deg; minimiser certified: True)
+  s = 0.01                   theta_1 = [10.12701420 +/- 3.89e-9] deg  (pair u1,u3; next tie [30.1059 +/- 1.80e-6] deg; minimiser certified: True)
+  s = 1/30                   theta_1 = [22.25451020 +/- 2.59e-9] deg  (pair u4,u6; next tie [30.4225 +/- 4.70e-5] deg; minimiser certified: True)
+  s = 1 (tau = 0)            theta_1 = [3.296694782 +/- 4.96e-10] deg  (pair u2,u4; next tie [4.00017 +/- 8.26e-7] deg; minimiser certified: True)
+  s = 2                      theta_1 = [0.7624838895 +/- 3.27e-11] deg  (pair u0,u2; next tie [2.25167 +/- 7.79e-7] deg; minimiser certified: True)
+  s = 0.017                  theta_1 = [9.597201937 +/- 1.84e-10] deg  (pair u2,u4; next tie [11.6659 +/- 2.53e-7] deg; minimiser certified: True)
+  s = 0.1                    theta_1 = [18.79759014 +/- 2.34e-9] deg  (pair u0,u2; next tie [21.7028 +/- 4.42e-5] deg; minimiser certified: True)
+  s = 1.3                    theta_1 = [2.593121255 +/- 3.90e-11] deg  (pair u0,u2; next tie [2.78092 +/- 3.84e-6] deg; minimiser certified: True)
+F76 degree 76
+=== theta_1 at the thresholds (s a ball around the exact root of F_76)
+  s_AC in [0.013058658321987917729 +/- 1.39e-22], ball radius [4.90e-46 +/- 3.88e-49]
+  s_AC                       theta_1 = [22.9014 +/- 6.55e-5] deg  (pair u2,u6; next tie [30.1502 +/- 4.32e-5] deg; minimiser certified: True)  [threshold pairs u1,u3 (Im d = [+/- 1.74e-7]), u2,u4 (Im d = [+/- 1.74e-7]) excluded]
+  s_CB in [0.021705578124765506124 +/- 2.77e-22], ball radius [4.91e-46 +/- 2.55e-49]
+  s_CB                       theta_1 = [17.8510 +/- 5.14e-5] deg  (pair u1,u3; next tie [30.2879 +/- 2.51e-5] deg; minimiser certified: True)  [threshold pairs u3,u5 (Im d = [+/- 2.17e-7]), u4,u6 (Im d = [+/- 2.17e-7]) excluded]
+  s_BB' in [1.1580501031942265884 +/- 3.47e-20], ball radius [4.91e-46 +/- 4.56e-49]
+  s_BB'                      theta_1 = [3.190063 +/- 7.76e-7] deg  (pair u0,u1; next tie [3.63494 +/- 2.43e-6] deg; minimiser certified: True)  [threshold pairs u1,u3 (Im d = [+/- 4.59e-8]), u2,u4 (Im d = [+/- 4.59e-8]) excluded]
+ALL CERTIFIED: True

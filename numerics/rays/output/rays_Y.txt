@@ -1,0 +1,19 @@
+
+=== cubic threefold Y, parameter None, theta0 = 0.785398
+    spectrum: p=10.39230+0.00000i, m=-10.39230+0.00000i, 0=0.00000+0.00000i
+  ( 0.78540,  3.14159)  m 0 p   semiorth True  slopes True  atom interior True
+        O(-1) | A | O
+        classes: O(-1) | [atom] | O(0)
+    tie at 3.141593: chains [['p', '0', 'm']]
+  ( 3.14159,  6.28319)  p 0 m   semiorth True  slopes True  atom interior True
+        L[O(-1),A](O) | L[O(-1)](A) | O(-1)
+        classes: O(-2) | [atom] | O(-1)
+    tie at 6.283185: chains [['m', '0', 'p']]
+  ( 6.28319,  7.06858)  m 0 p   semiorth True  slopes True  atom interior True
+        L[L[O(-1),A](O),L[O(-1)](A)](O(-1)) | L[L[O(-1),A](O)](L[O(-1)](A)) | L[O(-1),A](O)
+        classes: O(-3) | [atom] | O(-2)
+  full turn = twist by the canonical bundle: True
+  turn by 2pi/2 = twist by O(-c_1/2): True
+  atom interior on all 3 intervals: True;  all semiorthogonality and slope checks: True
+
+cubic threefold Y: ALL CHECKS PASS

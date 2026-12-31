@@ -1,0 +1,6 @@
+chi(v, T v) = 2*c*r - d**2
+chi(v, T^2 v) = 2*c*r - d**2
+chi(v, v) = 2*c*r - d**2 + r**2
+solutions of both: [{c: d**2/(2*r)}]
+e^{x h}: chi(e, T e) = 0, chi(e, T^2 e) = 0, chi(e, e) = 1
+ch O_line: chi(v, T v) = -1 (rank-0 classes are not solutions)

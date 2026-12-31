@@ -1,0 +1,21 @@
+chi-Gram of lambda_1..3: [[-2, 1, 0], [1, -2, -1], [0, -1, 2]]  det 8
+in A_X: chi(O(k), lambda_i), k = 0,1,2: [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+Psi on (lambda_1, lambda_2, lambda_3) (columns): [[0, -1, -1], [1, -1, -1], [0, 0, 1]]
+Psi^3 = [[1, 0, 0], [0, 1, 0], [0, 0, 1]] ; char poly (lambda - 1)*(lambda**2 + lambda + 1)
+Psi is a chi-isometry: True
+x = l1 + 2 l2 - 3 l3: chi(l1, x), chi(l2, x) = 0 0 ; Psi x - x = [0, 0, 0] ; Mukai (x, x) = -chi = -24 ; Mukai (x, l3) = 8
+covector with c(Psi v) = zeta  (e = -1/3) c(v): (c(l1), c(l2), c(l3)) proportional to [1, -1/2 + sqrt(3)*I/2, sqrt(3)*I/3]
+covector with c(Psi v) = 1     (e = 0) c(v): (c(l1), c(l2), c(l3)) proportional to [0, 0, 1]
+covector with c(Psi v) = zeta^-1 (e = 1/3) c(v): (c(l1), c(l2), c(l3)) proportional to [1, -1/2 - sqrt(3)*I/2, -sqrt(3)*I/3]
+rank of the 9 classes in H^*_amb: 9
+(pi^* l1)^vee = -1 l1 + -6 O
+(pi^* l2)^vee = 1 l1 + 1 l2 + 3 O
+(pi^* l3)^vee = 1 l3
+chi(j_*O_E(E), pi^* l_i) = [0, 1, -2] ; chi(l3, l_i) = [0, -1, 2] ; chi(l_i, E3) = [0, 0, 0]
+Mukai delta^2 for delta = a l1 + b l2 + c l3: 2*a**2 - 2*a*b + 2*b**2 + 2*b*c - 2*c**2
+(-2)-classes with b = 2a (|a| <= 50, |c| <= 200): [(0, 0, -1), (0, 0, 1)] ; delta^2 restricted:  2*(a + c)*(3*a - c)
+s_{lambda_3} on (lambda_1, lambda_2, lambda_3) (columns): [[1, 0, 0], [0, 1, 0], [0, 1, -1]] ; isometry: True
+  Psi s: char poly (lam + 1)**3, rank(M + 1) = 2
+  s Psi: char poly (lam + 1)**3, rank(M + 1) = 2
+  Psi^-1 s: char poly (lam + 1)**3, rank(M + 1) = 2
+  s Psi^-1: char poly (lam + 1)**3, rank(M + 1) = 2

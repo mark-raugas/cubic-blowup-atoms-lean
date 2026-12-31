@@ -1,0 +1,35 @@
+name = "CubicBlowupAtoms"
+version = "1.0.0"
+keywords = ["math"]
+defaultTargets = ["CubicBlowupAtoms"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+autoImplicit = false
+weak.linter.mathlibStandardSet = false
+maxSynthPendingDepth = 3
+
+# Mathlib and the toolchain are those of the TauCeti snapshot below, and those of K3Atoms
+# k3atoms-4.1.0, so that both prebuilt caches apply: `lake exe cache get` (Mathlib) and
+# `lake cache get --package=TauCeti`.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "3b556f815b813d7d43e156c4ffc2c07abb413ce0"
+
+# Tau Ceti (Apache-2.0), pinned to the commit of a snapshot tag with a published prebuilt cache.
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "f4d86a5ada6bf2f8ccef9ea25041e6aafa12a58b"
+
+# K3Atoms (k3-atoms-lean, Apache-2.0): the formalization of arXiv:2608.12191v4, release
+# tag k3atoms-4.1.0. Its modules are imported as K3Atoms.*.
+[[require]]
+name = "K3Atoms"
+git = "https://github.com/mark-raugas/k3-atoms-lean"
+rev = "k3atoms-4.1.0"
+
+[[lean_lib]]
+name = "CubicBlowupAtoms"

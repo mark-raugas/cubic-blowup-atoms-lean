@@ -1,0 +1,64 @@
+=== A. toric data of B = Bl_p P^4 ===
+relation for e : [0, 0, 0, 0] (must be 0)
+relation for lt : [0, 0, 0, 0] (must be 0)
+xi0    . e = 2, . lt = 0
+xi1    . e = 1, . lt = 2
+c1(B)  . e = 3, . lt = 2
+xi1 = D0+D1+D2+DE = H + 2(H-E) + E = 3H - E = L (ample); xi0 = 2x = c1(Y~) (nef, xi0.lt = 0); c1(B) ample: B Fano
+rays generate Z^4: no extended rays, Box = {0};  c1(Y~).beta = 2 d1 is never 1: c0 = 0
+
+=== B. smoothness ===
+t1 dW1/dt1 - t3 dW1/dt3 = t1 : W1 has no critical point on (C*)^4
+
+=== C. critical points of W0 on Z_real ===
+Lagrange in log t_i: i=1,2: lambda(t_i + P/q - sq/P) = 0 => t1 = t2 = tau := sq/P - P/q; i=3,4: t_i = -lambda(sq/P - P/q) => t3 = t4
+W1 = 1 with u = P/q:  2(s/u - u) + s/u + u = 1, i.e. 3*s - u**2 - u = 0
+  positive root u_c = (sqrt(1+12s)-1)/2; tau = (u_c - 2s)/u_c... check tau = s/u_c - u_c = True
+
+=== D. the bound W0 >= T ===
+on Z_real: u in (u_-,u_+), t1 + t2 = R(u) = 1 - u - s/u, t3 t4 = q u/(t1 t2) >= 4 q u/R^2 = q g(u), g = 4u^3/(u-u^2-s)^2;
+W0 >= 2 (t3 t4)^(1/2) >= 2 q^(1/2) g(u)^(1/2);  d log g/du = (3*s - u**2 - u)/(u*(s + u**2 - u))
+=> min of g at u_c (same g as for the fourfold), g(u_c) = u_c^3/(u_c-2s)^2, T = 2 q^(1/2) u_c^(3/2)/(u_c - 2s)
+Res_u(u^2+u-3s, V(u-2s)^2 - 4 q u^3) = -s**2*(-16*V**2*s**2 + 8*V**2*s - V**2 + 144*V*q*s - 4*V*q + 432*q**2*s) ;  = s^2 q^2 Q_s(V/q): True
+T^2/q is the positive root V_+ of Q_s, so T = q^(1/2) u_+.
+
+=== E. bordered Hessian at the critical point (log coordinates) ===
+gradient of W1 at the point: (t1 - tau, t2 - tau, -tau, -tau) with t1 = t2 = tau; multiplier lambda = -kappa/tau
+det(bordered) = -2*kappa**3*tau*(2*s + tau*u + 2*u**2)/u
+with tau = (u-2s)/u, s = (u^2+u)/3: 2*kappa**3*(2*u - 1)*(2*u + 1)/3  < 0 since u_c < 1/2: non-degenerate minimum
+
+=== F. spectral margin ===
+Re of the eigenvalues: u_+, -u_+, 0 (eta = -+ i r_S), 0: xi0 = u_+ is the unique maximiser of Re u for every s.
+  s=0.0001  u_+=0.103970 r_S=1.999900 margin=0.103970
+  s=0.001   u_+=0.330118 r_S=1.999003 margin=0.330118
+  s=0.02    u_+=1.612807 r_S=1.981010 margin=1.612807
+  s=0.125   u_+=7.721579 r_S=1.903359 margin=7.721579
+  s=0.24    u_+=138.215021 r_S=1.841757 margin=138.215021
+
+=== G. numerical identity Z~_z(O) = c F(s)^{-1} int e^{-W0/z} Omega (q = 1) ===
+Omega = dlog t1 dlog t3 dlog P / t2 on {W1 = 1}; coordinates u = P, sigma = t1/(t1+t2), a = log t3;
+inner integral int exp(-(e^a + K e^-a)/z) da (= 2 K_0(2 sqrt(K)/z)), K = u/(sigma(1-sigma) R(u)^2)
+s = 1/200:  (2 pi)^(3/2) F(s)^{-1} = 15.591318391
+   z=1.0000+0.0000i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999993+0.00e+00i
+   z=0.5000+0.0000i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999991+0.00e+00i
+   z=0.2500+0.0000i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999990+0.00e+00i
+   z=0.4605+0.1947i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999991+7.12e-09i
+   z=0.2063-0.1412i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999990-9.02e-09i
+   z=0.1621+0.2524i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999990+1.63e-08i
+s = 1/20:  (2 pi)^(3/2) F(s)^{-1} = 14.086879383
+   z=1.0000+0.0000i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999990+0.00e+00i
+   z=0.5000+0.0000i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999989+0.00e+00i
+   z=0.2500+0.0000i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999989+0.00e+00i
+   z=0.4605+0.1947i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999989+4.79e-09i
+   z=0.2063-0.1412i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999989-5.17e-09i
+   z=0.1621+0.2524i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999989+9.39e-09i
+s = 1/8:  (2 pi)^(3/2) F(s)^{-1} = 11.136655994
+   z=1.0000+0.0000i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999989+0.00e+00i
+   z=0.5000+0.0000i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999988+0.00e+00i
+   z=0.2500+0.0000i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999988+0.00e+00i
+   z=0.4605+0.1947i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999988+2.32e-09i
+   z=0.2063-0.1412i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999988-1.48e-09i
+   z=0.1621+0.2524i     Z~(O) / [(2pi)^(3/2) F^-1 int] = 0.99999988+3.07e-09i
+
+=== H. random check of W0 >= T on Z_real (s = 1/20) ===
+min over 10^6 random points of W0 - T = 4.823e-04 (>= 0)

@@ -1,0 +1,49 @@
+1. disc_lambda P_s = -256*s**2*(128*s - 1)**2*(27*s**2 + 92*s - 3)**3 ; P_s(0) = -27*s*(s + 4)
+   4s+3 divides disc: False ; divides P_s(0): False
+   roots of 27s^2+92s-3: [-46/27 + 13*sqrt(13)/27, -13*sqrt(13)/27 - 46/27] = [0.0323024659641, -3.43970987337]
+2. M6: complement monomials [(0, 0), (1, 0), (2, 0), (0, 1), (1, 1), (2, 1)] , determinant 64
+   s = -3/4 , cyclic vector [1] : det = w**2*(173847765*w**3 + 147108260*w**2 - 24610735*w + 495144)/512
+     Newton points [(0, 7), (1, 7), (2, 7), (3, 6), (4, 5), (5, 4), (6, 3)]
+     slope-1 edge / c^2 P(-c) = 2781564240
+     slope-0 indicial polynomial: 20340188505*(3*a - 7)*(3*a - 2)
+     next order mod P(-c): -173847765*(2*nu + 3)*(2368*c**3 + 22808*c**2 + 1044*c + 11583)/2
+     Res_c(P(-c),  2368*c**3 + 22808*c**2 + 1044*c + 11583 ) = 70523583192546245541
+     16 P = 16*lam**4 + 176*lam**3 + 2152*lam**2 + 288*lam + 1053 ; disc = 63603003937149/256 ; P(0) = 1053/16
+   s = 1/7 , cyclic vector [1] : det = w**2*(10664552800*w**4 + 10770384240*w**3 + 12228405210*w**2 - 211011885*w + 45508554)/941192
+     Newton points [(0, 8), (1, 8), (2, 8), (3, 7), (4, 6), (5, 5), (6, 4)]
+     slope-1 edge / c^2 P(-c) = 3657941610400
+     slope-0 indicial polynomial: -6494712655200*(3*a - 4)*(3*a - 2)
+   s = -3/4 , cyclic vector [1] + [T1] : det = w**2*(4828000788*w**8 - 3820720293*w**7 + 2728639170*w**6 + 29522849124*w**5 + 25167412644*w**4 + 14909248064*w**3 + 4008040296*w**2 - 300138044*w + 3597984)/2048
+     Newton points [(0, 12), (1, 12), (2, 12), (3, 11), (4, 10), (5, 9), (6, 8)]
+     slope-1 edge / c^2 P(-c) = 77248012608
+     slope-0 indicial polynomial: 564876092196*(3*a - 4)*(3*a - 2)
+   s = -3/4 , cyclic vector [1] + w [T2] : det = w**2*(7242001182*w**14 + 29276572689*w**13 + 10847937258*w**12 + 256759799886*w**11 + 325318933260*w**10 + 1937145504429*w**9 + 1477776215556*w**8 + 1097943651516*w**7 + 905804084784*w**6 + 307430395800*w**5 + 184761232856*w**4 + 47619531504*w**3 + 2385192672*w**2 - 321764528*w + 5406336)/8192
+     Newton points [(0, 18), (1, 17), (2, 18), (3, 17), (4, 16), (5, 15), (6, 14)]
+     slope-1 edge / c^2 P(-c) = 115872018912
+     slope-0 indicial polynomial: 847314138294*(3*a - 1)*(3*a + 1)
+3. L.R_s: dim 6 , char. polynomial of C = 2x + E: -lam**2*(-lam**4 + 12*lam**3*s - 2*lam**3 - 48*lam**2*s**2 + 142*lam**2*s - lam**2 + 64*lam*s**3 + 328*lam*s**2 + 234*lam*s + 27*s**2 + 108*s)
+   s = -3/4 : rank C = 4 , rank C^2 = 4
+   s = 1/7 : rank C = 5 , rank C^2 = 4
+   s = -1/2 : rank C = 5 , rank C^2 = 4
+   s = -7/8 : rank C = 5 , rank C^2 = 4
+   s = 1/128: rank(C + 27/32) = 4
+   t = s + 3/4: dim ker C^2 over Q(t) = 2 ; C on ker C^2 = Matrix([[-16*t*(t - 1)/(3*(4*t - 3)), 64*t*(t - 1)**2/(3*(4*t - 3))], [-4*t/(3*(4*t - 3)), 16*t*(t - 1)/(3*(4*t - 3))]])
+   C / t on ker C^2 at t = 0: Matrix([[-16/9, -64/9], [4/9, 16/9]]) ; its square: Matrix([[0, 0], [0, 0]]) ; trace and determinant of C on ker C^2: 0 0
+4. |s - 1/128| <= 1/500, s = 1/128 + d, lambda = i y, t = |y|:
+   bound on |P_s(iy) - P_{1/128}(iy)|: 3*t**3/125 + 70673*t**2/250000 + 959183899*t/2000000000 + 867807/4000000
+   G(t) = |P_{1/128}(it)|^2 - bound^2: degree 8 , leading coefficient 1 , G(0) = 43753775478551721/65536000000000000
+   real roots of G (Sturm): 0
+   zeros of disc_lambda P_s in the disc: s = 1/128 only: [1/128]
+5. heights |y| at which the order conditions of Section 12 first fail along rho0 + iy (None: holds up to rho0/2), numerically
+   rho0 = 0.005 : above None , below None
+   rho0 = 0.01 : above None , below None
+   rho0 = 0.02 : above None , below None
+   rho0 = 0.03 : above 0.00372 , below 0.00372
+   rho0 = 0.031 : above 0.00216767 , below 0.00216767
+   rho0 = 0.034 : above 1.7e-05 , below 2.125e-05
+   rho0 = 0.05 : above 0.0005875 , below 0.00071125
+   rho0 = 0.1 : above 0.0044375 , below 0.0052725
+   rho0 = 0.5 : above 0.06525 , below 0.0772625
+   rho0 = 1.0 : above 0.16285 , below 0.1866
+   rho0 = 4.0 : above 0.8482 , below 0.7699
+   rho0 = 10.0 : above 2.333 , below 1.997

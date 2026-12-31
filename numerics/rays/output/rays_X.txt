@@ -1,0 +1,59 @@
+
+=== cubic fourfold X, parameter None, theta0 = 0.261799
+    spectrum: z0=9.00000+0.00000i, z1=-4.50000+7.79423i, z2=-4.50000-7.79423i, 0=0.00000+0.00000i
+  ( 0.26180,  0.52360)  z1 0 z0 z2   semiorth True  slopes True  atom interior True
+        O(-1) | A | O | O(1)
+        classes: O(-1) | [atom] | O(0) | O(1)
+    tie at 0.523599: chains [['z2', 'z0']]
+  ( 0.52360,  1.04720)  z1 0 z2 z0   semiorth True  slopes True  atom interior True
+        O(-1) | A | L[O](O(1)) | O
+        classes: O(-1) | [atom] | ? | O(0)
+    tie at 1.047198: chains [['z2', '0']]
+  ( 1.04720,  1.57080)  z1 z2 0 z0   semiorth True  slopes True  atom interior True
+        O(-1) | L[A](L[O](O(1))) | A | O
+        classes: O(-1) | ? | [atom] | O(0)
+    tie at 1.570796: chains [['z2', 'z1']]
+  ( 1.57080,  2.09440)  z2 z1 0 z0   semiorth True  slopes True  atom interior True
+        L[O(-1)](L[A](L[O](O(1)))) | O(-1) | A | O
+        classes: O(-2) | O(-1) | [atom] | O(0)
+    tie at 2.094395: chains [['0', 'z1']]
+  ( 2.09440,  2.61799)  z2 0 z1 z0   semiorth True  slopes True  atom interior True
+        L[O(-1)](L[A](L[O](O(1)))) | L[O(-1)](A) | O(-1) | O
+        classes: O(-2) | [atom] | O(-1) | O(0)
+    tie at 2.617994: chains [['z0', 'z1']]
+  ( 2.61799,  3.14159)  z2 0 z0 z1   semiorth True  slopes True  atom interior True
+        L[O(-1)](L[A](L[O](O(1)))) | L[O(-1)](A) | L[O(-1)](O) | O(-1)
+        classes: O(-2) | [atom] | ? | O(-1)
+    tie at 3.141593: chains [['z0', '0']]
+  ( 3.14159,  3.66519)  z2 z0 0 z1   semiorth True  slopes True  atom interior True
+        L[O(-1)](L[A](L[O](O(1)))) | L[L[O(-1)](A)](L[O(-1)](O)) | L[O(-1)](A) | O(-1)
+        classes: O(-2) | ? | [atom] | O(-1)
+    tie at 3.665191: chains [['z0', 'z2']]
+  ( 3.66519,  4.18879)  z0 z2 0 z1   semiorth True  slopes True  atom interior True
+        L[L[O(-1)](L[A](L[O](O(1))))](L[L[O(-1)](A)](L[O(-1)](O))) | L[O(-1)](L[A](L[O](O(1)))) | L[O(-1)](A) | O(-1)
+        classes: O(-3) | O(-2) | [atom] | O(-1)
+    tie at 4.188790: chains [['0', 'z2']]
+  ( 4.18879,  4.71239)  z0 0 z2 z1   semiorth True  slopes True  atom interior True
+        L[L[O(-1)](L[A](L[O](O(1))))](L[L[O(-1)](A)](L[O(-1)](O))) | L[L[O(-1)](L[A](L[O](O(1))))](L[O(-1)](A)) | L[O(-1)](L[A](L[O](O(1)))) | O(-1)
+        classes: O(-3) | [atom] | O(-2) | O(-1)
+    tie at 4.712389: chains [['z1', 'z2']]
+  ( 4.71239,  5.23599)  z0 0 z1 z2   semiorth True  slopes True  atom interior True
+        L[L[O(-1)](L[A](L[O](O(1))))](L[L[O(-1)](A)](L[O(-1)](O))) | L[L[O(-1)](L[A](L[O](O(1))))](L[O(-1)](A)) | L[L[O(-1)](L[A](L[O](O(1))))](O(-1)) | L[O(-1)](L[A](L[O](O(1))))
+        classes: O(-3) | [atom] | ? | O(-2)
+    tie at 5.235988: chains [['z1', '0']]
+  ( 5.23599,  5.75959)  z0 z1 0 z2   semiorth True  slopes True  atom interior True
+        L[L[O(-1)](L[A](L[O](O(1))))](L[L[O(-1)](A)](L[O(-1)](O))) | L[L[L[O(-1)](L[A](L[O](O(1))))](L[O(-1)](A))](L[L[O(-1)](L[A](L[O](O(1))))](O(-1))) | L[L[O(-1)](L[A](L[O](O(1))))](L[O(-1)](A)) | L[O(-1)](L[A](L[O](O(1))))
+        classes: O(-3) | ? | [atom] | O(-2)
+    tie at 5.759587: chains [['z1', 'z0']]
+  ( 5.75959,  6.28319)  z1 z0 0 z2   semiorth True  slopes True  atom interior True
+        L[L[L[O(-1)](L[A](L[O](O(1))))](L[L[O(-1)](A)](L[O(-1)](O)))](L[L[L[O(-1)](L[A](L[O](O(1))))](L[O(-1)](A))](L[L[O(-1)](L[A](L[O](O(1))))](O(-1)))) | L[L[O(-1)](L[A](L[O](O(1))))](L[L[O(-1)](A)](L[O(-1)](O))) | L[L[O(-1)](L[A](L[O](O(1))))](L[O(-1)](A)) | L[O(-1)](L[A](L[O](O(1))))
+        classes: O(-4) | O(-3) | [atom] | O(-2)
+    tie at 6.283185: chains [['0', 'z0']]
+  ( 6.28319,  6.54498)  z1 0 z0 z2   semiorth True  slopes True  atom interior True
+        L[L[L[O(-1)](L[A](L[O](O(1))))](L[L[O(-1)](A)](L[O(-1)](O)))](L[L[L[O(-1)](L[A](L[O](O(1))))](L[O(-1)](A))](L[L[O(-1)](L[A](L[O](O(1))))](O(-1)))) | L[L[L[O(-1)](L[A](L[O](O(1))))](L[L[O(-1)](A)](L[O(-1)](O)))](L[L[O(-1)](L[A](L[O](O(1))))](L[O(-1)](A))) | L[L[O(-1)](L[A](L[O](O(1))))](L[L[O(-1)](A)](L[O(-1)](O))) | L[O(-1)](L[A](L[O](O(1))))
+        classes: O(-4) | [atom] | O(-3) | O(-2)
+  full turn = twist by the canonical bundle: True
+  turn by 2pi/3 = twist by O(-c_1/3): True
+  atom interior on all 13 intervals: True;  all semiorthogonality and slope checks: True
+
+cubic fourfold X: ALL CHECKS PASS

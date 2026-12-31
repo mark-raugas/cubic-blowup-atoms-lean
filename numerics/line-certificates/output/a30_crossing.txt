@@ -1,0 +1,15 @@
+  q6   [+/- 7.11e-156] + [0.0096764631329451079374 +/- 4.53e-23]j   |s - s_o| - r_o = [0.017276463 +/- 1.33e-10]  outside
+  q6   [+/- 7.11e-156] + [-0.0096764631329451079374 +/- 4.53e-23]j  |s - s_o| - r_o = [-0.0020764631 +/- 3.30e-11]  inside
+  q6   [-4.2496995954947692818 +/- 3.91e-20] + [0.45692850048897383257 +/- 4.55e-21]j |s - s_o| - r_o = [4.2731623 +/- 9.53e-9]  outside
+  q6   [-4.2496995954947692818 +/- 3.91e-20] + [-0.45692850048897383257 +/- 4.55e-21]j |s - s_o| - r_o = [4.2710934 +/- 1.13e-9]  outside
+  q6   [4.2496995954947692818 +/- 3.91e-20] + [0.45692850048897383257 +/- 4.55e-21]j |s - s_o| - r_o = [4.2731623 +/- 9.53e-9]  outside
+  q6   [4.2496995954947692818 +/- 3.91e-20] + [-0.45692850048897383257 +/- 4.55e-21]j |s - s_o| - r_o = [4.2710934 +/- 1.13e-9]  outside
+exactly one point of Sigma_l in the closed disc: s_c = [+/- 7.11e-156] + [-0.00967646313294510793744527224738 +/- 1.06e-33]j (radius [1.01e-155 +/- 3.68e-158])
+distance of Sigma_l from the circle >= 1e-3 r_o: True
+  component of 1 disc(s): centre [-1.66378601648 +/- 3.16e-12] + [-1.04383166647 +/- 3.72e-12]j, contained in a disc of radius [9.30e-89 +/- 3.95e-92]
+  component of 1 disc(s): centre [1.66378601648 +/- 3.16e-12] + [-1.04383166647 +/- 3.72e-12]j, contained in a disc of radius [9.30e-89 +/- 3.95e-92]
+  component of 2 disc(s): centre [1.00000000000e-60 +/- 3e-76] + [1.82594773624 +/- 2.15e-12]j, contained in a disc of radius [6.19e-29 +/- 4.77e-32]
+  component of 1 disc(s): centre [-0.192217129891 +/- 3.57e-13] + [-1.97443834490 +/- 2.69e-12]j, contained in a disc of radius [1.75e-88 +/- 1.99e-92]
+  component of 1 disc(s): centre [0.192217129891 +/- 3.57e-13] + [-1.97443834490 +/- 2.69e-12]j, contained in a disc of radius [1.75e-88 +/- 1.99e-92]
+  component of 1 disc(s): centre [2.22982114013 +/- 6.43e-13]j, contained in a disc of radius [5.06e-88 +/- 3.79e-91]
+=> P_{s_c} has a double root in a disc of radius < 1e-28 about [1.00000000000000e-60 +/- 3e-79] + [1.82594773624214 +/- 4.44e-15]j (the meeting value of xi and eta)

@@ -1,0 +1,4 @@
+1. 20000 arcs of the circle |sigma| = 1e-4: roots simple and nonzero, tracks linked; permutation of the endpoints: {'P-': 'P0', 'P+': 'P-', 'P0': 'P+', 'X0': 'X+', 'X-': 'X0', 'X+': 'X-'}
+   the track starting at X0 ends at X+
+2. least angle between psi(phi) = phi/3 and a direction of the row of that track (where the direction is within 90 deg): 73.835 deg (arc 19999, partner 0)
+   time 1.0 s

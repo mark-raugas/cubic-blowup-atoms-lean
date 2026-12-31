@@ -1,0 +1,7 @@
+1. normal forms of th_1, th_2 on the 12 standard monomials th_1^a th_2^b (a <= 3, b <= 2): 24 certificates verified through symbols: True ; denominators: {'1'} ; max total degree of the coefficients in Q: 3
+2. th_1^3 n1: d = 1 ; verified: True ; sizes B0, B1, B2, A1, A2: [0, 0, 0, 6, 3]
+2. th_2 n1: d = 2 ; verified: True ; sizes B0, B1, B2, A1, A2: [0, 1, 0, 1, 1]
+2. th_2 th_1 n1: d = 2 ; verified: True ; sizes B0, B1, B2, A1, A2: [0, 0, 1, 1, 1]
+2. th_2 th_1^2 n1: d = 1 ; verified: True ; sizes B0, B1, B2, A1, A2: [0, 0, 0, 5, 4]
+3. t^19 L9 in Q[t, Q2]<th_t, th_Q2>: d = (4, []) ; verified through symbols: True
+   sizes (terms) B0, B1, B2, A1, A2: [116, 129, 125, 1584, 2913] ; orders of A1, A2: [5, 6]

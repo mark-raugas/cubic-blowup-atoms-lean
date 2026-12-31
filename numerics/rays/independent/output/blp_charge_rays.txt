@@ -1,0 +1,104 @@
+Independent analytic check of rays:cor:blp(2).
+mp.dps = 170
+
+Euler form: chi(O,O) = 1  chi(O, p1) = 6  chi(O, p2) = 21  chi(b,b) = 1  chi(a,b) = 3  chi(F0,F0) = 1
+atom lattice of D^A, basis v1, v2 (line-bundle combinations):
+    {(-2, -2): 5, (-2, -1): -4, (-2, 0): 3, (-2, 1): -4, (-2, 2): 1, (-1, -2): -5, (0, -2): 1}
+    {(-2, -2): 29, (-2, -1): -24, (-2, 0): 18, (-2, 1): -24, (-2, 2): 6, (-1, -2): -24, (1, -2): 1}
+  Gram matrix of chi on it: [[Fraction(-6, 1), Fraction(-27, 1)], [Fraction(-27, 1), Fraction(-126, 1)]]   chi(b, v_i) = [Fraction(3, 1), Fraction(18, 1)]
+
+================ s = 1/50:  u_+ = 2.599100, r_S = 2.980979, beta = 53.2400 deg
+series built in 12.2 s
+
+(0) theta0 = 3.3800 deg in Theta_s.  Gamma line: e^{u_+/z} z^{-2} Z(O); atom: z^{-1} Z(pi^* v_i).
+    c0 = constant term of R = c0 + c1 z through the two largest t on each ray; raw spread = max over rays of |R/R(central ray) - 1| at each t; rays theta0 + [-1.35, -0.7, 0.0, 0.7, 1.35] rad
+    O (Gamma line, u_+):   c0 central = (2000.805604 - 0.4207055394j)   c0 spread 0.00386; raw spread at t=[8, 14, 20]: 0.1 -> 0.058 -> 0.041
+    pi^*v1 (atom, 0):       c0 central = (21321.84238 + 36930.44379j)   c0 spread 8.47e-6; raw spread: 0.0097 -> 0.0055 -> 0.0038
+    pi^*v2 (atom, 0):       c0 central = (63965.57334 + 184652.24j)   c0 spread 8.96e-6; raw spread: 0.0096 -> 0.0055 -> 0.0038
+    window decomposition D^A at theta0 (calibration: these lines are Prop. prop:blp-natural):
+      b     carries e2  c0 central = (705.3658971 - 405.4711479j) raw spread: 0.11 -> 0.064 -> 0.044
+      p_k   carries x1  c0 central = (-1001.075668 + 1740.516516j) raw spread: 0.12 -> 0.065 -> 0.044
+      F0    carries e0  c0 central = (0.25083188 + 811.1495446j)  raw spread: 0.59 -> 0.063 -> 0.044
+      O     carries x0  c0 central = (2000.805604 - 0.4207055394j) raw spread: 0.1 -> 0.058 -> 0.041
+      p_k   carries x2  c0 central = (-999.9954236 - 1740.159359j) raw spread: 0.12 -> 0.065 -> 0.044
+      c     carries e1  c0 central = (-705.597765 - 405.7570307j) raw spread: 0.12 -> 0.064 -> 0.044
+
+(1) theta = 116.6200 deg = 2pi/3 - theta', theta' in the interval of D^A;  min |sin(theta - Stokes)| = 0.0590
+  claimed: reversed starred row of D^A with the atom L_b pi^*A_X; eigenvalues ['e0', 'x2', 'x1', '0', 'e1', 'x0', 'e2']; slopes increasing: True
+  numerically semiorthogonal: True;  chi(E,E) = 1: True
+   (c)^*     carries e0   c0 central = (1.402986163 - 813.9441047j) c0 spread 0.0043    raw spread: 0.12 -> 0.066 -> 0.046
+   (p_k)^*   carries x2   c0 central = (-1007.0245 - 1736.10112j)   c0 spread 0.0049    raw spread: 0.12 -> 0.067 -> 0.046
+   (O)^*     carries x1   c0 central = (-1000.767144 + 1732.538129j) c0 spread 0.0039    raw spread: 0.1 -> 0.06 -> 0.043
+   (F0)^*    carries e1   c0 central = (702.3506959 + 405.7919991j) c0 spread 0.12      raw spread: 1.7 -> 0.065 -> 0.045
+   (p_k)^*   carries x0   c0 central = (2007.869353 + 3.301298548j) c0 spread 0.0048    raw spread: 0.12 -> 0.067 -> 0.046
+   (b)^*     carries e2   c0 central = (-703.8312631 + 408.1292119j) c0 spread 0.0043    raw spread: 0.12 -> 0.066 -> 0.046
+   atom L_b pi^*v1   c0 central = (21321.801 + 36930.48487j)   raw spread: 0.01 -> 0.0057 -> 0.004;  |c0/varpi(theta0) - 1| = 1.37e-6
+   atom L_b pi^*v2   c0 central = (63965.38131 + 184652.3891j) raw spread: 0.01 -> 0.0057 -> 0.004;  |c0/varpi(theta0) - 1| = 1.24e-6
+  controls (should fail):
+   pi^*v1 (unmutated atom)    raw spread: 2.7e+5 -> 7.1e+10 -> 2.3e+16
+   pi^*v2 (unmutated atom)    raw spread: 3.6e+5 -> 9.2e+10 -> 3.0e+16
+   Lam with xi_2 (pre-pi/3)   raw spread: 2.9e+14 -> 1.1e+25 -> 4.6e+35
+
+(1) theta = 78.3800 deg = 2pi/3 - theta', theta' in the interval of D^C';  min |sin(theta - Stokes)| = 0.2014
+  claimed: reversed starred row of D^C' with the atom L_b pi^*A_X; eigenvalues ['e0', 'x1', 'x2', '0', 'e2', 'e1', 'x0']; slopes increasing: True
+  numerically semiorthogonal: True;  chi(E,E) = 1: True
+   (c)^*     carries e0   c0 central = (-0.4815851167 - 814.8171372j) c0 spread 0.0046    raw spread: 0.13 -> 0.068 -> 0.047
+   (O)^*     carries x1   c0 central = (-1005.233541 + 1733.413491j) c0 spread 0.0042    raw spread: 0.11 -> 0.063 -> 0.044
+   (Lam)^*   carries x2   c0 central = (-1003.168823 - 1731.03068j) c0 spread 0.0048    raw spread: 0.13 -> 0.065 -> 0.045
+   (b)^*     carries e2   c0 central = (-702.6487467 + 406.6839608j) c0 spread 0.004     raw spread: 0.11 -> 0.063 -> 0.044
+   (G)^*     carries e1   c0 central = (703.1888095 + 408.1883682j) c0 spread 0.0047    raw spread: 0.12 -> 0.067 -> 0.046
+   (m)^*     carries x0   c0 central = (2008.211662 - 2.183979885j) c0 spread 0.0046    raw spread: 0.12 -> 0.066 -> 0.045
+   atom L_b pi^*v1   c0 central = (21321.81957 + 36930.69097j) raw spread: 0.01 -> 0.0057 -> 0.004;  |c0/varpi(theta0) - 1| = 5.82e-6
+   atom L_b pi^*v2   c0 central = (63965.25189 + 184653.3526j) raw spread: 0.0099 -> 0.0057 -> 0.004;  |c0/varpi(theta0) - 1| = 5.93e-6
+  controls (should fail):
+   pi^*v1 (unmutated atom)    raw spread: 0.26 -> 2.1 -> 21.0
+   pi^*v2 (unmutated atom)    raw spread: 0.34 -> 2.8 -> 28.0
+   Lam with xi_2 (pre-pi/3)   raw spread: 4.6e+3 -> 2.0e+5 -> 3.5e+7
+
+================ s = 1/20:  u_+ = 3.905400, r_S = 2.955481, beta = 73.4854 deg
+series built in 18.9 s
+
+(0) theta0 = 6.7427 deg in Theta_s.  Gamma line: e^{u_+/z} z^{-2} Z(O); atom: z^{-1} Z(pi^* v_i).
+    c0 = constant term of R = c0 + c1 z through the two largest t on each ray; raw spread = max over rays of |R/R(central ray) - 1| at each t; rays theta0 + [-1.35, -0.7, 0.0, 0.7, 1.35] rad
+    O (Gamma line, u_+):   c0 central = (852.273323 - 0.1780552576j)   c0 spread 0.00189; raw spread at t=[8, 14, 20]: 0.07 -> 0.04 -> 0.028
+    pi^*v1 (atom, 0):       c0 central = (14649.73865 + 25374.08787j)   c0 spread 3.59e-7; raw spread: 0.0071 -> 0.004 -> 0.0028
+    pi^*v2 (atom, 0):       c0 central = (43949.21937 + 126870.4414j)   c0 spread 3.57e-7; raw spread: 0.007 -> 0.004 -> 0.0028
+    window decomposition D^B at theta0 (calibration: these lines are Prop. prop:blp-natural):
+      m     carries x1  c0 central = (-426.3514258 + 739.6605846j) raw spread: 0.079 -> 0.043 -> 0.03
+      b     carries e2  c0 central = (612.8361731 - 352.5381747j) raw spread: 0.1 -> 0.057 -> 0.039
+      F0    carries e0  c0 central = (0.3481326679 + 705.4299841j) raw spread: 0.16 -> 0.056 -> 0.039
+      O     carries x0  c0 central = (852.273323 - 0.1780552576j) raw spread: 0.07 -> 0.04 -> 0.028
+      c     carries e1  c0 central = (-613.1583429 - 352.9426467j) raw spread: 0.1 -> 0.057 -> 0.04
+      n     carries x2  c0 central = (-425.9442824 - 739.4939048j) raw spread: 0.078 -> 0.043 -> 0.03
+
+(1) theta = 113.2573 deg = 2pi/3 - theta', theta' in the interval of D^B;  min |sin(theta - Stokes)| = 0.1174
+  claimed: reversed starred row of D^B with the atom L_b pi^*A_X; eigenvalues ['x2', 'e0', 'x1', '0', 'e1', 'e2', 'x0']; slopes increasing: True
+  numerically semiorthogonal: True;  chi(E,E) = 1: True
+   (n)^*     carries x2   c0 central = (-427.4483663 - 738.6255216j) c0 spread 0.0022    raw spread: 0.08 -> 0.044 -> 0.031
+   (c)^*     carries e0   c0 central = (0.9218733666 - 707.4820249j) c0 spread 0.0035    raw spread: 0.11 -> 0.059 -> 0.041
+   (O)^*     carries x1   c0 central = (-426.2908619 + 738.001321j) c0 spread 0.0019    raw spread: 0.072 -> 0.042 -> 0.029
+   (F0)^*    carries e1   c0 central = (610.7462205 + 353.0164838j) c0 spread 0.0075    raw spread: 0.41 -> 0.058 -> 0.041
+   (b)^*     carries e2   c0 central = (-611.7251016 + 354.4626069j) c0 spread 0.0034    raw spread: 0.1 -> 0.059 -> 0.041
+   (m)^*     carries x0   c0 central = (853.7405694 + 0.5991266142j) c0 spread 0.0022    raw spread: 0.081 -> 0.044 -> 0.031
+   atom L_b pi^*v1   c0 central = (14649.73514 + 25374.08975j) raw spread: 0.0073 -> 0.0042 -> 0.0029;  |c0/varpi(theta0) - 1| = 1.36e-7
+   atom L_b pi^*v2   c0 central = (43949.20167 + 126870.4469j) raw spread: 0.0073 -> 0.0042 -> 0.0029;  |c0/varpi(theta0) - 1| = 1.38e-7
+  controls (should fail):
+   pi^*v1 (unmutated atom)    raw spread: 1.1e+5 -> 1.2e+10 -> 1.7e+15
+   pi^*v2 (unmutated atom)    raw spread: 1.5e+5 -> 1.6e+10 -> 2.2e+15
+   Lam with xi_2 (pre-pi/3)   raw spread: 1.1e+17 -> 2.1e+29 -> 4.2e+41
+
+(1) theta = 81.7427 deg = 2pi/3 - theta', theta' in the interval of D^C';  min |sin(theta - Stokes)| = 0.1436
+  claimed: reversed starred row of D^C' with the atom L_b pi^*A_X; eigenvalues ['e0', 'x1', 'x2', '0', 'e2', 'e1', 'x0']; slopes increasing: True
+  numerically semiorthogonal: True;  chi(E,E) = 1: True
+   (c)^*     carries e0   c0 central = (-0.2009840576 - 707.9991603j) c0 spread 0.0037    raw spread: 0.11 -> 0.06 -> 0.042
+   (O)^*     carries x1   c0 central = (-427.0837008 + 738.1719654j) c0 spread 0.002     raw spread: 0.075 -> 0.043 -> 0.03
+   (Lam)^*   carries x2   c0 central = (-426.7904271 - 737.8333483j) c0 spread 0.0022    raw spread: 0.079 -> 0.044 -> 0.03
+   (b)^*     carries e2   c0 central = (-611.0165512 + 353.6011726j) c0 spread 0.0032    raw spread: 0.099 -> 0.057 -> 0.04
+   (G)^*     carries e1   c0 central = (611.2486507 + 354.4454627j) c0 spread 0.0038    raw spread: 0.11 -> 0.06 -> 0.041
+   (m)^*     carries x0   c0 central = (853.853008 - 0.3249318709j) c0 spread 0.0021    raw spread: 0.08 -> 0.044 -> 0.03
+   atom L_b pi^*v1   c0 central = (14649.73642 + 25374.09844j) raw spread: 0.0073 -> 0.0042 -> 0.0029;  |c0/varpi(theta0) - 1| = 3.69e-7
+   atom L_b pi^*v2   c0 central = (43949.2003 + 126870.4869j)  raw spread: 0.0073 -> 0.0042 -> 0.0029;  |c0/varpi(theta0) - 1| = 3.67e-7
+  controls (should fail):
+   pi^*v1 (unmutated atom)    raw spread: 1.2 -> 28.0 -> 7.6e+2
+   pi^*v2 (unmutated atom)    raw spread: 1.6 -> 36.0 -> 9.9e+2
+   Lam with xi_2 (pre-pi/3)   raw spread: 1.1e+5 -> 1.8e+9 -> 9.1e+12

@@ -1,0 +1,19 @@
+CubicBlowupAtoms: Lean 4 formalization for "Atoms of cubic threefolds and fourfolds under blow-up"
+Copyright 2026 Mark Raugas
+
+The Lean code, scripts and documentation are licensed under the Apache License, Version 2.0
+(see LICENSE). The code in numerics/ is licensed under the BSD 3-Clause License (see
+numerics/LICENSE). The paper and its supplement in papers/ are distributed on arXiv under the
+arXiv licence.
+
+This product depends on the following software, which it does not include. The build tool
+downloads the Lean dependencies at the revisions named in lean-toolchain and lake-manifest.json;
+the Python dependencies of numerics/ are listed in its README and script headers.
+
+Apache License, Version 2.0:
+  Lean 4, Mathlib, Tau Ceti, K3Atoms (k3-atoms-lean, release 4.1.0), batteries, aesop, Qq,
+  ProofWidgets4, import-graph, LeanSearchClient, plausible
+MIT License:
+  Cli, python-flint
+BSD 3-Clause License:
+  NumPy, SymPy, mpmath

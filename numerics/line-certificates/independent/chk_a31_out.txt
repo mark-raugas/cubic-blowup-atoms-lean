@@ -1,0 +1,4 @@
+numpy: sign changes of f at arc midpoints: [175101]  a ~ [0.87551]
+  arc 175041: f(X) in [0.00024128094936996382, 0.00029027074422564956]
+  arc 175161: f(X) in [-0.0002866076514489262, -0.00023761785659324046]
+Krawczyk boxes (radius 2e-5) verified on arcs [175041, 175161]; max f' upper bound = -0.879170

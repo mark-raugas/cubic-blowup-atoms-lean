@@ -1,0 +1,14 @@
+sigma = 3/10; spectrum: X0=7.04307+0.00000i, Xp=-4.02076+4.44312i, Xm=-4.02076-4.44312i, P0=-0.00987+0.00000i, Pp=-0.99584+2.51383i, Pm=-0.99584-2.51383i, Z=0.00000+0.00000i
+theta =  15.0, t in [8, 40]: varpi(lambda_i) = 0.00026945+10223.78274395i, -9561.81762594-5112.76190543i, -1561.68857886+1.74308706i
+theta =  15.0, t in [12, 40]: varpi(lambda_i) = 0.00016981+10223.78279551i, -9561.24296265-5112.55543624i, -1562.83880287+1.32892648i
+theta =  30.0, t in [8, 40]: varpi(lambda_i) = 0.00042698+10223.78262242i, -9561.37092730-5113.64379487i, -1562.58553607+3.50812734i
+theta =  30.0, t in [12, 40]: varpi(lambda_i) = 0.00032415+10223.78297745i, -9560.79591859-5113.20078845i, -1563.73450818+2.61913216i
+spread of the estimates (rays and windows): 2.23e+00 ; |varpi| ~ 1.084e+04
+Mukai Gram of (Re Omega, Im Omega): [[5.226271e+07 2.048093e+03]
+ [2.048093e+03 5.226287e+07]] ; eigenvalues [52260736.36716131 52264835.65728223]
+orientation det against BLMS: 2.821727e+07 (positive: same component P^+)
+Im(conj varpi(lambda1) varpi(lambda2)) = 9.774750e+07
+negative line: (n, n) = -2.185119e+16
+the two real (-2)-vectors on it: +- [-0.076735 -0.152951  0.935154] ; distance to Z^3: 1.530e-01 (nonzero: no (-2)-class is orthogonal to Omega)
+j_*O_E(E), theta =  15.0: fitted u = -0.0069511783+0.0048038286i, |u - P0| = 5.62e-03; growth rates X0 -6.803, Xp 2.734, Xm 5.034, P0 0.010, Pp 0.311, Pm 1.613, Z -0.000; fastest P-line Pm, gap 1.603: relative component < ~exp(-33)
+j_*O_E(E), theta =  30.0: fitted u = -0.0078600347+0.0047132087i, |u - P0| = 5.12e-03; growth rates X0 -6.099, Xp 1.261, Xm 5.704, P0 0.009, Pp -0.394, Pm 2.119, Z -0.000; fastest P-line Pm, gap 2.111: relative component < ~exp(-44)

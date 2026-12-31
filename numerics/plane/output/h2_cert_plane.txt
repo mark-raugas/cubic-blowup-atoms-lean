@@ -1,0 +1,34 @@
+(A) sigma = r0 = 1e-4: six disjoint Smith discs; names {'X0': '0.424019+0.000000i', 'X+': '-0.212309+0.356192i', 'X-': '-0.212309-0.356192i', 'P0': '-0.867028+0.000000i', 'P+': '-1.066186+0.126176i', 'P-': '-1.066186-0.126176i'}
+    arg(X0 - P0): 0 (real, positive)
+    arg(X+ - P0) in [28.5479, 28.5479] deg
+    arg(X- - P0) in [-28.5479, -28.5479] deg
+    arg(P+ - P0) in [147.6437, 147.6437] deg
+    arg(P- - P0) in [-147.6437, -147.6437] deg
+    arg(0 - P0): 0 (real, positive)
+    arg(X0 - P+) in [-4.8397, -4.8397] deg
+    arg(X+ - P+) in [15.0764, 15.0764] deg
+    arg(X- - P+) in [-29.4628, -29.4628] deg
+    arg(P0 - P+) in [-32.3563, -32.3563] deg
+    arg(P- - P+) in [-90.0000, -90.0000] deg
+    arg(0 - P+) in [-6.7492, -6.7492] deg
+    arg(X0 - P-) in [4.8397, 4.8397] deg
+    arg(X+ - P-) in [29.4628, 29.4628] deg
+    arg(X- - P-) in [-15.0764, -15.0764] deg
+    arg(P0 - P-) in [32.3563, 32.3563] deg
+    arg(P+ - P-) in [90.0000, 90.0000] deg
+    arg(0 - P-) in [6.7492, 6.7492] deg
+(A1) row of P0: no direction in (0, psi_c] except arg(X+ - P0); arg(X0 - P0) = arg(0 - P0) = 0   [certified]
+(A2) row of P+: none in (0, 4pi/3] except arg(X+ - P+); row of P-: none in [psi_c, psi_c + 2pi/3];
+     no direction from the P-group to {0, X0, X+, X-} in [psi_c, pi]   [certified]
+(A3) at psi_c: c(P-) < c(P+) < c(P0)   [certified]
+(B) Galois loop |sigma| = r0, psi(phi) = psi_c + phi/3: track P0 ends at P+; 199866 intervals; least distance of psi(phi) from the row: 37.192 deg
+(B) Galois loop |sigma| = r0, psi(phi) = psi_c + phi/3: track P+ ends at P-; 147576 intervals; least distance of psi(phi) from the row: 90.000 deg
+(C) tracks of X+ and P0 certified along (I)-(III): 41084 + 625597 + 4096000 intervals
+(C1) least distance from psi_c of the non-mutual directions of the rows of X+, P0: 35.499 deg (piece 2, P0 vs P+)
+(C2) on (I)-(II): Im((P - X) e^{-i psi_c}) certified > 0 on 666681 of 666681 intervals; arg(X - P) stays >= 32.515 deg from psi_c
+(C3) end map of (III) is the identity; sign runs of Im((P - X) e^{-i psi_c}) on (III): [(1, 0, 1200873), (0, 1200874, 1220809), (-1, 1220810, 3299020), (0, 3299021, 3318155), (1, 3318156, 4095999)]
+     J1: Re((P - X) e^{-i psi_c}) certified < 0 on 19936 of 19936 intervals; there arg(P - X) ~ -72.00 deg
+     J2: Re((P - X) e^{-i psi_c}) certified > 0 on 19135 of 19135 intervals; there arg(P - X) ~ 107.99 deg
+     min certified |P - X| on (III): 0.0360
+(C4) exactly one point of Sigma in the disc, the zero [-0.0006558424735657431170410133015 +/- 4.83e-32] + [0.0005425432841544049620328103897 +/- 1.38e-33]j of C, simple; numerically P6 has a double root there (closest pair 1.1e-07, next 0.447)
+time 618.3 s

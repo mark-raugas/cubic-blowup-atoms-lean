@@ -1,0 +1,110 @@
+== classical ring H(B) = Q[x,E]/(x^{n+1-k}, (x+E)^{k+1}E) ==
+(n,k)=(4,0): dim H(B)=10, dim H_amb(V~)=8, c1=3*x
+  ok   (4,0) dim H(B) = (n-k+1)(k+2)
+  ok   (4,0) dim H(B) paper
+  ok   (4,0) dim H_amb paper
+  ok   point int_B x^4 E = 1
+  ok   point int_V x^4 = 2
+  ok   (4,0) c1.e = n-1-k, c1.l' = k
+  ok   (4,0) c1(B) = (n+2)H-(n-k)E and c1(B)-L = c1(V~)
+(n,k)=(4,1): dim H(B)=12, dim H_amb(V~)=9, c1=E + 3*x
+  ok   (4,1) dim H(B) = (n-k+1)(k+2)
+  ok   (4,1) dim H(B) paper
+  ok   (4,1) dim H_amb paper
+  ok   line int_B x^3 E^2 = 1
+  ok   line int_V H^4 = 3
+  ok   line int_V c1^4 = 163
+  ok   line int_V E^4 = 1
+  ok   (4,1) c1.e = n-1-k, c1.l' = k
+  ok   (4,1) c1(B) = (n+2)H-(n-k)E and c1(B)-L = c1(V~)
+(n,k)=(4,2): dim H(B)=12, dim H_amb(V~)=9, c1=2*E + 3*x
+  ok   (4,2) dim H(B) = (n-k+1)(k+2)
+  ok   (4,2) dim H(B) paper
+  ok   (4,2) dim H_amb paper
+  ok   plane int_B H^3f^2=H^4f=H^5=1
+  ok   plane int_V c1^4=192, H^4=3, H^2f^2=2, f^4=0, E^4=3
+  ok   plane c1 = L
+  ok   (4,2) c1.e = n-1-k, c1.l' = k
+  ok   (4,2) c1(B) = (n+2)H-(n-k)E and c1(B)-L = c1(V~)
+(n,k)=(3,0): dim H(B)=8, dim H_amb(V~)=6, c1=2*x
+  ok   (3,0) dim H(B) = (n-k+1)(k+2)
+  ok   (3,0) dim H(B) paper
+  ok   (3,0) dim H_amb paper
+  ok   threefold int_B x^3 E = 1
+  ok   threefold int_V x^3 = 2
+  ok   (3,0) c1.e = n-1-k, c1.l' = k
+  ok   (3,0) c1(B) = (n+2)H-(n-k)E and c1(B)-L = c1(V~)
+(n,k)=(3,1): dim H(B)=9, dim H_amb(V~)=6, c1=E + 2*x
+  ok   (3,1) dim H(B) = (n-k+1)(k+2)
+   (3,1) new: int_V c1^3 = 18  int_V H^3 = 3  int_V E^3 = 0
+  ok   (3,1) c1.e = n-1-k, c1.l' = k
+  ok   (3,1) c1(B) = (n+2)H-(n-k)E and c1(B)-L = c1(V~)
+
+== Batyrev ring R = Q(s)[x,E]/(x^{n+1-k} - qEL, (x+E)^{k+1}E - sL^2), q = 1 ==
+(4,0): dim R=10, dim L.R=8
+   charpoly of c1 (shifted by 2s if k=1) on L.R: lam**2*(16*lam**6*s**2 - 8*lam**6*s + lam**6 - 972*lam**3*s + 27*lam**3 - 19683*s)/(4*s - 1)**2
+  ok   (4,0) dim R = dim H(B)
+  ok   (4,0) dim R paper
+  ok   (4,0) dim L.R paper
+  ok   (4,0) charpoly = paper
+   s=1/7: rank C = 7, C^2 = 6, C^3 = 6  (dim 8)
+   s=1/50: rank C = 7, C^2 = 6, C^3 = 6  (dim 8)
+(4,1): dim R=12, dim L.R=9
+   charpoly of c1 (shifted by 2s if k=1) on L.R: lam**2*(lam**7 - 16*lam**6*s + 96*lam**5*s**2 + 8*lam**5 - 256*lam**4*s**3 - 933*lam**4*s + 256*lam**3*s**4 - 4696*lam**3*s**2 + 16*lam**3 + 432*lam**2*s**3 - 6264*lam**2*s - 972*lam*s**2 + 729*s**3 - 11664*s)
+  ok   (4,1) dim R = dim H(B)
+  ok   (4,1) dim R paper
+  ok   (4,1) dim L.R paper
+  ok   (4,1) charpoly = paper
+   s=1/7: rank C = 8, C^2 = 7, C^3 = 7  (dim 9)
+   s=1/50: rank C = 8, C^2 = 7, C^3 = 7  (dim 9)
+(4,2): dim R=12, dim L.R=9
+   charpoly of c1 (shifted by 2s if k=1) on L.R: -lam**3*(-lam**6 - 3*lam**5 + 48*lam**4*s - 3*lam**4 + 960*lam**3*s - lam**3 - 768*lam**2*s**2 + 2424*lam**2*s + 13056*lam*s**2 + 2268*lam*s + 4096*s**3 - 3456*s**2 + 729*s)
+  ok   (4,2) dim R = dim H(B)
+  ok   (4,2) dim R paper
+  ok   (4,2) dim L.R paper
+  ok   (4,2) charpoly = paper
+   s=1/7: rank C = 7, C^2 = 6, C^3 = 6  (dim 9)
+   s=1/50: rank C = 7, C^2 = 6, C^3 = 6  (dim 9)
+(3,0): dim R=8, dim L.R=6
+   charpoly of c1 (shifted by 2s if k=1) on L.R: lam**2*(16*lam**4*s**2 - 8*lam**4*s + lam**4 - 144*lam**2*s + 4*lam**2 - 432*s)/(4*s - 1)**2
+  ok   (3,0) dim R = dim H(B)
+  ok   (3,0) dim R paper
+  ok   (3,0) dim L.R paper
+  ok   (3,0) charpoly = paper
+   s=1/7: rank C = 5, C^2 = 4, C^3 = 4  (dim 6)
+   s=1/50: rank C = 5, C^2 = 4, C^3 = 4  (dim 6)
+(3,1): dim R=9, dim L.R=6
+   charpoly of c1 (shifted by 2s if k=1) on L.R: -lam**2*(-lam**4 + 12*lam**3*s - 2*lam**3 - 48*lam**2*s**2 + 142*lam**2*s - lam**2 + 64*lam*s**3 + 328*lam*s**2 + 234*lam*s + 27*s**2 + 108*s)
+  ok   (3,1) dim R = dim H(B)
+   s=1/7: rank C = 5, C^2 = 4, C^3 = 4  (dim 6)
+   s=1/50: rank C = 5, C^2 = 4, C^3 = 4  (dim 6)
+
+== spectral curve (points of Spec R with x != 0, E = w x) ==
+   n=3, k=0: Res_w = 16*U**2*s**2 - 8*U**2*s + U**2 - 144*U*s + 4*U - 432*s
+  ok   threefold: Res_w(quad, V - 4w(3+2w)) = Q_s(V)
+   n=4, k=0: Res_w = 16*U**2*s**2 - 8*U**2*s + U**2 - 972*U*s + 27*U - 19683*s
+  ok   point: Res_w(quad, U - 27w(3+2w)) = P_s(U)
+  ok   Q_s(4U/27)(27/4)^2 = P_s(U)  [(n-1)^{n-1} rescaling]
+   (4,1): Res_x = (2*w + 3)*(8*s**2*w**3 + 36*s**2*w**2 + 54*s**2*w + 27*s**2 - w**7 - 4*w**6 - 6*w**5 - 4*w**4 - w**3)
+      lam-eliminant: lam**3*(lam**7 - 16*lam**6*s + 96*lam**5*s**2 + 8*lam**5 - 256*lam**4*s**3 - 933*lam**4*s + 256*lam**3*s**4 - 4696*lam**3*s**2 + 16*lam**3 + 432*lam**2*s**3 - 6264*lam**2*s - 972*lam*s**2 + 729*s**3 - 11664*s)
+  ok   (4,1) spectral curve eliminant divisible by paper P
+   (4,2): Res_x = -(2*w + 3)**2*(s - w**6 - 3*w**5 - 3*w**4 - w**3)
+      lam-eliminant: -lam**4*(-lam**6 - 3*lam**5 + 48*lam**4*s - 3*lam**4 + 960*lam**3*s - lam**3 - 768*lam**2*s**2 + 2424*lam**2*s + 13056*lam*s**2 + 2268*lam*s + 4096*s**3 - 3456*s**2 + 729*s)
+  ok   (4,2) spectral curve eliminant divisible by paper P
+   (3,1): Res_x = -(2*w + 3)*(2*s*w + 3*s - w**4 - 2*w**3 - w**2)
+      lam-eliminant: lam**2*(-lam**4 + 12*lam**3*s - 2*lam**3 - 48*lam**2*s**2 + 142*lam**2*s - lam**2 + 64*lam*s**3 + 328*lam*s**2 + 234*lam*s + 27*s**2 + 108*s)
+
+== GKZ operators: symbols at theta_1 -> -x, theta_2 -> -H ==
+  ok   (4,0) symbol P1 = (-1)^a (x^N1 - qEL)
+  ok   (4,0) symbol P2 = (-1)^k (H^(k+1)E - sL^2)
+  ok   (4,1) symbol P1 = (-1)^a (x^N1 - qEL)
+  ok   (4,1) symbol P2 = (-1)^k (H^(k+1)E - sL^2)
+  ok   (4,2) symbol P1 = (-1)^a (x^N1 - qEL)
+  ok   (4,2) symbol P2 = (-1)^k (H^(k+1)E - sL^2)
+  ok   (3,0) symbol P1 = (-1)^a (x^N1 - qEL)
+  ok   (3,0) symbol P2 = (-1)^k (H^(k+1)E - sL^2)
+  ok   (3,1) symbol P1 = (-1)^a (x^N1 - qEL)
+  ok   (3,1) symbol P2 = (-1)^k (H^(k+1)E - sL^2)
+
+== failures: []
+exit 0

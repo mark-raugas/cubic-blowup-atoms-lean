@@ -1,0 +1,7 @@
+at sigma_c - rho: P0 = [-5.3e-7 +/- 3.37e-9] + [+/- 1.17e-9]j ; theta_1 = arg(X0 - P-) = [17.913 +/- 6.00e-4] deg; psi < theta_1: True
+1. 20000 arcs of |sigma - 27/64| = 1/1000: roots simple, nonzero, linked; net change of arg P0 = [4.00000000000000000000000000000000 +/- 6.05e-33] pi
+   slope flips of the pair (0, P0) (sign changes of Im(P0 e^{-i psi}) at the arc endpoints; 0 undecided points): [(223, 'arg P0 = psi + pi'), (5220, 'arg P0 = psi'), (10223, 'arg P0 = psi + pi'), (15225, 'arg P0 = psi')]
+   every direction (mod pi) of a pair other than {0, P0} stays at least 7.949 deg from psi = 8 deg
+2. first event = mutation of the E3-line: final line of E3 = [-1, 0, 0, 0], order EA; images of l1, l2, l3 = [[1, 0, 0], [0, 1, 1], [0, 0, -1]]
+2. first event = mutation of A_X: final line of E3 = [-1, 0, 0, 0], order EA; images of l1, l2, l3 = [[1, 0, 0], [0, 1, 1], [0, 0, -1]]
+   s_lambda3 (v -> v - chi(v, l3) l3): images [[1, 0, 0], [0, 1, 1], [0, 0, -1]]

@@ -1,0 +1,28 @@
+Numerical survey (floating point).  alpha = 1/8, Y = 29/32, eps3 = 0.09338, eps7 = 0.04098.
+
+(1) windows of (K) on the grid 0.3 <= t <= 6, step 0.002: theta | eps_* | [t_first, t_last] (n_-1, n_0, n_1) sum
+ 3 | eps3 | [4.692, 4.712] (6, 0, -5) sum 1; [5.478, 5.518] (7, 0, -6) sum 1
+ 3 | eps7 | [4.692, 4.712] (6, 0, -5) sum 1; [5.516, 5.518] (7, 0, -6) sum 1
+ 6 | eps3 | [3.086, 3.112] (4, 0, -3) sum 1
+ 6 | eps7 | none
+ 9 | eps3 | [2.310, 2.312] (3, 0, -2) sum 1
+ 9 | eps7 | none
+12 | eps3 | [5.220, 5.222] (7, -1, -5) sum 1
+12 | eps7 | none
+15 | eps3 | none
+15 | eps7 | none
+18 | eps3 | [5.778, 5.794] (8, -2, -5) sum 1
+18 | eps7 | none
+21 | eps3 | none
+21 | eps7 | none
+24 | eps3 | none
+24 | eps7 | none
+27 | eps3 | none
+27 | eps7 | none
+
+(2) glued set G(t) from the first window on (phases of a cubic with K_num = A_2 + A_2^perp): theta | t_* | (K) at t_* | min over the grid of the length of G mod 1, and where | last grid time, G, the five gaps (a0, a1, b, 01, -10) there | grid points
+ 3 | 4.7020 | True | 0.0150 at t = 4.702 | t = 9.898: 1.000, gaps 1.000, 13.923, 13.241, 13.516, 16.055 | 1300
+ 6 | 3.1040 | True | 0.1310 at t = 3.104 | t = 4.904: 1.000, gaps 1.000, 5.530, 4.970, 5.123, 7.783 | 451
+ 9 | 2.3113 | True | 0.1505 at t = 2.311 | t = 3.243: 1.000, gaps 1.000, 3.459, 2.781, 3.052, 5.595 | 234
+12 | 5.2205 | True | 0.1740 at t = 5.221 | t = 5.769: 1.000, gaps 1.000, 2.504, 1.827, 2.097, 4.640 | 138
+18 | 5.7860 | True | 0.1485 at t = 5.786 | t = 6.106: 1.000, gaps 1.002, 1.932, 1.093, 1.524, 3.908 | 81

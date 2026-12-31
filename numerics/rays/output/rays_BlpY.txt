@@ -1,0 +1,86 @@
+
+=== Bl_p Y, parameter 1/100, theta0 = 0.535293
+    spectrum: x0=1.08783+0.00000i, x1=-1.08783+0.00000i, e0=0.00000-1.99026i, e1=0.00000+1.99026i, 0=0.00000+0.00000i
+    beta = 1.070587
+  ( 0.53529,  1.07059)  e1 x1 0 x0 e0   semiorth True  slopes True  atom interior True
+        b | p-1 | A | O | c
+        classes: jO_E(-1) | O(-1H+0E) | [atom] | O(0H+0E) | jO_E(0)
+    tie at 1.070587: chains [['e0', 'x0'], ['x1', 'e1']]
+  ( 1.07059,  1.57080)  x1 e1 0 e0 x0   semiorth True  slopes True  atom interior True
+        L[b](p-1) | b | A | L[O](c) | O
+        classes: m | jO_E(-1) | [atom] | O(-E) | O(0H+0E)
+    tie at 1.570796: chains [['e0', '0', 'e1']]
+  ( 1.57080,  2.07101)  x1 e0 0 e1 x0   semiorth True  slopes True  atom interior True
+        L[b](p-1) | L[b,A](L[O](c)) | L[b](A) | b | O
+        classes: m | O(-1H+2E) | [atom] | jO_E(-1) | O(0H+0E)
+    tie at 2.071006: chains [['x0', 'e1'], ['e0', 'x1']]
+  ( 2.07101,  3.14159)  e0 x1 0 x0 e1   semiorth True  slopes True  atom interior True
+        L[L[b](p-1)](L[b,A](L[O](c))) | L[b](p-1) | L[b](A) | L[b](O) | b
+        classes: jO_E(-2) | m | [atom] | O(0H+1E) | jO_E(-1)
+    tie at 3.141593: chains [['x0', '0', 'x1']]
+  ( 3.14159,  4.21218)  e0 x0 0 x1 e1   semiorth True  slopes True  atom interior True
+        L[L[b](p-1)](L[b,A](L[O](c))) | L[L[b](p-1),L[b](A)](L[b](O)) | L[L[b](p-1)](L[b](A)) | L[b](p-1) | b
+        classes: jO_E(-2) | O(-2H+1E) | [atom] | m | jO_E(-1)
+    tie at 4.212179: chains [['e1', 'x1'], ['x0', 'e0']]
+  ( 4.21218,  4.71239)  x0 e0 0 e1 x1   semiorth True  slopes True  atom interior True
+        L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O))) | L[L[b](p-1)](L[b,A](L[O](c))) | L[L[b](p-1)](L[b](A)) | L[L[b](p-1)](b) | L[b](p-1)
+        classes: O(-2H+2E) | jO_E(-2) | [atom] | O(-1H+0E) | m
+    tie at 4.712389: chains [['e1', '0', 'e0']]
+  ( 4.71239,  5.21260)  x0 e1 0 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O))) | L[L[L[b](p-1)](L[b,A](L[O](c))),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](b)) | L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1)](L[b](A))) | L[L[b](p-1)](L[b,A](L[O](c))) | L[b](p-1)
+        classes: O(-2H+2E) | O(-2H+3E) | [atom] | jO_E(-2) | m
+    tie at 5.212599: chains [['x1', 'e0'], ['e1', 'x0']]
+  ( 5.21260,  6.28319)  e1 x0 0 x1 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O)))](L[L[L[b](p-1)](L[b,A](L[O](c))),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](b))) | L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O))) | L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1)](L[b](A))) | L[L[L[b](p-1)](L[b,A](L[O](c)))](L[b](p-1)) | L[L[b](p-1)](L[b,A](L[O](c)))
+        classes: jO_E(-3) | O(-2H+2E) | [atom] | O(-1H+2E) | jO_E(-2)
+    tie at 6.283185: chains [['x1', '0', 'x0']]
+  ( 6.28319,  6.81848)  e1 x1 0 x0 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O)))](L[L[L[b](p-1)](L[b,A](L[O](c))),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](b))) | L[L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O))),L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1)](L[b](A)))](L[L[L[b](p-1)](L[b,A](L[O](c)))](L[b](p-1))) | L[L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O)))](L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1)](L[b](A)))) | L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O))) | L[L[b](p-1)](L[b,A](L[O](c)))
+        classes: jO_E(-3) | O(-3H+2E) | [atom] | O(-2H+2E) | jO_E(-2)
+  full turn = twist by the canonical bundle: True
+  turn by 2pi/2 = twist by O(-c_1/2): True
+  atom interior on all 9 intervals: True;  all semiorthogonality and slope checks: True
+
+=== Bl_p Y, parameter 1/20, theta0 = 0.291105
+    spectrum: x0=2.97062+0.00000i, x1=-2.97062+0.00000i, e0=0.00000-1.95565i, e1=0.00000+1.95565i, 0=0.00000+0.00000i
+    beta = 0.582209
+  ( 0.29110,  0.58221)  e1 x1 0 x0 e0   semiorth True  slopes True  atom interior True
+        b | p-1 | A | O | c
+        classes: jO_E(-1) | O(-1H+0E) | [atom] | O(0H+0E) | jO_E(0)
+    tie at 0.582209: chains [['e0', 'x0'], ['x1', 'e1']]
+  ( 0.58221,  1.57080)  x1 e1 0 e0 x0   semiorth True  slopes True  atom interior True
+        L[b](p-1) | b | A | L[O](c) | O
+        classes: m | jO_E(-1) | [atom] | O(-E) | O(0H+0E)
+    tie at 1.570796: chains [['e0', '0', 'e1']]
+  ( 1.57080,  2.55938)  x1 e0 0 e1 x0   semiorth True  slopes True  atom interior True
+        L[b](p-1) | L[b,A](L[O](c)) | L[b](A) | b | O
+        classes: m | O(-1H+2E) | [atom] | jO_E(-1) | O(0H+0E)
+    tie at 2.559383: chains [['x0', 'e1'], ['e0', 'x1']]
+  ( 2.55938,  3.14159)  e0 x1 0 x0 e1   semiorth True  slopes True  atom interior True
+        L[L[b](p-1)](L[b,A](L[O](c))) | L[b](p-1) | L[b](A) | L[b](O) | b
+        classes: jO_E(-2) | m | [atom] | O(0H+1E) | jO_E(-1)
+    tie at 3.141593: chains [['x0', '0', 'x1']]
+  ( 3.14159,  3.72380)  e0 x0 0 x1 e1   semiorth True  slopes True  atom interior True
+        L[L[b](p-1)](L[b,A](L[O](c))) | L[L[b](p-1),L[b](A)](L[b](O)) | L[L[b](p-1)](L[b](A)) | L[b](p-1) | b
+        classes: jO_E(-2) | O(-2H+1E) | [atom] | m | jO_E(-1)
+    tie at 3.723802: chains [['e1', 'x1'], ['x0', 'e0']]
+  ( 3.72380,  4.71239)  x0 e0 0 e1 x1   semiorth True  slopes True  atom interior True
+        L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O))) | L[L[b](p-1)](L[b,A](L[O](c))) | L[L[b](p-1)](L[b](A)) | L[L[b](p-1)](b) | L[b](p-1)
+        classes: O(-2H+2E) | jO_E(-2) | [atom] | O(-1H+0E) | m
+    tie at 4.712389: chains [['e1', '0', 'e0']]
+  ( 4.71239,  5.70098)  x0 e1 0 e0 x1   semiorth True  slopes True  atom interior True
+        L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O))) | L[L[L[b](p-1)](L[b,A](L[O](c))),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](b)) | L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1)](L[b](A))) | L[L[b](p-1)](L[b,A](L[O](c))) | L[b](p-1)
+        classes: O(-2H+2E) | O(-2H+3E) | [atom] | jO_E(-2) | m
+    tie at 5.700976: chains [['x1', 'e0'], ['e1', 'x0']]
+  ( 5.70098,  6.28319)  e1 x0 0 x1 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O)))](L[L[L[b](p-1)](L[b,A](L[O](c))),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](b))) | L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O))) | L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1)](L[b](A))) | L[L[L[b](p-1)](L[b,A](L[O](c)))](L[b](p-1)) | L[L[b](p-1)](L[b,A](L[O](c)))
+        classes: jO_E(-3) | O(-2H+2E) | [atom] | O(-1H+2E) | jO_E(-2)
+    tie at 6.283185: chains [['x1', '0', 'x0']]
+  ( 6.28319,  6.57429)  e1 x1 0 x0 e0   semiorth True  slopes True  atom interior True
+        L[L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O)))](L[L[L[b](p-1)](L[b,A](L[O](c))),L[L[b](p-1)](L[b](A))](L[L[b](p-1)](b))) | L[L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O))),L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1)](L[b](A)))](L[L[L[b](p-1)](L[b,A](L[O](c)))](L[b](p-1))) | L[L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O)))](L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1)](L[b](A)))) | L[L[L[b](p-1)](L[b,A](L[O](c)))](L[L[b](p-1),L[b](A)](L[b](O))) | L[L[b](p-1)](L[b,A](L[O](c)))
+        classes: jO_E(-3) | O(-3H+2E) | [atom] | O(-2H+2E) | jO_E(-2)
+  full turn = twist by the canonical bundle: True
+  turn by 2pi/2 = twist by O(-c_1/2): True
+  atom interior on all 9 intervals: True;  all semiorthogonality and slope checks: True
+
+Bl_p Y: ALL CHECKS PASS

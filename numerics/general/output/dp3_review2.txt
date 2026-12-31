@@ -1,0 +1,17 @@
+(1) disc = -14348907*s**2*(256*s + 1)**3   q(0) = 27*s*(432*s + 1)   q(1) = 729*s*(16*s - 1)
+    roots at s = 1/16, continued from s = 1e-8: [('from S (near 0)', (1+0j)), ('from X (near 1)', (-1.83613+2.2268j)), ('from X (near 1)', (-1.83613-2.2268j)), ('from X (near 1)', (5.67226+0j))]
+(2) A5 root lattice isometrically in (Z^8, id): YES
+(2) D5 root lattice isometrically in (Z^8, id): YES
+(2) E6 root lattice isometrically in (Z^8, id): NO
+(3) atom block: c_0 = s^(-a/3);  (3eta+1)(3eta+2) at eta = -a/3 : (a - 2)*(a - 1)
+(4) exponent of -lambda_j minus that of e^{-i pi (2j+1)/(r-1)}: 0
+    exponential identity, m = 0: lhs + e^{- 3 pi i h} = 0
+    exponential identity, m = 1: lhs + e^{+ 3 pi i h} = 0
+    Gamma ratio: Gamma(1+h)^5/(Gamma(1+2h)Gamma(1+3h)) mod h^3 = -2*pi**2*x**2/3 + 1  (1 - 2 pi^2/3 h^2 expected)
+    (e^{th}, v(O_S(b))) + 3(t-b)^2 + 1 = 0
+    pairing: B(p_a, p_b) + 2A^2((a-b)^2 + 2 kappa) = 0
+    pairing: chi(G_a,G_b) = chi(O_S((b-a)h)) = 3*a**2 - 6*a*b + 3*b**2 + 2 -> kappa = 1/3 from (a-b)^2 + 2 kappa ~ (a-b)^2 + 2/3
+    cubic: copy with x = -27is: kappa = 3
+    cubic: copy with x = +27is: kappa = -3
+    imaginary part: Im (e^{th}, (r,dh,e)) at t = 1/2 + iy = -3*y*(-2*d + r)
+         value at (2,h,2): 6*y**2 - 1/2

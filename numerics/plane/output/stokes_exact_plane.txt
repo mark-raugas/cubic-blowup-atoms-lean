@@ -1,0 +1,75 @@
+1. E(sigma, y), Q(sigma, y): degrees (sigma, y) = (13, 15) (6, 6) ; leading y-coefficients: [1] [1]
+   G(sigma, V) = V^6 times irreducible factors of V-degree [6, 24]
+   disc_y E   = const * prod of irreducible factors of sigma-degree^mult: 1^44 12^2 6^2 9^2 1^4 3^4 9^4 3^8 1^12
+   disc_y Q   = const * prod of irreducible factors of sigma-degree^mult: 1^6 1^2 3^2 4^2 1^3
+   R_E        = const * prod of irreducible factors of sigma-degree^mult: 1^24 3^1 3^1 6^1 12^1 12^1 18^1 18^1 18^1 18^1 24^1 24^1 24^1 3^2 1^3
+   R_Q        = const * prod of irreducible factors of sigma-degree^mult: 1^6 10^1 3^1 3^1 10^1 1^4
+   disc_V G6  = const * prod of irreducible factors of sigma-degree^mult: 1^4 1^2 8^2 1^3
+   disc_V G24 = const * prod of irreducible factors of sigma-degree^mult: 1^124 4^2 4^2 5^2 8^2 9^2 18^2 18^2 20^2 32^2 34^2 3^10 1^24 1^24
+   time 4.7 s
+2. events in (0, sigma_c): 20
+   3.417712988050156e-5  (R_E, factor of degree 3)
+   4.560834122597972e-5  (R_E, factor of degree 18)
+   0.0001056826511823761  (disc_y E, factor of degree 3)
+   0.0002349495676429682  (R_E, factor of degree 6)
+   0.0005727811994184700  (disc_V G24, factor of degree 9)
+   0.0005787037037037037  (disc_y Q, factor of degree 1)
+   0.0009371521878836240  (R_E, factor of degree 18)
+   0.001062491969541029  (disc_V G24, factor of degree 5)
+   0.002486807179552736  (R_E, factor of degree 3)
+   0.002501908990412428  (disc_y E, factor of degree 9)
+   0.003319367524137299  (R_Q, factor of degree 10)
+   0.003777349622108310  (disc_V G6, factor of degree 8)
+   0.006675932137533091  (R_E, factor of degree 6)
+   0.01014710998191188  (R_E, factor of degree 18)
+   0.01562500000000000  (disc_y E, factor of degree 1)
+   0.03657026763759398  (R_E, factor of degree 6)
+   0.1975678494720423  (R_E, factor of degree 3)
+   0.2743450778846175  (disc_V G24, factor of degree 5)
+   0.3202170204818256  (R_E, factor of degree 18)
+   0.3231126182444791  (R_Q, factor of degree 10)
+3. intervals and events (sample sigma, theta1, arg(X+ - P+), max arg(u - X+), max |arg(v - P_k)|; conditions)
+   (0, 3.41771e-05): sigma = 1/100000, theta1 = 2.668, arg(X+ - P+) = 6.689, max arg(u - X+) = -29.645, max |arg(v - P)| = 13.481; OK
+   event 3.41771298805e-5 [R_E]: labels carried; conditions OK
+   (3.41771e-05, 4.56083e-05): sigma = 1/25000, theta1 = 3.863, arg(X+ - P+) = 10.871, max arg(u - X+) = -29.438, max |arg(v - P)| = 21.686; OK
+   event 4.56083412260e-5 [R_E]: labels carried; conditions OK
+   (4.56083e-05, 0.000105683): sigma = 1/10000, theta1 = 4.840, arg(X+ - P+) = 15.076, max arg(u - X+) = -29.238, max |arg(v - P)| = 29.463; OK
+   event 0.000105682651182 [disc_y E]: labels carried; conditions OK
+   (0.000105683, 0.00023495): sigma = 1/5000, theta1 = 5.674, arg(X+ - P+) = 19.381, max arg(u - X+) = -29.043, max |arg(v - P)| = 38.310; OK
+   event 0.000234949567643 [R_E]: labels carried; conditions OK
+   (0.00023495, 0.000572781): sigma = 3/10000, theta1 = 6.197, arg(X+ - P+) = 22.484, max arg(u - X+) = -28.906, max |arg(v - P)| = 45.379; OK
+   event 0.000572781199418 [disc_V G24]: labels carried; conditions OK
+   (0.000572781, 0.000578704): sigma = 573/1000000, theta1 = 7.081, arg(X+ - P+) = 28.555, max arg(u - X+) = -28.647, max |arg(v - P)| = 58.542; OK
+   event 0.000578703703704 [disc_y Q]: labels carried; conditions OK
+   (0.000578704, 0.000937152): sigma = 3/5000, theta1 = 7.146, arg(X+ - P+) = 29.047, max arg(u - X+) = -28.626, max |arg(v - P)| = 59.544; OK
+   event 0.000937152187884 [R_E]: labels carried; conditions OK
+   (0.000937152, 0.00106249): sigma = 1/1000, theta1 = 7.886, arg(X+ - P+) = 35.120, max arg(u - X+) = -28.377, max |arg(v - P)| = 70.891; OK
+   event 0.00106249196954 [disc_V G24]: labels carried; conditions OK
+   (0.00106249, 0.00248681): sigma = 1/500, theta1 = 8.935, arg(X+ - P+) = 45.394, max arg(u - X+) = -27.969, max |arg(v - P)| = 85.672; OK
+   event 0.00248680717955 [R_E]: labels carried; conditions OK
+   (0.00248681, 0.00250191): sigma = 1/400, theta1 = 9.284, arg(X+ - P+) = 49.252, max arg(u - X+) = -27.818, max |arg(v - P)| = 89.986; OK
+   event 0.00250190899041 [disc_y E]: labels carried; conditions OK
+   (0.00250191, 0.00331937): sigma = 3/1000, theta1 = 9.572, arg(X+ - P+) = 52.612, max arg(u - X+) = -27.687, max |arg(v - P)| = 93.301; OK
+   event 0.00331936752414 [R_Q]: labels carried; conditions OK
+   (0.00331937, 0.00377735): sigma = 17/5000, theta1 = 9.771, arg(X+ - P+) = 55.025, max arg(u - X+) = -27.593, max |arg(v - P)| = 95.463; OK
+   event 0.00377734962211 [disc_V G6]: labels carried; conditions OK
+   (0.00377735, 0.00667593): sigma = 1/250, theta1 = 10.032, arg(X+ - P+) = 58.286, max arg(u - X+) = -27.466, max |arg(v - P)| = 98.131; OK
+   event 0.00667593213753 [R_E]: labels carried; conditions OK
+   (0.00667593, 0.0101471): sigma = 1/100, theta1 = 11.544, arg(X+ - P+) = 79.008, max arg(u - X+) = -26.631, max |arg(v - P)| = 110.395; OK
+   event 0.0101471099819 [R_E]: labels carried; conditions OK
+   (0.0101471, 0.015625): sigma = 11/1000, theta1 = 11.705, arg(X+ - P+) = 81.332, max arg(u - X+) = -26.533, max |arg(v - P)| = 111.430; OK
+   event 0.0156250000000 [disc_y E]: labels carried; conditions OK
+   (0.015625, 0.0365703): sigma = 1/50, theta1 = 12.725, arg(X+ - P+) = 96.111, max arg(u - X+) = -25.862, max |arg(v - P)| = 117.100; OK
+   event 0.0365702676376 [R_E]: labels carried; conditions OK
+   (0.0365703, 0.197568): sigma = 1/10, theta1 = 15.516, arg(X+ - P+) = 131.171, max arg(u - X+) = -23.646, max |arg(v - P)| = 131.171; OK
+   event 0.197567849472 [R_E]: labels carried; conditions OK
+   (0.197568, 0.274345): sigma = 1/5, theta1 = 16.694, arg(X+ - P+) = 142.179, max arg(u - X+) = -22.548, max |arg(v - P)| = 142.179; OK
+   event 0.274345077885 [disc_V G24]: labels carried; conditions OK
+   (0.274345, 0.320217): sigma = 3/10, theta1 = 17.365, arg(X+ - P+) = 147.470, max arg(u - X+) = -21.880, max |arg(v - P)| = 147.470; OK
+   event 0.320217020482 [R_E]: labels carried; conditions OK
+   (0.320217, 0.323113): sigma = 321/1000, theta1 = 17.475, arg(X+ - P+) = 148.278, max arg(u - X+) = -21.767, max |arg(v - P)| = 148.278; OK
+   event 0.323112618244 [R_Q]: labels carried; conditions OK
+   (0.323113, sigma_c): sigma = 2/5, theta1 = 17.831, arg(X+ - P+) = 150.768, max arg(u - X+) = -21.397, max |arg(v - P)| = 150.768; OK
+   width of the rational brackets around the events: < 1.24e-60
+4. result: (L), (W1)-(W3), (X), (P), (R) CERTIFIED for every sigma in (0, 27/64)
+   total time 4.8 s

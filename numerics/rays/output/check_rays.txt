@@ -1,0 +1,49 @@
+(1) duality at the class level
+  [ok] X, parameter None: D(2pi - theta0) = D(theta0)^vee (x) omega; D(2pi/3 - theta0) = D(theta0)^vee (x) O(-c_1/3): True
+  [ok] Y, parameter None: D(2pi - theta0) = D(theta0)^vee (x) omega; D(2pi/2 - theta0) = D(theta0)^vee (x) O(-c_1/2): True
+  [ok] BlpX, parameter 1/1000: D(2pi - theta0) = D(theta0)^vee (x) omega; D(2pi/3 - theta0) = D(theta0)^vee (x) O(-c_1/3): True
+  [ok] BlpX, parameter 1/100: D(2pi - theta0) = D(theta0)^vee (x) omega; D(2pi/3 - theta0) = D(theta0)^vee (x) O(-c_1/3): True
+  [ok] BlpX, parameter 1/30: D(2pi - theta0) = D(theta0)^vee (x) omega; D(2pi/3 - theta0) = D(theta0)^vee (x) O(-c_1/3): True
+  [ok] BlpX, parameter 1/20: D(2pi - theta0) = D(theta0)^vee (x) omega; D(2pi/3 - theta0) = D(theta0)^vee (x) O(-c_1/3): True
+  [ok] BlpX, parameter 1/8: D(2pi - theta0) = D(theta0)^vee (x) omega; D(2pi/3 - theta0) = D(theta0)^vee (x) O(-c_1/3): True
+  [ok] BlpY, parameter 1/100: D(2pi - theta0) = D(theta0)^vee (x) omega; D(2pi/2 - theta0) = D(theta0)^vee (x) O(-c_1/2): True
+  [ok] BlpY, parameter 1/20: D(2pi - theta0) = D(theta0)^vee (x) omega; D(2pi/2 - theta0) = D(theta0)^vee (x) O(-c_1/2): True
+  [ok] line, parameter 1/100: D(2pi - theta0) = D(theta0)^vee (x) omega
+  [ok] line, parameter 17/1000: D(2pi - theta0) = D(theta0)^vee (x) omega
+  [ok] line, parameter 1/30: D(2pi - theta0) = D(theta0)^vee (x) omega
+  [ok] line, parameter 13/10: D(2pi - theta0) = D(theta0)^vee (x) omega
+  [ok] plane, parameter 1/100: D(2pi - theta0) = D(theta0)^vee (x) omega
+  [ok] plane, parameter 1/10: D(2pi - theta0) = D(theta0)^vee (x) omega
+  [ok] plane, parameter 2/5: D(2pi - theta0) = D(theta0)^vee (x) omega
+
+(2) certified separation of the Stokes directions
+  [ok] line, parameter 1/100: 26 distinct directions mod pi (floating point: 26), certified; least |sin angle| >= [0.0016545529393225969385914683519683276397405649443023890099441 +/- 4.90e-62]; exact coincidences: [[('in+', 'in-'), ('out+', 'out-'), ('x+', 'x-')]]
+  [ok] line, parameter 17/1000: 26 distinct directions mod pi (floating point: 26), certified; least |sin angle| >= [0.011460694266502782744571385990901883124098054704870656240942 +/- 3.43e-61]; exact coincidences: [[('in+', 'in-'), ('out+', 'out-'), ('x+', 'x-')]]
+  [ok] line, parameter 1/30: 26 distinct directions mod pi (floating point: 26), certified; least |sin angle| >= [0.0011103240381224324553127846310726219238549733426694663112559 +/- 3.29e-62]; exact coincidences: [[('in+', 'in-'), ('out+', 'out-'), ('x+', 'x-')]]
+  [ok] line, parameter 13/10: 26 distinct directions mod pi (floating point: 26), certified; least |sin angle| >= [0.0032776335973279358632701930807119253686626650726680524981776 +/- 2.36e-62]; exact coincidences: [[('in+', 'in-'), ('out+', 'out-'), ('x+', 'x-')]]
+  [ok] plane, parameter 1/100: 18 distinct directions mod pi (floating point: 18), certified; least |sin angle| >= [0.034929394035808532811747473622664790582790677928833691746522 +/- 4.54e-61]; exact coincidences: [[('e+', 'e-'), ('x+', 'x-')], [('e0', 'x0'), ('e0', '0'), ('x0', '0')]]
+  [ok] plane, parameter 1/10: 18 distinct directions mod pi (floating point: 18), certified; least |sin angle| >= [0.014756041073610176317258700146287046087215904004571553801193 +/- 2.81e-61]; exact coincidences: [[('e+', 'e-'), ('x+', 'x-')], [('e0', 'x0'), ('e0', '0'), ('x0', '0')]]
+  [ok] plane, parameter 2/5: 18 distinct directions mod pi (floating point: 18), certified; least |sin angle| >= [2.8785676971529238468897375125298320679550191062740204690115e-5 +/- 5.17e-65]; exact coincidences: [[('e+', 'e-'), ('x+', 'x-')], [('e0', 'x0'), ('e0', '0'), ('x0', '0')]]
+  [ok] BlpX, parameter 1/1000: 12 distinct directions mod pi (floating point: 12), certified distinct; coincidences are identities in (u_+, r_S)
+  [ok] BlpX, parameter 1/100: 12 distinct directions mod pi (floating point: 12), certified distinct; coincidences are identities in (u_+, r_S)
+  [ok] BlpX, parameter 1/30: 12 distinct directions mod pi (floating point: 12), certified distinct; coincidences are identities in (u_+, r_S)
+  [ok] BlpX, parameter 1/20: 12 distinct directions mod pi (floating point: 12), certified distinct; coincidences are identities in (u_+, r_S)
+  [ok] BlpX, parameter 1/8: 12 distinct directions mod pi (floating point: 12), certified distinct; coincidences are identities in (u_+, r_S)
+  [ok] BlpY, parameter 1/100: 4 distinct directions mod pi (floating point: 4), certified distinct; coincidences are identities in (u_+, r_S)
+  [ok] BlpY, parameter 1/20: 4 distinct directions mod pi (floating point: 4), certified distinct; coincidences are identities in (u_+, r_S)
+
+(3) line: the two sides of each threshold agree on a common ray
+  [ok] s_AC = 0.01305866: theta_1(s*) = 22.9014 deg, psi = 0.19985; regimes A / C give the same decomposition, slope-ordered at s*: out+ x+ in+ 0 x0 x- in- out-
+        classes at the threshold: Phi-1(-1) | O(-1H+0E) | Phi-1(0) | [atom] | O(0H+0E) | O(1H+0E) | Phi0(0) | Phi0(1)
+  [ok] s_CB = 0.02170558: theta_1(s*) = 17.8510 deg, psi = 0.15578; regimes C / B give the same decomposition, slope-ordered at s*: x+ out+ in+ 0 x0 in- x- out-
+        classes at the threshold: O(E-H) | Phi-1(-1) | Phi-1(0) | [atom] | O(0H+0E) | Phi0(0) | O(1H+0E) | Phi0(1)
+  [ok] s_BB' = 1.15805010: theta_1(s*) = 3.1901 deg, psi = 0.02784; regimes B / B' give the same decomposition, slope-ordered at s*: x+ out+ in+ 0 x0 out- in- x-
+        classes at the threshold: O(E-H) | Phi-1(-1) | Phi-1(0) | [atom] | O(0H+0E) | Phi0(-1) | Phi0(0) | O(H-E)
+
+(4) 0 in the interior of the convex hull of the nonzero eigenvalues (grid, floating point)
+  [ok] BlpX: 125 grid points in [0.001, 0.249]; least margin pi - (largest angular gap) = 2.0944
+  [ok] BlpY: 125 grid points in [0.001, 0.249]; least margin pi - (largest angular gap) = 1.5708
+  [ok] line: 160 grid points in [0.001, 2.79]; least margin pi - (largest angular gap) = 0.6255
+  [ok] plane: 120 grid points in [0.0001, 0.4215]; least margin pi - (largest angular gap) = 0.9003
+
+ALL CHECKS PASS

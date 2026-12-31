@@ -1,0 +1,36 @@
+M(t): t-degree 21  s-degree 42
+G(s) computed: s-degree 252  t = 0.1 s
+content 282429536481
+  factor degree   1, multiplicity 24
+  factor degree 168, multiplicity 1
+  factor degree   6, multiplicity 2
+  factor degree   4, multiplicity 3
+  factor degree   6, multiplicity 6
+real roots of G in (0, s_+) (factor degree, multiplicity, isolating interval):
+  deg 168  mult 1  [0.00827453609921, 0.00827453609922]
+  deg 168  mult 1  [0.01234156904712, 0.01234156904712]
+  deg   4  mult 3  [2.80052594720780, 2.80052594720781]
+P_s(4s) = -s*(524288*s**4 + 102359*s**2 + 11664) ; real roots: [0]
+P_s(2s) = s*(128*s**6 - 50512*s**4 - 26143*s**2 - 11664) ; real roots: [-19.8781907130, 0, 19.8781907130]
+certified checks at rational s (acb root isolation, 200 bits):
+  s = 1/10000                r = xi0-2s = [0.418441071191 +/- 1.56e-13]; largest other |v| = [2.01419149648 +/- 2.67e-12] (v = [-0.014620713 +/- 3.26e-10] + [2.0141384 +/- 3.11e-8]j); Property O certified: False 
+  s = 1/100                  r = xi0-2s = [2.00539630672 +/- 4.39e-12]; largest other |v| = [2.14503470111 +/- 6.92e-13] (v = [-0.19210147 +/- 4.14e-9] + [2.1364154 +/- 3.15e-8]j); Property O certified: False 
+  s = 617/50000              r = xi0-2s = [2.16114119882 +/- 2.50e-12]; largest other |v| = [2.16122903420 +/- 1.54e-12] (v = [-0.21991813 +/- 2.02e-10] + [2.1500109 +/- 1.97e-8]j); Property O certified: False 
+  s = 12389/1000000          r = xi0-2s = [2.16420218505 +/- 3.16e-12]; largest other |v| = [2.16155022449 +/- 3.20e-12] (v = [-0.22048422 +/- 7.25e-10] + [2.1502758 +/- 1.52e-8]j); Property O certified: True 
+  s = 1239/100000            r = xi0-2s = [2.16426457793 +/- 2.08e-12]; largest other |v| = [2.16155677245 +/- 8.79e-13] (v = [-0.22049577 +/- 2.74e-9] + [2.1502812 +/- 1.36e-8]j); Property O certified: True 
+  s = 1239/100000            r = xi0-2s = [2.16426457793 +/- 2.08e-12]; largest other |v| = [2.16155677245 +/- 8.79e-13] (v = [-0.22049577 +/- 2.74e-9] + [2.1502812 +/- 1.36e-8]j); Property O certified: True 
+  s = 31/2500                r = xi0-2s = [2.16488833947 +/- 1.48e-12]; largest other |v| = [2.16162223686 +/- 1.22e-12] (v = [-0.22061122 +/- 1.29e-9] + [2.1503352 +/- 2.04e-8]j); Property O certified: True 
+  s = 13/1000                r = xi0-2s = [2.20177221238 +/- 3.45e-12]; largest other |v| = [2.16550055684 +/- 3.19e-12] (v = [-0.22749306 +/- 3.58e-9] + [2.1535180 +/- 4.77e-8]j); Property O certified: True 
+  s = 1/30                   r = xi0-2s = [3.10671216624 +/- 3.34e-12]; largest other |v| = [2.81526088831 +/- 2.13e-12] (v = [-1.2105941 +/- 3.14e-8] + [2.5416836 +/- 3.86e-8]j); Property O certified: True 
+  s = 1/2                    r = xi0-2s = [9.61371151063 +/- 2.22e-12]; largest other |v| = [7.43131958935 +/- 3.25e-12] (v = [-1.0728778 +/- 1.69e-8] + [7.3534648 +/- 3.16e-8]j); Property O certified: True 
+  s = 1                      r = xi0-2s = [13.5207111196 +/- 4.02e-13]; largest other |v| = [10.0401537309 +/- 1.36e-11] (v = [-0.21392466 +/- 4.69e-9] + [10.037874 +/- 4.36e-7]j); Property O certified: True 
+  s = 2                      r = xi0-2s = [19.5647616025 +/- 4.55e-11]; largest other |v| = [13.9743053018 +/- 8.26e-12] (v = [1.6828350 +/- 2.28e-9] + [13.872609 +/- 1.97e-7]j); Property O certified: True 
+  s = 27/10                  r = xi0-2s = [23.1822353988 +/- 2.07e-11]; largest other |v| = [16.2946333403 +/- 1.45e-11] (v = [3.0493520 +/- 3.24e-8] + [16.006765 +/- 7.84e-8]j); Property O certified: True 
+  s = 14/5                   r = xi0-2s = [23.6736323280 +/- 2.45e-12]; largest other |v| = [16.6086606049 +/- 6.61e-12] (v = [3.2457175 +/- 3.99e-8] + [16.288429 +/- 1.68e-7]j); Property O certified: True 
+F168: coefficients (lowest first) written to output/F168.txt; odd coefficients all zero: True ; max bits 602
+  factor deg 1 mult 24: x
+  factor deg 168 mult 1: (F168)
+  factor deg 6 mult 2: 131072*x^6 + (-4679563)*x^4 + 43744384*x^2 + 4096
+  factor deg 4 mult 3: 32768*x^4 + (-256965)*x^2 + (-256)
+  factor deg 6 mult 6: 128*x^6 + (-50512)*x^4 + (-26143)*x^2 + (-11664)
+ t = 0.3 s

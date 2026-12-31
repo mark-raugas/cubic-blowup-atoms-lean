@@ -1,0 +1,37 @@
+1. P1, P2 annihilate the I-series, and L.(n I) = 0, up to total degree 7 in (y1, y2): True True
+2. M on th1^a th2^b (a <= 2, b <= 3): connection matrices polynomial in y: True ; integrable: True
+3. det(complement monomials [(0, 0), (1, 0), (2, 0), (0, 1), (1, 1), (0, 2), (1, 2), (0, 3), (1, 3)] , n, th1 n, th1^2 n) = 72
+   N stable under th1 and th2: True ; th2 n in N: True
+   symbols at y = 0: [H*(4*H**2 - 6*H*f + 3*f**2), 2*H**2*f*(-2*H + 3*f), 4*H**3*f**2]
+   they span Ann(L) (dimension 3): True
+   M9 connection polynomial in y: True ; integrable: True
+4. cyclic determinant det(1, th_w 1, ..., th_w^8 1) in M9 = -81*w**5*(3166593487994880*sigma**7*w**10 + 7310377935175680*sigma**6*w**10 + 7204000185188352*sigma**6*w**9 + 9847226138361856*sigma**6*w**8 - 6649846324789248*sigma**6*w**7 - 39959301980160*sigma**5*w**10 + 13018441011167232*sigma**5*w**9 + 16984912028499968*sigma**5*w**8 - 15115467383373824*sigma**5*w**7 - 395274430185472*sigma**5*w**6 + 422212465065984*sigma**5*w**5 - 1463176302428160*sigma**4*w**10 - 6685601323548672*sigma**4*w**9 - 10296992764788736*sigma**4*w**8 + 810923111481344*sigma**4*w**7 - 14758581370880*sigma**4*w**6 + 758778987282432*sigma**4*w**5 - 110724256890880*sigma**4*w**4 - 24740602675200*sigma**3*w**10 - 126298430373888*sigma**3*w**9 - 204191634554880*sigma**3*w**8 + 5186423619584*sigma**3*w**7 - 81406696882176*sigma**3*w**6 + 73443403890688*sigma**3*w**5 - 42103295967232*sigma**3*w**4 + 4652925976576*sigma**3*w**3 + 85899345920*sigma**3*w**2 - 30994513920*sigma**2*w**10 - 131831663616*sigma**2*w**9 - 358050594816*sigma**2*w**8 - 284086886400*sigma**2*w**7 - 1624804163584*sigma**2*w**6 + 1885047160832*sigma**2*w**5 - 1638397640704*sigma**2*w**4 + 377629442048*sigma**2*w**3 - 47356837888*sigma**2*w**2 - 671088640*sigma**2*w - 16533720*sigma*w**10 - 49502016*sigma*w**9 - 292481280*sigma*w**8 - 802118016*sigma*w**7 - 1812023808*sigma*w**6 + 1332452352*sigma*w**5 - 26824704*sigma*w**4 - 696877056*sigma*w**3 - 224100352*sigma*w**2 + 17235968*sigma*w + 5242880*sigma + 19683*w**9 - 8748*w**8 - 295704*w**7 - 1232928*w**6 - 410880*w**5 - 1749504*w**4 + 1171968*w**3 - 534528*w**2 - 221184*w)
+   L9 = sum_k p_k(w, sigma) th_w^k, p_k in Z[sigma][w] primitive; Newton points (k, deg_w p_k): [(0, 16), (1, 16), (2, 16), (3, 16), (4, 15), (5, 14), (6, 13), (7, 12), (8, 11), (9, 10)] ; sigma-degrees: [10, 10, 10, 10, 9, 9, 8, 8, 7, 7]  [2 s]
+   sigma = 1/20: L.(L9 I) = 0 up to w^40: True
+   sigma = 1/3: L.(L9 I) = 0 up to w^40: True
+   sigma = 2: L.(L9 I) = 0 up to w^40: True
+5. leading coefficients in w (vertices k = 0, 3, 9; the others lie on the edges):
+   k = 0: -2160*sigma**2*(64*sigma - 27)**3*(64*sigma + 1)*(128*sigma + 63)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   k = 1: -3960*sigma**2*(64*sigma - 27)**3*(64*sigma + 1)*(128*sigma + 63)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   k = 2: -2160*sigma**2*(64*sigma - 27)**3*(64*sigma + 1)*(128*sigma + 63)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   k = 3: -360*sigma**2*(64*sigma - 27)**3*(64*sigma + 1)*(128*sigma + 63)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   k = 4: 4320*sigma**2*(64*sigma - 27)*(64*sigma + 1)*(128*sigma + 63)*(1088*sigma + 189)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   k = 5: 8640*sigma**2*(32*sigma - 101)*(64*sigma - 27)*(64*sigma + 1)*(128*sigma + 63)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   k = 6: 360*sigma*(64*sigma - 27)*(64*sigma + 1)*(128*sigma + 63)*(960*sigma - 1)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   k = 7: -1080*sigma*(16*sigma - 1)*(64*sigma - 27)*(64*sigma + 1)*(128*sigma + 63)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   k = 8: -1080*sigma*(64*sigma - 27)*(64*sigma + 1)*(128*sigma + 63)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   k = 9: 360*sigma*(64*sigma - 27)*(64*sigma + 1)*(128*sigma + 63)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   slope-1 edge k = 3..9 (k + deg = 19) and slope-0 edge k = 0..3 (deg = 16), all other points strictly below: True
+   slope-1 edge polynomial / (c^3 P6(-c)) = 360*sigma*(64*sigma - 27)*(64*sigma + 1)*(128*sigma + 63)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   slope-0 indicial polynomial (f = w^-a = z^a): chi0(a) = 360*sigma**2*(a - 3)*(a - 2)*(a - 1)*(64*sigma - 27)**3*(64*sigma + 1)*(128*sigma + 63)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)
+   f = w^-a sum_j b_j w^-j: order j gives chi0(a + j) b_j + chi1(a + j - 1) b_(j-1) + chi2(a + j - 2) b_(j-2) + ... = 0;
+   resonance obstructions: chi1(1) = 0 (a = 1, j = 1); chi1(2) = 0 (a = 2, j = 1, and a = 1, j = 2 with b_1 free); chi2(1) = 0 (a = 1, j = 2)
+   => three formal solutions z (1 + O(z)), z^2 (1 + O(z)), z^3 (1 + O(z)), without logarithms
+   f = e^(c w) w^nu: order w^19 is the edge polynomial; order w^18 modulo P6(-c): -1080*sigma*(nu + 2)*(64*sigma - 27)*(64*sigma + 1)*(128*sigma + 63)*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)*(816*c**5*sigma - c**5 - 512*c**4*sigma**2 - 2224*c**4*sigma + 2*c**4 + 53248*c**3*sigma**2 + 2284*c**3*sigma - c**3 + 16384*c**2*sigma**3 - 56832*c**2*sigma**2 - 1614*c**2*sigma + 413696*c*sigma**3 + 89088*c*sigma**2 + 1539*c*sigma - 131072*sigma**4 + 106496*sigma**3 - 19872*sigma**2 - 729*sigma)
+   Res_c(P6(-c), quintic) = 531441*sigma**7*(64*sigma - 27)**6*(64*sigma + 1)**3*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)**2
+   disc_lam P6 = 387420489*sigma**4*(64*sigma + 1)**3*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)**2 ;  P6(0) = -sigma*(64*sigma - 27)**2
+   exceptional set: zeros of -777600*sigma**3*(64*sigma - 27)**4*(64*sigma + 1)**2*(128*sigma + 63)**2*(16777216*sigma**3 + 37289984*sigma**2 + 48896*sigma + 27)**2 ; real ones: [-2.2213445650528687, -0.4921875, -0.015625, 0.0, 0.421875]
+   => for 0 < sigma < 27/64 the slope-0 part has length 3 and exponents 1, 2, 3 without logarithms, and nu = -2 at the six simple nonzero roots u of P6: formal solutions e^(-u/z) z^2 (1 + O(z)).  [15 s]
+6. Batyrev ring: standard monomials (H^i f^j): [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2), (3, 0), (3, 1), (3, 2)] (dimension 12)
+   L^2 P6(L) (= L P6(L) on the generator L of L R): gcd of its coordinates = 9*(64*sigma - 27) ; L^3 P6(L) = 0: True
+   => on L R the minimal polynomial of c1* is lam^2 P6(lam) for sigma != 27/64, so the eigenvalue 0 (multiplicity 3) has Jordan type (2,1) (so c1* has no cyclic vector on the ambient part, while [1] is cyclic for the D-module, step 4).  total 15 s

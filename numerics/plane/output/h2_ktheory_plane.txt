@@ -1,0 +1,10 @@
+1. chi(Phi+ e^{ah}, Phi+ e^{bh}) = (a - b - 2)*(a - b - 1)/2
+2. chi(O(k), Phi+ e^{xh}) = 0 ;  chi(Phi+ e^{xh}, O(k)) = -(-k + x - 2)*(-k + x - 1)/2
+3. chi(v,Tv) = 2*c*r - d**2 ; chi(v,T^2 v) = 2*c*r - d**2 ; chi(v,v) = 2*c*r - d**2 + r**2
+4. Phi+(G) (x) O(L) = Phi-(G(3)): True
+   cd(Phi+ e^{xh}) = -Phi-(e^{-conj(x) h}): True
+5. Phi+ O_P = j_*O_E(E), the mutation of Phi+ O_P(-1) past O(-H) spans O(-f), cd O(-f) = O(f): (True, True, True)
+6. A0 := {v : chi(v, Phi+ K(P)) = chi(v, O(-1)) = chi(O, v) = chi(O(1), v) = 0} has dimension 3 ; chi(O(2), A0) = [0, 0, 0]
+   window reality cd(w+) ~ w-: gcd of the 2x2 minors = s
+7. A_P0(pi) = Phi+ O_P + s Phi+ O_P(-1): reality cd(A) ~ A (x) O(L) holds exactly for [{sc: -3}]
+   without the jump: cd(Phi+ e^{xh}) ~ Phi+ e^{xh} (x) O(L), x = s + i t: gcd of the minors = (2*s + 3)/2

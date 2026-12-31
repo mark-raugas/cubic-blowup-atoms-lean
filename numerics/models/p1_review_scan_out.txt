@@ -1,0 +1,44 @@
+(a) max |g_B| on [t0min, t0max], |eps| <= 1
+   psi=0.150 eps=-0.20  s0=0.050  max|g_B| between walls = 0.9950  (x s0/|eps| = 0.2486)
+   psi=0.150 eps=+0.20  s0=0.149  max|g_B| between walls = 0.3278  (x s0/|eps| = 0.2449)
+   psi=0.150 eps=+0.50  s0=0.149  max|g_B| between walls = 0.8029  (x s0/|eps| = 0.2400)
+   psi=0.150 eps=+1.00  s0=0.149  max|g_B| between walls = 1.5250  (x s0/|eps| = 0.2279)
+   psi=0.300 eps=-0.50  s0=0.050  max|g_B| between walls = 2.4564  (x s0/|eps| = 0.2455)
+   psi=0.300 eps=-0.20  s0=0.199  max|g_B| between walls = 0.2439  (x s0/|eps| = 0.2422)
+   psi=0.300 eps=+0.20  s0=0.296  max|g_B| between walls = 0.1594  (x s0/|eps| = 0.2355)
+   psi=0.300 eps=+0.50  s0=0.296  max|g_B| between walls = 0.3859  (x s0/|eps| = 0.2281)
+   psi=0.300 eps=+1.00  s0=0.296  max|g_B| between walls = 0.7172  (x s0/|eps| = 0.2119)
+   psi=0.500 eps=-0.50  s0=0.247  max|g_B| between walls = 0.4696  (x s0/|eps| = 0.2324)
+   psi=0.500 eps=-0.20  s0=0.389  max|g_B| between walls = 0.1171  (x s0/|eps| = 0.2280)
+   psi=0.500 eps=+0.50  s0=0.479  max|g_B| between walls = 0.2163  (x s0/|eps| = 0.2074)
+   psi=0.500 eps=+1.00  s0=0.479  max|g_B| between walls = 0.3879  (x s0/|eps| = 0.1860)
+   psi=0.800 eps=-1.00  s0=0.296  max|g_B| between walls = 0.7172  (x s0/|eps| = 0.2119)
+   psi=0.800 eps=-0.50  s0=0.523  max|g_B| between walls = 0.1921  (x s0/|eps| = 0.2008)
+   psi=0.800 eps=+0.50  s0=0.717  max|g_B| between walls = 0.1110  (x s0/|eps| = 0.1592)
+   psi=0.800 eps=+1.00  s0=0.717  max|g_B| between walls = 0.1822  (x s0/|eps| = 0.1307)
+   psi=1.000 eps=-1.00  s0=0.479  max|g_B| between walls = 0.3879  (x s0/|eps| = 0.1860)
+   psi=1.000 eps=-0.50  s0=0.682  max|g_B| between walls = 0.1235  (x s0/|eps| = 0.1684)
+   psi=1.200 eps=-1.00  s0=0.644  max|g_B| between walls = 0.2350  (x s0/|eps| = 0.1514)
+   psi=1.400 eps=-1.00  s0=0.783  max|g_B| between walls = 0.1379  (x s0/|eps| = 0.1081)
+   psi=1.700 eps=+1.00  s0=0.808  max|g_B| between walls = 0.1217  (x s0/|eps| = 0.0984)
+   psi=2.000 eps=+1.00  s0=0.598  max|g_B| between walls = 0.2709  (x s0/|eps| = 0.1621)
+   psi=2.500 eps=-1.00  s0=0.598  max|g_B| between walls = 0.2709  (x s0/|eps| = 0.1621)
+   psi=2.500 eps=-0.50  s0=0.598  max|g_B| between walls = 0.1563  (x s0/|eps| = 0.1871)
+   psi=2.500 eps=+0.50  s0=0.382  max|g_B| between walls = 0.2877  (x s0/|eps| = 0.2196)
+   psi=2.500 eps=+1.00  s0=0.141  max|g_B| between walls = 1.6202  (x s0/|eps| = 0.2286)
+   worst over the grid: 2.4564;  worst max|g_B| s0/|eps| = 0.2486
+   heuristic sharp constant: |g_B| <= (1+eta_max)|eps|/(4 s0) between the walls,
+   i.e. range |eps| < 4 s0/(1+eta_max) = 3.516 s0
+(b) |R|/delta over tau in (0, 40]
+   psi=0.1500 eps=+0.10  max|R| = 2.107e-03  delta = 5.325e-02  ratio = 0.040
+   psi=0.3000 eps=+0.25  max|R| = 4.181e-03  delta = 6.732e-02  ratio = 0.062
+   psi=1.0000 eps=+0.50  max|R| = 2.527e-03  delta = 4.728e-02  ratio = 0.053
+   psi=1.5208 eps=+0.20  max|R| = 0.000e+00  delta = 1.594e-02  ratio = 0.000
+   psi=1.5708 eps=-0.80  max|R| = 1.779e-03  delta = 6.912e-02  ratio = 0.026
+   psi=2.5000 eps=+0.30  max|R| = 3.865e-03  delta = 5.058e-02  ratio = 0.076
+(c) t_1 * 2 m eps |cos theta| / pi at fixed theta, eps = 0.05 (m = 1): should be 1 + O(eps)
+   theta = -0.3000 pi   (1/s_f) / (pi/(2 eps|cos theta|)) = 1.0176
+   theta = -0.4500 pi   (1/s_f) / (pi/(2 eps|cos theta|)) = 1.0858
+   theta = -0.4900 pi   (1/s_f) / (pi/(2 eps|cos theta|)) = 1.6607
+   theta = -0.4950 pi   (1/s_f) / (pi/(2 eps|cos theta|)) = 4.8965
+   theta = -0.4957 pi   (1/s_f) / (pi/(2 eps|cos theta|)) = 13.4999

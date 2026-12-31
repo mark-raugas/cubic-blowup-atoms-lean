@@ -1,0 +1,52 @@
+1. int_B x^2 H^2 = 1 ; int_Y c1^3 = 18 ; int_Y H^3 = 3 ; int_Y x^2 H = 2 ; int_Y E^3 = 0
+   Batyrev ring R_s: standard monomials [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)] (dim 9)
+   dim L.R_s = 6
+   char poly of C = 2x + E on L.R_s: -lam**2*(-lam**4 + 12*lam**3*s - 2*lam**3 - 48*lam**2*s**2 + 142*lam**2*s - lam**2 + 64*lam*s**3 + 328*lam*s**2 + 234*lam*s + 27*s**2 + 108*s) ; = lambda^2 P_s: True
+   s = 1/7: rank C = 5, rank C^2 = 4 (Jordan type (2) at 0)
+   s = 1/300: rank C = 5, rank C^2 = 4 (Jordan type (2) at 0)
+   s = 1/20: rank C = 5, rank C^2 = 4 (Jordan type (2) at 0)
+   disc_lambda P_s = -256*s**2*(128*s - 1)**2*(27*s**2 + 92*s - 3)**3 ; P_s(0) = -27*s*(s + 4)
+2. Batyrev character on pi^*H^3(Y), x -> alpha, H -> gamma = (beta + 2)s: relations alpha**3 + alpha**2 + alpha*gamma - 2*gamma**2 =0, -alpha**2*s - alpha*gamma**2 - 4*alpha*gamma*s + gamma**3 - 4*gamma**2*s =0; alpha = 0 (curves of class e lie in E) gives [(0,)] => beta = -2
+3. positive zeros of s * P_s(0) * disc: 1/128 and s_c = (13 sqrt13 - 46)/27 = 0.0323024659641430
+   s = 1/256: number of real roots 4; real roots [-1.138144348, -0.8856414499, -0.6128893219, 0.6835501198]
+   s = 1/50: number of real roots 4; real roots [-1.364872408, -1.267109692, -0.7662110855, 1.638193185]
+   s = 1/10: number of real roots 2; real roots [-0.5701018104, 4.082708912]
+   s = 1: number of real roots 2; real roots [-0.2228522847, 17.42460644]
+   s = 5: number of real roots 2; real roots [-0.06980929394, 54.83021968]
+   s = 100: number of real roots 2; real roots [-0.004172031313, 625.0452849]
+   P_{1/128} = (32*lam + 27)**2*(32*lam**2 + 7*lam - 38)/32768
+   at (s, lam) = (1/128, -27/32): terms of order <= 2: {(2, 0): 4563/16, (1, 1): -845/32, (0, 2): -169/256} ; discriminant of the quadratic part: 371293/256 > 0: two real lines, a crossing
+   at (s_c, lam_c), lam_c = -(35 + 13 sqrt13)/54 = -1.51615123298 : P = d_lam P = d_s P = 0: [0, 0, 0]
+   discriminant of the quadratic part at (s_c, lam_c): 0 (zero: the quadratic part is a square, a cusp); cubic coefficient along the line is nonzero, so the colliding roots differ by c (s - s_c)^{3/2}, c != 0
+   kernel line m = -14.21110255 t; cubic form there / t^3 = 2664.42066427
+   s = 1/10000: roots (ball enclosures, sorted): ['-1.020305', '-0.980295', '-0.10301774', '0.10481796']
+   s = 1/256: roots (ball enclosures, sorted): ['-1.1381443', '-0.8856414', '-0.6128893', '0.68355012']
+   s = 1/64: roots (ball enclosures, sorted): ['-1.310987', '-1.143918', '-0.7891218', '1.4315270']
+   s = 1/32: roots (ball enclosures, sorted): ['-1.50209', '-1.50000', '-0.7198984', '2.0969865']
+   continuity from s -> 0 (xi_0,1 = +-sqrt(108 s) + ..., eta_+- = -1 -+ 2 sqrt(s) + ...): order on (0, 1/128): eta_- < eta_+ < xi_1 < 0 < xi_0; at 1/128 xi_1 and eta_+ cross at -27/32; on (1/128, s_c): eta_- < xi_1 < eta_+ < 0 < xi_0; at s_c the two most negative (eta_-, xi_1) meet at lam_c and become the pair zeta_+- (Im zeta_+ > 0)
+4. Res_lam(P(lam), P(2mu - lam)) = const * P(mu) * S(mu)^2, deg_mu S = 6
+   factor of degree 1 (mult 2) of Res_mu(P, S): positive roots []
+   factor of degree 1 (mult 2) of Res_mu(P, S): positive roots [0.00781250000000]
+   factor of degree 2 (mult 3) of Res_mu(P, S): positive roots [0.0323024659641]
+   factor of degree 11 (mult 1) of Res_mu(P, S): positive roots [0.000929475484536, 0.00121124325608, 0.00407710118869, 0.0124974176147, 4.05748699817]
+   in (s_c, oo) the only root is s_e in (7549762/1860699, 6604189/1627655) ~ 4.0574869981660
+   s = 1: Re zeta = -3.6008771, eta_+ = -0.2228522847, xi_0 = 17.42460644
+   s = 10: Re zeta = 12.453334, eta_+ = -0.03807838567, xi_0 = 93.13140991
+   => on (s_c, s_e) Re zeta < eta_+ < 0 < xi_0, on (s_e, oo) eta_+ < Re zeta < xi_0; xi_0 is the unique maximiser of Re u for every s > 0 (on (0, s_c) all roots are real and xi_0 is the only positive one)
+5. windows theta_1(s) (degrees, ball arithmetic):
+   s = 1/10000: all four roots real (Sturm): True -> Theta_s = (0, 180)
+   s = 1/256: all four roots real (Sturm): True -> Theta_s = (0, 180)
+   s = 1/50: all four roots real (Sturm): True -> Theta_s = (0, 180)
+   s = 1/32: all four roots real (Sturm): True -> Theta_s = (0, 180)
+   s = 1/30: theta_1 = [0.015 +/- 5.31e-4] deg
+   s = 1/25: theta_1 = [0.2670 +/- 2.82e-5] deg
+   s = 1/20: theta_1 = [0.76560 +/- 7.64e-6] deg
+   s = 1/10: theta_1 = [2.99296 +/- 1.54e-6] deg
+   s = 1/2: theta_1 = [9.625055 +/- 3.90e-7] deg
+   s = 1: theta_1 = [12.520172 +/- 5.36e-7] deg
+   s = 4: theta_1 = [17.708655 +/- 1.98e-7] deg
+   s = 5: theta_1 = [18.440638 +/- 3.50e-7] deg
+   s = 10: theta_1 = [20.509615 +/- 5.03e-7] deg
+   s = 100: theta_1 = [25.29900 +/- 2.13e-6] deg
+   s = 1 (tau = 0): eigenvalues of c1* = u - 2 and -2 (x 12): moduli ['[15.424606 +/- 4.82e-7]', '[7.2917368 +/- 8.62e-8]', '[7.2917368 +/- 8.62e-8]', '[2.2228523 +/- 1.68e-8]', '2.0000000'] ; T = [15.4246064 +/- 8.19e-8] ; second modulus [7.2917368 +/- 8.62e-8]
+6. P_s(4s + mu) = mu**4 + mu**3*(4*s + 2) + mu**2*(1 - 118*s) + mu*(-1368*s**2 - 226*s) - 3456*s**3 - 947*s**2 - 108*s ; so as s -> oo: xi_0, zeta_+- = 4s + 864^{1/3} s^{2/3} zeta_3^k (1 + o(1)), eta_+ ~ -27/(64 s); theta_1(s) ~ arg(zeta_+ - eta_+) -> 0 like s^{-1/3}

@@ -1,0 +1,10 @@
+# GitHub Pages site for cubic-blowup-atoms-lean (served from /docs on the main branch).
+title: "Atoms of cubic threefolds and fourfolds under blow-up: Lean formalization"
+description: "Machine-checked statements for the follow-on paper to arXiv:2608.12191v4"
+author: Mark Raugas
+theme: minima
+markdown: kramdown
+github_username: mark-raugas
+header_pages:
+  - index.md
+  - APRIME-RESULTS-MAP.md

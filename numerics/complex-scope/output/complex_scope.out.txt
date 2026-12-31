@@ -1,0 +1,58 @@
+complex_scope.py: heights h_+/h_- reached along rho_0 + i y keeping the slope order of D
+(NUMERICAL; nearest-neighbour continuation; step = ymax/steps).
+
+== point of X (modulus s, D^A, D^B, D^C) ==
+        s0  D theta0[deg]        h_+     stop_+        h_-     stop_-
+    0.0020  A      18.928     0.0086        tie     0.0142        tie
+    0.0050  A      14.284     0.0104        tie     0.0222        tie
+    0.0050  C      29.284     0.0222        tie     0.0004        tie
+    0.0100  A       9.495     0.0114        tie     0.0198        tie
+    0.0100  C      24.495     0.0310        tie     0.0310        tie
+    0.0200  A       3.380     0.0084        tie     0.0112        tie
+    0.0200  C      18.380     0.0424        tie     0.0424        tie
+    0.0300  B       0.835     0.0050        tie     0.0042        tie
+    0.0300  C      15.835     0.0394        tie     0.0504        tie
+    0.0500  B       6.743     0.0610        tie     0.0424        tie
+    0.0500  C      21.743     0.0292        tie     0.0610        tie
+    0.0800  B      12.634     0.0684        tie     0.0640        tie
+    0.0800  C      27.634     0.0100        tie     0.0556        tie
+    0.1200  B      12.033     0.0682        tie     0.0460        tie
+    0.1600  B       8.081     0.0584        tie     0.0266        tie
+    0.2000  B       4.777     0.0394        tie     0.0104        tie
+    0.2300  B       2.355     0.0182        tie     0.0024        tie
+
+== point of Y (modulus s, D^A for theta<beta, D^B for theta>beta) ==
+        s0  D theta0[deg]        h_+     stop_+        h_-     stop_-
+    0.0020  A      38.395     0.1855        tie     0.1855        tie
+    0.0020  B      83.395     0.1855        tie     0.6000       ymax
+    0.0100  A      30.670     0.1881        tie     0.1881        tie
+    0.0100  B      75.670     0.1881        tie     0.6000       ymax
+    0.0300  A      21.777     0.1929        tie     0.1929        tie
+    0.0300  B      66.777     0.1929        tie     0.6000       ymax
+    0.0800  A      11.689     0.1947        tie     0.1947        tie
+    0.0800  B      56.689     0.1947        tie     0.6000       ymax
+    0.1500  A       5.024     0.1723        tie     0.1723        tie
+    0.1500  B      50.024     0.1723        tie     0.6000       ymax
+    0.2200  A       1.208     0.1052        tie     0.1052        tie
+    0.2200  B      46.208     0.1052        tie     0.6000       ymax
+
+== line (modulus s, regimes A, C, B, B') ==
+        s0  D theta0[deg]        h_+     stop_+        h_-     stop_-
+    0.0050  A      15.021    0.00250       ymax    0.00250       ymax   (window at y=0: (0.00, 30.04) deg)
+    0.0100  A       5.064    0.00500       ymax    0.00500       ymax   (window at y=0: (0.00, 10.13) deg)
+    0.0170  C       4.799    0.00727        tie    0.00850       ymax   (window at y=0: (0.00, 9.60) deg)
+    0.0333  B      11.101    0.01665       ymax    0.01665       ymax   (window at y=0: (0.00, 22.20) deg)
+    0.3000  B       4.982    0.15000       ymax    0.15000       ymax   (window at y=0: (0.00, 9.96) deg)
+    1.0000  B       1.648    0.12004        tie    0.25308        tie   (window at y=0: (0.00, 3.30) deg)
+    1.3000 B'       1.297    0.11314        tie    0.24448        tie   (window at y=0: (0.00, 2.59) deg)
+    2.0000 B'       0.381    0.31277        tie    0.35312        tie   (window at y=0: (0.00, 0.76) deg)
+
+== plane (modulus sigma); (ii): (Om,conj Om) > 0, |(Om,l3)|, min |(Om,delta)| over (-2)-classes ==
+(-2)-classes with coefficients in [-10,10]: 56
+    sig0 theta0[deg]       h_+   stop_+       h_-   stop_-  checks at sig0 +- i h/2
+   0.010       5.772    0.0050     ymax    0.0040      tie  pos=11.8 iso=3.0e-16 l3=0.451 mind=0.451 | pos=11.9 iso=3.4e-16 l3=0.451 mind=0.451
+   0.050       7.157    0.0250     ymax    0.0135      tie  pos=4.01 iso=4.7e-16 l3=0.362 mind=0.362 | pos=4.06 iso=3.1e-16 l3=0.363 mind=0.363
+   0.100       7.758    0.0500     ymax    0.0197      tie  pos=2.51 iso=2.6e-16 l3=0.305 mind=0.305 | pos=2.55 iso=3.2e-16 l3=0.305 mind=0.305
+   0.200       8.347    0.1000     ymax    0.0218      tie  pos=1.56 iso=3.1e-16 l3=0.226 mind=0.226 | pos=1.6 iso=2.6e-16 l3=0.224 mind=0.224
+   0.300       8.682    0.1500     ymax    0.0158      tie  pos=1.18 iso=2.7e-16 l3=0.165 mind=0.165 | pos=1.21 iso=3.8e-16 l3=0.153 mind=0.153
+   0.400       8.916    0.1288      tie    0.0035      tie  pos=0.981 iso=3.0e-16 l3=0.107 mind=0.107 | pos=0.994 iso=4.5e-16 l3=0.0609 mind=0.0609

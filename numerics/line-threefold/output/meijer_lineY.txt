@@ -1,0 +1,17 @@
+1. Z0(Ch Phi_{-1}(O(b))) against the Meijer formula (relative difference):
+   log w = (0.3 - 0.7j), b =  0: |lhs - rhs| / |rhs| = 5.24e-81
+   log w = (0.3 - 0.7j), b = -1: |lhs - rhs| / |rhs| = 6.87e-81
+   log w = (0.3 - 0.7j), b =  1: |lhs - rhs| / |rhs| = 5.52e-81
+   log w = (-0.5 - 2.0j), b =  0: |lhs - rhs| / |rhs| = 2.49e-80
+   log w = (-0.5 - 2.0j), b = -1: |lhs - rhs| / |rhs| = 5.04e-80
+   log w = (-0.5 - 2.0j), b =  1: |lhs - rhs| / |rhs| = 3.07e-80
+   log w = (1.2 - 2.5j), b =  0: |lhs - rhs| / |rhs| = 1.07e-78
+   log w = (1.2 - 2.5j), b = -1: |lhs - rhs| / |rhs| = 3.91e-78
+   log w = (1.2 - 2.5j), b =  1: |lhs - rhs| / |rhs| = 3.55e-78
+2. on the ray arg z = pi (log w = -log|z| - i pi, x = 1/|z|):
+   x =  4: b =  0: |Z0| e^x = 151.297 (rel. diff. to Meijer 7.95e-78); b = -1: |Z0| e^x = 80.1878 (rel. diff. to Meijer 3.51e-77); |Z0| of O, O(H), O(-H): ['4239.39', '19951.1', '531.476']
+   x =  8: b =  0: |Z0| e^x = 91.4274 (rel. diff. to Meijer 1.0e-75); b = -1: |Z0| e^x = 59.0359 (rel. diff. to Meijer 2.27e-75); |Z0| of O, O(H), O(-H): ['5164.96', '21886.6', '49.9005']
+   x = 12: b =  0: |Z0| e^x = 67.1396 (rel. diff. to Meijer 1.79e-73); b = -1: |Z0| e^x = 46.8628 (rel. diff. to Meijer 3.43e-73); |Z0| of O, O(H), O(-H): ['5890.71', '23302.6', '448.779']
+   x = 16: b =  0: |Z0| e^x = 53.6337 (rel. diff. to Meijer 2.46e-68); b = -1: |Z0| e^x = 39.1211 (rel. diff. to Meijer 2.46e-68); |Z0| of O, O(H), O(-H): ['6511.84', '24447.6', '916.95']
+   x = 20: b =  0: |Z0| e^x = 44.9327 (rel. diff. to Meijer 1.1e-65); b = -1: |Z0| e^x = 33.7438 (rel. diff. to Meijer 1.1e-65); |Z0| of O, O(H), O(-H): ['7063.39', '25421.2', '1351.99']
+   x = 24: b =  0: |Z0| e^x = 38.8182 (rel. diff. to Meijer 4.9e-63); b = -1: |Z0| e^x = 29.7734 (rel. diff. to Meijer 4.59e-63); |Z0| of O, O(H), O(-H): ['7563.6', '26274.6', '1757.29']

@@ -1,0 +1,9 @@
+(1) f-residue = G^{3,0}_{2,3}: max relative deviation over 12 samples 1.2e-22
+(2) Z0(j_*(p^*O(b) (x) O_E(mE))) from the I-series = the Meijer formula: max relative deviation 9.7e-13 (6 samples)
+(3) Mellin convolution and the shift relation: max relative deviation 3.2e-23
+(4) arg z = pi, F = j_*(p^*O(0) (x) O_E(1E)): |Z0| at |z| = 0.1, 0.05, 0.025: ['8.411e-02', '2.493e-06', '3.267e-15']; rate d log|Z0| / d(1/|z|): ['-1.043', '-1.023']
+(4) arg z = pi, F = j_*(p^*O(1) (x) O_E(1E)): |Z0| at |z| = 0.1, 0.05, 0.025: ['1.645e-01', '4.391e-06', '5.267e-15']; rate d log|Z0| / d(1/|z|): ['-1.053', '-1.027']
+(4) arg z = pi, F = j_*(p^*O(-1) (x) O_E(1E)): |Z0| at |z| = 0.1, 0.05, 0.025: ['4.533e-02', '1.570e-06', '2.288e-15']; rate d log|Z0| / d(1/|z|): ['-1.027', '-1.017']
+(4) arg z = pi, F = j_*(p^*O(0) (x) O_E(0E)): |Z0| at |z| = 0.1, 0.05, 0.025: ['1.269e+05', '1.607e+05', '2.006e+05']; rate d log|Z0| / d(1/|z|): ['0.024', '0.011']
+(4) arg z = pi, F = j_*(p^*O(1) (x) O_E(0E)): |Z0| at |z| = 0.1, 0.05, 0.025: ['2.442e+05', '2.777e+05', '3.178e+05']; rate d log|Z0| / d(1/|z|): ['0.013', '0.007']
+(4) arg z = pi, F = j_*(p^*O(-1) (x) O_E(0E)): |Z0| at |z| = 0.1, 0.05, 0.025: ['7.547e+04', '1.073e+05', '1.458e+05']; rate d log|Z0| / d(1/|z|): ['0.035', '0.015']
